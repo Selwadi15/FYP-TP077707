@@ -1,0 +1,74 @@
+Runs: r50_ft_s42, r50_ft30_s43, r50_ft30_s44. Test photos 1433, species 20. SD = sample SD over 3 runs.
+
+== 1. Per-species precision, recall, F1 (mean +/- SD over the runs), sorted by mean recall
+  species                      train test      precision        recall            F1
+  Sus scrofa                     349   75  0.660 +/- 0.056 0.716 +/- 0.135 0.684 +/- 0.089
+  Ophiophagus hannah             229   49  0.706 +/- 0.047 0.769 +/- 0.042 0.734 +/- 0.008
+  Prionailurus bengalensis       350   75  0.793 +/- 0.042 0.778 +/- 0.020 0.785 +/- 0.023
+  Rusa unicolor                  350   75  0.857 +/- 0.074 0.800 +/- 0.058 0.826 +/- 0.050
+  Helarctos malayanus            262   56  0.889 +/- 0.018 0.804 +/- 0.018 0.844 +/- 0.005
+  Naja kaouthia                  291   63  0.778 +/- 0.037 0.810 +/- 0.042 0.793 +/- 0.019
+  Hylobates lar                  350   75  0.860 +/- 0.005 0.818 +/- 0.034 0.838 +/- 0.020
+  Elephas maximus                350   75  0.898 +/- 0.001 0.822 +/- 0.008 0.858 +/- 0.005
+  Paradoxurus hermaphroditus     350   75  0.845 +/- 0.048 0.836 +/- 0.038 0.839 +/- 0.027
+  Bos gaurus                     349   75  0.893 +/- 0.043 0.844 +/- 0.020 0.868 +/- 0.031
+  Buceros rhinoceros             350   75  0.951 +/- 0.010 0.871 +/- 0.043 0.909 +/- 0.027
+  Anthracoceros albirostris      349   75  0.849 +/- 0.009 0.876 +/- 0.020 0.862 +/- 0.014
+  Varanus salvator               350   75  0.881 +/- 0.009 0.884 +/- 0.028 0.882 +/- 0.010
+  Nasalis larvatus               350   75  0.949 +/- 0.041 0.889 +/- 0.015 0.918 +/- 0.026
+  Lutra perspicillata            349   75  0.832 +/- 0.043 0.893 +/- 0.013 0.861 +/- 0.019
+  Buceros bicornis               350   75  0.883 +/- 0.039 0.893 +/- 0.027 0.888 +/- 0.015
+  Pongo pygmaeus                 350   75  0.895 +/- 0.020 0.907 +/- 0.013 0.901 +/- 0.005
+  Symphalangus syndactylus       301   65  0.811 +/- 0.011 0.923 +/- 0.000 0.863 +/- 0.006
+  Muntiacus vaginalis            349   75  0.897 +/- 0.022 0.924 +/- 0.028 0.910 +/- 0.023
+  Macaca nemestrina              350   75  0.945 +/- 0.043 0.969 +/- 0.008 0.956 +/- 0.019
+
+== 2. Predictions per species against the true count in the test split
+  species                       true  predicted    diff  ratio
+  Symphalangus syndactylus        65       74.0    +9.0   1.14
+  Ophiophagus hannah              49       53.7    +4.7   1.10
+  Sus scrofa                      75       81.0    +6.0   1.08
+  Lutra perspicillata             75       80.7    +5.7   1.08
+  Naja kaouthia                   63       65.7    +2.7   1.04
+  Muntiacus vaginalis             75       77.3    +2.3   1.03
+  Anthracoceros albirostris       75       77.3    +2.3   1.03
+  Macaca nemestrina               75       77.0    +2.0   1.03
+  Buceros bicornis                75       76.0    +1.0   1.01
+  Pongo pygmaeus                  75       76.0    +1.0   1.01
+  Varanus salvator                75       75.3    +0.3   1.00
+  Paradoxurus hermaphroditus      75       74.3    -0.7   0.99
+  Prionailurus bengalensis        75       73.7    -1.3   0.98
+  Hylobates lar                   75       71.3    -3.7   0.95
+  Bos gaurus                      75       71.0    -4.0   0.95
+  Nasalis larvatus                75       70.3    -4.7   0.94
+  Rusa unicolor                   75       70.3    -4.7   0.94
+  Buceros rhinoceros              75       68.7    -6.3   0.92
+  Elephas maximus                 75       68.7    -6.3   0.92
+  Helarctos malayanus             56       50.7    -5.3   0.90
+  most over-predicted: Symphalangus syndactylus (ratio 1.14); most under-predicted: Helarctos malayanus (ratio 0.90)
+
+== 3. Spearman correlation between training photos per species and recall
+  r50_ft_s42     rho +0.143   p 0.547   (n = 20 species)
+  r50_ft30_s43   rho +0.286   p 0.221   (n = 20 species)
+  r50_ft30_s44   rho +0.160   p 0.500   (n = 20 species)
+  mean_recall    rho +0.203   p 0.391   (n = 20 species)
+  training photos per species range from 229 to 350; 16 species sit at the cap, so many values are tied.
+
+== 4. Ten most frequent confusions (true -> predicted), mean count over the runs
+  Naja kaouthia              -> Ophiophagus hannah         mean   9.3 (14.8% of its test photos)   per run 11, 8, 9
+  Hylobates lar              -> Symphalangus syndactylus   mean   8.0 (10.7% of its test photos)   per run 6, 9, 9
+  Ophiophagus hannah         -> Naja kaouthia              mean   7.7 (15.6% of its test photos)   per run 6, 8, 9
+  Anthracoceros albirostris  -> Buceros bicornis           mean   5.3 (7.1% of its test photos)   per run 4, 8, 4
+  Helarctos malayanus        -> Sus scrofa                 mean   5.0 (8.9% of its test photos)   per run 3, 6, 6
+  Paradoxurus hermaphroditus -> Prionailurus bengalensis   mean   5.0 (6.7% of its test photos)   per run 4, 5, 6
+  Prionailurus bengalensis   -> Sus scrofa                 mean   4.7 (6.2% of its test photos)   per run 4, 7, 3
+  Rusa unicolor              -> Sus scrofa                 mean   4.7 (6.2% of its test photos)   per run 6, 2, 6
+  Bos gaurus                 -> Sus scrofa                 mean   4.0 (5.3% of its test photos)   per run 3, 5, 4
+  Elephas maximus            -> Sus scrofa                 mean   3.7 (4.9% of its test photos)   per run 3, 4, 4
+
+== 5. Best against worst species recall, and macro F1 against accuracy
+  r50_ft_s42     best Macaca nemestrina 0.973 | worst Prionailurus bengalensis 0.773 | gap 0.200 | accuracy 0.8632, macro F1 0.8608, difference +0.0024
+  r50_ft30_s43   best Macaca nemestrina 0.960 | worst Ophiophagus hannah 0.735 | gap 0.225 | accuracy 0.8528, macro F1 0.8513, difference +0.0014
+  r50_ft30_s44   best Macaca nemestrina 0.973 | worst Sus scrofa 0.560 | gap 0.413 | accuracy 0.8437, macro F1 0.8410, difference +0.0027
+  mean_of_runs   best Macaca nemestrina 0.969 | worst Sus scrofa 0.716 | gap 0.253 | accuracy 0.8532, macro F1 0.8510, difference +0.0022
+  The test split has unequal species counts (see test column above), so accuracy and macro F1 can differ for that reason alone.

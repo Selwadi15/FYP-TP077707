@@ -1,0 +1,1475 @@
+user_id,train,val,test,n_photos,species
+6249416,73,51,19,143,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Bos gaurus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Helarctos malayanus; Hylobates funereus; Hylobates lar; Leptoptilos javanicus; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Paradoxurus hermaphroditus; Pongo pygmaeus; Presbytis rubicunda; Prionailurus bengalensis; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus; Varanus salvator
+4519358,110,11,12,133,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Nisaetus nanus; Nycticebus menagensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Trachypithecus cristatus; Trachypithecus obscurus; Varanus salvator
+3772847,54,19,29,102,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Hylobates lar; Leptoptilos javanicus; Lutra perspicillata; Macaca nemestrina; Naja kaouthia; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus obscurus
+6511284,83,6,8,97,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus; Hylobates lar; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Symphalangus syndactylus; Varanus salvator
+1130007,57,21,19,97,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Bos gaurus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Prionailurus bengalensis; Ratufa affinis; Rhabdotorrhinus corrugatus; Sus scrofa; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus
+2510674,43,23,26,92,Anthracoceros albirostris; Anthracoceros malayanus; Bos gaurus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Hylobates lar; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela; Trachypithecus cristatus; Trachypithecus obscurus; Varanus salvator
+7340523,60,9,11,80,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates lar; Leptoptilos javanicus; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Paradoxurus hermaphroditus; Pongo pygmaeus; Presbytis rubicunda; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela; Trachypithecus cristatus
+47594,40,28,11,79,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Helarctos malayanus; Hylobates lar; Leptoptilos javanicus; Lutra perspicillata; Nisaetus nanus; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Spilornis cheela; Varanus salvator
+2107812,53,3,15,71,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Helarctos malayanus; Hylobates lar; Lutra perspicillata; Macaca nemestrina; Naja kaouthia; Nisaetus nanus; Nycticebus menagensis; Ophiophagus hannah; Pongo pygmaeus; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus; Trachypithecus obscurus
+1829749,45,8,15,68,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Bos gaurus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Helarctos malayanus; Hylobates funereus; Lutra perspicillata; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Ophiophagus hannah; Paradoxurus hermaphroditus; Pongo pygmaeus; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus; Trachypithecus cristatus
+7277572,22,19,22,63,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus cristatus; Varanus salvator
+6344100,40,13,9,62,Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates lar; Macaca nemestrina; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rusa unicolor; Sus scrofa; Trachypithecus cristatus; Trachypithecus obscurus
+51342,32,29,0,61,Anthracoceros albirostris; Lutra perspicillata; Macaca fascicularis; Presbytis siamensis; Psittacula longicauda; Symphalangus syndactylus; Varanus salvator
+1428321,55,6,0,61,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Hylobates funereus; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Trachypithecus cristatus
+1370639,28,15,15,58,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Ciconia stormi; Hylobates funereus; Hylobates lar; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus; Varanus salvator
+739340,24,13,21,58,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Hylobates funereus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus obscurus
+96781,52,1,4,57,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela; Trachypithecus cristatus; Trachypithecus obscurus
+730946,35,14,7,56,Bos gaurus; Cephalopachus bancanus; Elephas maximus; Hylobates lar; Macaca nemestrina; Naja kaouthia; Nasalis larvatus; Pongo pygmaeus; Presbytis siamensis; Ratufa bicolor; Rusa unicolor; Symphalangus syndactylus; Trachypithecus obscurus; Varanus salvator
+158372,44,1,9,54,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Bos gaurus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Helarctos malayanus; Hylobates lar; Lutra perspicillata; Macaca nemestrina; Muntiacus vaginalis; Naja kaouthia; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Ophiophagus hannah; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus cristatus
+2390044,39,8,7,54,Anorrhinus galeritus; Anthracoceros albirostris; Berenicornis comatus; Bos gaurus; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Helarctos malayanus; Hylobates lar; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Paradoxurus hermaphroditus; Presbytis siamensis; Prionailurus bengalensis; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela; Symphalangus syndactylus; Trachypithecus obscurus; Varanus salvator
+6848421,35,9,8,52,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Leptoptilos javanicus; Lutra perspicillata; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+793005,27,15,10,52,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus cristatus; Varanus salvator
+1023164,40,8,4,52,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Bos gaurus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Helarctos malayanus; Hylobates lar; Lutra perspicillata; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rusa unicolor; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus
+2119456,35,10,6,51,Bos gaurus; Buceros bicornis; Elephas maximus; Leptoptilos javanicus; Lutra perspicillata; Muntiacus vaginalis; Ophiophagus hannah; Paradoxurus hermaphroditus; Psittacula longicauda; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela
+94627,34,9,3,46,Anthracoceros malayanus; Cephalopachus bancanus; Ciconia stormi; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Prionailurus bengalensis; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Spilornis cheela; Trachypithecus cristatus; Varanus salvator
+3936801,36,8,2,46,Anorrhinus galeritus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Hylobates lar; Leptoptilos javanicus; Macaca fascicularis; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Ophiophagus hannah; Paradoxurus hermaphroditus; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus; Trachypithecus cristatus
+117614,31,4,11,46,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros bicornis; Buceros rhinoceros; Hylobates funereus; Hylobates lar; Leptoptilos javanicus; Macaca nemestrina; Muntiacus vaginalis; Nisaetus nanus; Presbytis siamensis; Ratufa bicolor; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus obscurus
+7783169,35,9,0,44,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+4766419,25,14,4,43,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+229868,28,8,7,43,Bos gaurus; Cephalopachus bancanus; Elephas maximus; Helarctos malayanus; Hylobates funereus; Macaca fascicularis; Muntiacus vaginalis; Nasalis larvatus; Nycticebus menagensis; Paradoxurus hermaphroditus; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Prionailurus bengalensis; Ratufa affinis; Ratufa bicolor; Rusa unicolor; Sus scrofa; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus
+1379937,39,0,4,43,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Cephalopachus bancanus; Ciconia stormi; Helarctos malayanus; Hylobates funereus; Hylobates lar; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Sus scrofa; Symphalangus syndactylus; Trachypithecus cristatus
+3721946,38,2,3,43,Cephalopachus bancanus; Ciconia stormi; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Trachypithecus cristatus
+7545690,37,4,2,43,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+386262,21,19,2,42,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Bos gaurus; Ciconia stormi; Elephas maximus; Hylobates lar; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Ratufa affinis; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor; Sus scrofa; Trachypithecus cristatus; Varanus salvator
+3360408,33,4,5,42,Cephalopachus bancanus; Helarctos malayanus; Hylobates funereus; Hylobates lar; Macaca nemestrina; Muntiacus vaginalis; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Prionailurus bengalensis; Ratufa affinis; Symphalangus syndactylus; Trachypithecus cristatus
+796553,28,5,8,41,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Bos gaurus; Buceros bicornis; Buceros rhinoceros; Elephas maximus; Helarctos malayanus; Hylobates lar; Leptoptilos javanicus; Naja kaouthia; Nisaetus nanus; Ophiophagus hannah; Presbytis siamensis; Prionailurus bengalensis; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus
+4348831,35,4,2,41,Anthracoceros malayanus; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Sus scrofa; Trachypithecus cristatus; Varanus salvator
+5922078,21,0,19,40,Anthracoceros albirostris; Berenicornis comatus; Leptoptilos javanicus; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Presbytis siamensis; Psittacula longicauda; Sus scrofa; Symphalangus syndactylus; Varanus salvator
+2448312,26,5,8,39,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Trachypithecus cristatus; Trachypithecus obscurus
+44170,35,3,0,38,Anthracoceros albirostris; Macaca fascicularis; Macaca nemestrina; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Symphalangus syndactylus; Trachypithecus obscurus; Varanus salvator
+852868,23,15,0,38,Buceros bicornis; Helarctos malayanus; Macaca fascicularis; Naja kaouthia; Paradoxurus hermaphroditus; Prionailurus bengalensis; Ratufa bicolor; Varanus salvator
+604276,18,13,6,37,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Helarctos malayanus; Hylobates funereus; Hylobates lar; Lutra perspicillata; Nisaetus nanus; Presbytis siamensis; Psittacula longicauda; Rhabdotorrhinus corrugatus; Spilornis cheela; Symphalangus syndactylus; Trachypithecus obscurus
+773225,30,5,2,37,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Bos gaurus; Cephalopachus bancanus; Ciconia stormi; Helarctos malayanus; Hylobates funereus; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Paradoxurus hermaphroditus; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus obscurus
+7275915,29,5,3,37,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Symphalangus syndactylus; Trachypithecus cristatus
+5357790,28,7,2,37,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Lutra perspicillata; Macaca nemestrina; Naja kaouthia; Nisaetus nanus; Nycticebus menagensis; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Symphalangus syndactylus; Trachypithecus obscurus
+4417823,26,0,10,36,Anorrhinus galeritus; Anthracoceros albirostris; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Hylobates lar; Leptoptilos javanicus; Lutra perspicillata; Macaca fascicularis; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus obscurus
+5377438,20,3,12,35,Anorrhinus galeritus; Buceros bicornis; Buceros rhinoceros; Helarctos malayanus; Hylobates lar; Leptoptilos javanicus; Naja kaouthia; Nisaetus nanus; Presbytis siamensis; Ratufa bicolor; Rhyticeros undulatus; Trachypithecus obscurus; Varanus salvator
+78066,20,14,0,34,Bos gaurus; Leptoptilos javanicus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Ratufa bicolor; Rusa unicolor; Spilornis cheela; Varanus salvator
+8873927,20,2,11,33,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Nasalis larvatus; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus; Varanus salvator
+5411393,25,3,5,33,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rusa unicolor; Trachypithecus obscurus
+1554823,23,1,8,32,Anorrhinus galeritus; Anthracoceros malayanus; Bos gaurus; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Helarctos malayanus; Hylobates funereus; Hylobates lar; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor
+7617935,30,2,0,32,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Hylobates lar; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+388564,21,3,8,32,Anorrhinus galeritus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Leptoptilos javanicus; Nasalis larvatus; Nisaetus nanus; Ophiophagus hannah; Pongo pygmaeus; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus
+137761,25,2,5,32,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus cristatus
+4307565,28,0,4,32,Anthracoceros albirostris; Buceros bicornis; Buceros rhinoceros; Hylobates lar; Naja kaouthia; Nisaetus nanus; Presbytis siamensis; Prionailurus bengalensis; Rhyticeros undulatus; Rusa unicolor; Symphalangus syndactylus; Trachypithecus obscurus
+736477,15,14,3,32,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus cristatus
+4518882,23,4,3,30,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Hylobates lar; Leptoptilos javanicus; Macaca nemestrina; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus; Trachypithecus obscurus
+264273,19,3,8,30,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Rhyticeros undulatus; Trachypithecus cristatus
+139644,22,2,6,30,Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Lutra perspicillata; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus
+150795,19,9,1,29,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhyticeros undulatus; Spilornis cheela
+162339,12,0,17,29,Anthracoceros albirostris; Buceros rhinoceros; Leptoptilos javanicus; Lutra perspicillata; Macaca fascicularis; Psittacula longicauda; Varanus salvator
+506512,17,12,0,29,Buceros bicornis; Elephas maximus; Leptoptilos javanicus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Ratufa bicolor; Rhyticeros undulatus; Spilornis cheela
+9590900,21,4,4,29,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Helarctos malayanus; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor
+1043349,26,2,0,28,Ciconia stormi; Leptoptilos javanicus; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Nisaetus nanus; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Symphalangus syndactylus; Trachypithecus obscurus; Varanus salvator
+8331827,22,5,1,28,Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Elephas maximus; Helarctos malayanus; Hylobates lar; Lutra perspicillata; Macaca fascicularis; Nisaetus nanus; Nycticebus menagensis; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Symphalangus syndactylus
+5760868,21,4,3,28,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Symphalangus syndactylus; Trachypithecus cristatus
+8209169,21,0,7,28,Anthracoceros albirostris; Anthracoceros malayanus; Buceros bicornis; Buceros rhinoceros; Leptoptilos javanicus; Presbytis siamensis; Psittacula longicauda; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela; Symphalangus syndactylus
+6387690,22,6,0,28,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Rhyticeros undulatus; Trachypithecus obscurus
+8818564,22,2,3,27,Anthracoceros albirostris; Buceros rhinoceros; Cephalopachus bancanus; Lutra perspicillata; Pongo pygmaeus; Psittacula longicauda; Trachypithecus cristatus; Varanus salvator
+3208595,17,9,1,27,Anorrhinus galeritus; Anthracoceros malayanus; Bos gaurus; Buceros bicornis; Buceros rhinoceros; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Ratufa bicolor; Rusa unicolor; Trachypithecus obscurus; Varanus salvator
+4124065,17,6,4,27,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Lutra perspicillata; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+4312607,19,5,3,27,Anorrhinus galeritus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+1772294,20,1,6,27,Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Helarctos malayanus; Hylobates funereus; Hylobates lar; Macaca nemestrina; Muntiacus vaginalis; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus cristatus
+1770936,23,2,1,26,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+7249245,20,5,1,26,Anthracoceros albirostris; Buceros rhinoceros; Nasalis larvatus; Ophiophagus hannah; Pongo pygmaeus; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Symphalangus syndactylus; Trachypithecus cristatus
+6577685,15,4,7,26,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+34850,21,3,2,26,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Elephas maximus; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus cristatus
+7826,24,1,1,26,Anthracoceros albirostris; Elephas maximus; Leptoptilos javanicus; Muntiacus vaginalis; Naja kaouthia; Ophiophagus hannah; Paradoxurus hermaphroditus; Ratufa bicolor
+6320920,16,4,5,25,Anorrhinus galeritus; Berenicornis comatus; Bos gaurus; Buceros bicornis; Ciconia stormi; Hylobates lar; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Rhabdotorrhinus corrugatus; Symphalangus syndactylus; Trachypithecus cristatus
+946452,15,9,1,25,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Presbytis rubicunda; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Spilornis cheela
+138859,20,0,5,25,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus cristatus
+5369267,13,6,6,25,Anthracoceros malayanus; Berenicornis comatus; Bos gaurus; Buceros bicornis; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Nisaetus nanus; Paradoxurus hermaphroditus; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus obscurus
+4022718,18,2,5,25,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Helarctos malayanus; Leptoptilos javanicus; Lutra perspicillata; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhyticeros undulatus; Trachypithecus cristatus; Varanus salvator
+1469479,15,3,6,24,Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Elephas maximus; Macaca fascicularis; Macaca nemestrina; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Ratufa bicolor; Spilornis cheela; Sus scrofa; Trachypithecus obscurus; Varanus salvator
+2499978,13,2,9,24,Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Elephas maximus; Hylobates funereus; Macaca fascicularis; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Symphalangus syndactylus
+273707,17,4,2,23,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Bos gaurus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Psittacula longicauda; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus
+3400838,21,1,1,23,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Ratufa bicolor; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+2033687,12,6,5,23,Anorrhinus galeritus; Anthracoceros malayanus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus
+516810,17,3,3,23,Anorrhinus galeritus; Anthracoceros albirostris; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Hylobates funereus; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Nisaetus nanus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Varanus salvator
+8416598,8,15,0,23,Anthracoceros malayanus; Nisaetus nanus; Psittacula longicauda; Rhyticeros undulatus
+1476120,19,3,0,22,Buceros bicornis; Elephas maximus; Helarctos malayanus; Hylobates lar; Paradoxurus hermaphroditus; Presbytis siamensis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Sus scrofa; Trachypithecus obscurus
+701243,17,2,3,22,Anorrhinus galeritus; Berenicornis comatus; Buceros rhinoceros; Hylobates lar; Lutra perspicillata; Macaca fascicularis; Naja kaouthia; Nisaetus nanus; Ratufa affinis; Ratufa bicolor; Rhyticeros undulatus; Spilornis cheela; Trachypithecus obscurus
+337286,14,8,0,22,Anthracoceros albirostris; Berenicornis comatus; Buceros bicornis; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Presbytis siamensis; Psittacula longicauda; Symphalangus syndactylus; Trachypithecus obscurus
+1092550,6,8,8,22,Anorrhinus galeritus; Anthracoceros albirostris; Berenicornis comatus; Bos gaurus; Buceros bicornis; Buceros rhinoceros; Helarctos malayanus; Muntiacus vaginalis; Naja kaouthia; Ophiophagus hannah; Prionailurus bengalensis; Ratufa bicolor; Rhyticeros undulatus; Sus scrofa
+458751,12,5,5,22,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Cephalopachus bancanus; Hylobates funereus; Leptoptilos javanicus; Macaca fascicularis; Naja kaouthia; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+3297756,20,1,1,22,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Nisaetus nanus; Nycticebus menagensis; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus
+6423411,13,4,5,22,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Nycticebus menagensis; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Trachypithecus cristatus; Trachypithecus obscurus
+5337309,18,0,3,21,Anthracoceros albirostris; Anthracoceros malayanus; Cephalopachus bancanus; Ciconia stormi; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Ratufa affinis; Trachypithecus cristatus
+538337,11,5,5,21,Anorrhinus galeritus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Rhabdotorrhinus corrugatus; Trachypithecus cristatus; Varanus salvator
+9312895,17,2,2,21,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Helarctos malayanus; Hylobates funereus; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+579540,13,2,6,21,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Ciconia stormi; Helarctos malayanus; Hylobates lar; Lutra perspicillata; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Sus scrofa; Symphalangus syndactylus; Trachypithecus obscurus
+280011,8,6,7,21,Bos gaurus; Elephas maximus; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Nycticebus menagensis; Ophiophagus hannah; Pongo pygmaeus; Ratufa bicolor; Trachypithecus obscurus; Varanus salvator
+6508504,15,4,2,21,Hylobates lar; Leptoptilos javanicus; Lutra perspicillata; Macaca fascicularis; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Symphalangus syndactylus; Trachypithecus obscurus
+2491938,16,0,5,21,Anthracoceros albirostris; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Presbytis rubicunda; Trachypithecus cristatus
+3944349,12,9,0,21,Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Nisaetus nanus; Nycticebus menagensis; Ophiophagus hannah; Presbytis siamensis; Psittacula longicauda; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Symphalangus syndactylus
+2005052,20,1,0,21,Bos gaurus; Cephalopachus bancanus; Helarctos malayanus; Hylobates funereus; Hylobates lar; Macaca nemestrina; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Ratufa bicolor; Rusa unicolor; Trachypithecus obscurus
+6374039,12,6,3,21,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Hylobates lar; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Psittacula longicauda; Ratufa affinis; Symphalangus syndactylus; Trachypithecus cristatus
+3995147,11,4,5,20,Bos gaurus; Helarctos malayanus; Hylobates lar; Lutra perspicillata; Naja kaouthia; Ophiophagus hannah; Presbytis siamensis; Prionailurus bengalensis; Ratufa bicolor; Rhyticeros undulatus; Symphalangus syndactylus
+2215041,12,5,3,20,Anorrhinus galeritus; Anthracoceros malayanus; Buceros bicornis; Helarctos malayanus; Leptoptilos javanicus; Macaca fascicularis; Psittacula longicauda; Ratufa bicolor
+9066030,16,0,4,20,Anthracoceros albirostris; Bos gaurus; Buceros bicornis; Helarctos malayanus; Hylobates lar; Macaca fascicularis; Nasalis larvatus; Pongo pygmaeus; Trachypithecus obscurus
+3677203,12,6,2,20,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Helarctos malayanus; Leptoptilos javanicus; Naja kaouthia; Nisaetus nanus; Ratufa bicolor; Rhyticeros undulatus
+45181,12,5,3,20,Anthracoceros albirostris; Anthracoceros malayanus; Ciconia stormi; Elephas maximus; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina; Muntiacus vaginalis; Pongo pygmaeus; Ratufa affinis; Rusa unicolor; Trachypithecus cristatus; Trachypithecus obscurus
+1993683,17,1,2,20,Bos gaurus; Buceros bicornis; Elephas maximus; Naja kaouthia; Paradoxurus hermaphroditus; Ratufa bicolor; Rhyticeros undulatus; Varanus salvator
+410636,15,1,4,20,Anorrhinus galeritus; Anthracoceros albirostris; Buceros bicornis; Cephalopachus bancanus; Hylobates lar; Lutra perspicillata; Nasalis larvatus; Nisaetus nanus; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor; Varanus salvator
+6583693,15,3,2,20,Anthracoceros albirostris; Bos gaurus; Buceros bicornis; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Paradoxurus hermaphroditus; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor
+4584615,15,4,1,20,Anorrhinus galeritus; Anthracoceros malayanus; Ciconia stormi; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Ratufa affinis; Sus scrofa; Trachypithecus cristatus
+4694332,17,0,3,20,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+10128453,14,2,4,20,Anorrhinus galeritus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Lutra perspicillata; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus
+3093029,13,2,5,20,Buceros rhinoceros; Helarctos malayanus; Hylobates lar; Leptoptilos javanicus; Lutra perspicillata; Macaca nemestrina; Ratufa affinis; Ratufa bicolor; Trachypithecus obscurus
+412246,11,4,4,19,Elephas maximus; Helarctos malayanus; Hylobates lar; Lutra perspicillata; Naja kaouthia; Ophiophagus hannah; Paradoxurus hermaphroditus; Presbytis siamensis; Prionailurus bengalensis; Ratufa affinis; Ratufa bicolor; Rusa unicolor; Trachypithecus obscurus; Varanus salvator
+3000212,17,0,2,19,Anthracoceros albirostris; Anthracoceros malayanus; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus; Varanus salvator
+4523476,18,1,0,19,Bos gaurus; Buceros bicornis; Elephas maximus; Paradoxurus hermaphroditus
+3253191,18,0,1,19,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Ciconia stormi; Leptoptilos javanicus; Macaca nemestrina; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Symphalangus syndactylus; Trachypithecus obscurus
+6577985,13,4,2,19,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Nycticebus menagensis; Presbytis siamensis; Ratufa affinis; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus obscurus
+9127598,10,4,5,19,Bos gaurus; Buceros bicornis; Leptoptilos javanicus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela; Sus scrofa
+221631,16,0,3,19,Anthracoceros albirostris; Buceros bicornis; Ciconia stormi; Hylobates funereus; Hylobates lar; Lutra perspicillata; Nisaetus nanus; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Symphalangus syndactylus; Trachypithecus cristatus
+1541811,12,1,6,19,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Ciconia stormi; Elephas maximus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Rusa unicolor
+2938797,14,1,4,19,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Ciconia stormi; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Psittacula longicauda; Rhabdotorrhinus corrugatus; Spilornis cheela; Sus scrofa; Symphalangus syndactylus
+3963612,17,2,0,19,Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Helarctos malayanus; Macaca nemestrina; Nisaetus nanus; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus
+2171660,16,3,0,19,Bos gaurus; Buceros bicornis; Elephas maximus; Muntiacus vaginalis; Nasalis larvatus; Paradoxurus hermaphroditus; Ratufa bicolor; Rusa unicolor; Spilornis cheela; Trachypithecus cristatus
+10740540,15,4,0,19,Anthracoceros malayanus; Nisaetus nanus; Psittacula longicauda; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+5572907,9,0,10,19,Anorrhinus galeritus; Anthracoceros albirostris; Ciconia stormi; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Trachypithecus cristatus
+5535430,10,7,2,19,Anthracoceros albirostris; Berenicornis comatus; Bos gaurus; Buceros bicornis; Hylobates lar; Macaca nemestrina; Naja kaouthia; Paradoxurus hermaphroditus; Ratufa bicolor; Rhyticeros undulatus; Trachypithecus obscurus
+3688494,10,2,7,19,Anorrhinus galeritus; Anthracoceros malayanus; Cephalopachus bancanus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus cristatus
+4085129,10,7,2,19,Anthracoceros albirostris; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Helarctos malayanus; Hylobates funereus; Hylobates lar; Muntiacus vaginalis; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rhyticeros undulatus; Spilornis cheela; Symphalangus syndactylus; Trachypithecus obscurus
+1491641,11,0,8,19,Macaca fascicularis; Macaca nemestrina; Presbytis siamensis; Trachypithecus obscurus
+8899023,17,0,1,18,Anorrhinus galeritus; Berenicornis comatus; Bos gaurus; Ciconia stormi; Elephas maximus; Hylobates lar; Macaca fascicularis; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+7011937,10,1,7,18,Anorrhinus galeritus; Anthracoceros malayanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Rhyticeros undulatus
+8831898,13,2,3,18,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rusa unicolor; Trachypithecus cristatus; Trachypithecus obscurus
+4009193,6,6,6,18,Buceros rhinoceros; Ciconia stormi; Elephas maximus; Hylobates funereus; Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Rusa unicolor; Trachypithecus cristatus
+5253916,15,2,1,18,Anthracoceros albirostris; Berenicornis comatus; Hylobates lar; Macaca fascicularis; Ratufa bicolor; Rhyticeros undulatus; Trachypithecus obscurus; Varanus salvator
+7212501,11,4,3,18,Anorrhinus galeritus; Ciconia stormi; Elephas maximus; Hylobates funereus; Hylobates lar; Macaca fascicularis; Nisaetus nanus; Nycticebus menagensis; Prionailurus bengalensis; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+2497555,11,1,6,18,Anorrhinus galeritus; Berenicornis comatus; Buceros bicornis; Ciconia stormi; Elephas maximus; Helarctos malayanus; Hylobates funereus; Hylobates lar; Macaca fascicularis; Muntiacus vaginalis; Nisaetus nanus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Symphalangus syndactylus
+5919667,6,1,11,18,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Hylobates funereus; Macaca fascicularis; Macaca nemestrina; Nisaetus nanus; Ratufa affinis; Spilornis cheela
+1076217,6,6,6,18,Elephas maximus; Helarctos malayanus; Hylobates lar; Macaca nemestrina; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Symphalangus syndactylus; Trachypithecus obscurus
+5275788,15,3,0,18,Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Rusa unicolor; Symphalangus syndactylus; Varanus salvator
+8703642,13,3,2,18,Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Helarctos malayanus; Hylobates funereus; Macaca fascicularis; Macaca nemestrina; Nycticebus menagensis; Presbytis rubicunda; Ratufa bicolor; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus cristatus; Varanus salvator
+2949811,13,2,3,18,Hylobates lar; Naja kaouthia; Ophiophagus hannah; Presbytis siamensis; Prionailurus bengalensis; Ratufa affinis; Rusa unicolor
+4467367,10,3,5,18,Anorrhinus galeritus; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Hylobates funereus; Leptoptilos javanicus; Muntiacus vaginalis; Nisaetus nanus; Pongo pygmaeus; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+201551,16,0,2,18,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus
+659121,8,3,6,17,Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis
+5529629,8,4,5,17,Anthracoceros albirostris; Anthracoceros malayanus; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+653678,14,3,0,17,Anthracoceros albirostris; Berenicornis comatus; Buceros rhinoceros; Leptoptilos javanicus; Lutra perspicillata; Nasalis larvatus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Ratufa bicolor; Rhyticeros undulatus; Trachypithecus cristatus
+651850,6,4,7,17,Anthracoceros albirostris; Lutra perspicillata; Macaca fascicularis; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Symphalangus syndactylus; Varanus salvator
+8743386,12,1,4,17,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Nycticebus menagensis; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+1641060,15,1,1,17,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Lutra perspicillata; Nisaetus nanus; Nycticebus menagensis; Paradoxurus hermaphroditus; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus cristatus
+6624711,13,1,3,17,Anorrhinus galeritus; Buceros bicornis; Buceros rhinoceros; Leptoptilos javanicus; Macaca nemestrina; Psittacula longicauda; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+2533480,13,2,2,17,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Hylobates lar; Nisaetus nanus; Ophiophagus hannah; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+9612920,12,3,2,17,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Nasalis larvatus; Nycticebus menagensis; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus; Trachypithecus obscurus
+742241,12,1,4,17,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Ciconia stormi; Hylobates lar; Leptoptilos javanicus; Macaca fascicularis; Nisaetus nanus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Varanus salvator
+2025878,12,2,3,17,Bos gaurus; Elephas maximus; Hylobates lar; Muntiacus vaginalis; Naja kaouthia; Paradoxurus hermaphroditus; Prionailurus bengalensis; Ratufa bicolor
+4190961,16,0,1,17,Elephas maximus; Lutra perspicillata; Naja kaouthia; Ophiophagus hannah; Prionailurus bengalensis
+768606,13,1,2,16,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Sus scrofa
+3127160,10,4,2,16,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Pongo pygmaeus; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Symphalangus syndactylus
+6061,15,0,1,16,Hylobates lar; Leptoptilos javanicus; Naja kaouthia; Ophiophagus hannah; Paradoxurus hermaphroditus; Prionailurus bengalensis; Varanus salvator
+9371578,3,2,11,16,Elephas maximus; Hylobates lar; Macaca nemestrina; Presbytis siamensis; Prionailurus bengalensis; Ratufa bicolor; Rusa unicolor; Symphalangus syndactylus; Trachypithecus obscurus
+4665719,13,3,0,16,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Ciconia stormi; Hylobates funereus; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+25103,3,1,12,16,Buceros bicornis; Leptoptilos javanicus; Naja kaouthia; Prionailurus bengalensis; Rhyticeros undulatus; Spilornis cheela
+393102,12,2,2,16,Berenicornis comatus; Bos gaurus; Elephas maximus; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Paradoxurus hermaphroditus; Prionailurus bengalensis; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor; Sus scrofa; Trachypithecus obscurus
+10020857,1,15,0,16,Ophiophagus hannah; Prionailurus bengalensis
+280,0,1,15,16,Prionailurus bengalensis; Sus scrofa
+3453019,15,1,0,16,Berenicornis comatus; Hylobates lar; Macaca fascicularis; Macaca nemestrina; Psittacula longicauda; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor
+929412,12,1,3,16,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Ratufa affinis; Rhabdotorrhinus corrugatus; Rusa unicolor; Spilornis cheela
+2028891,14,0,2,16,Anthracoceros malayanus; Buceros rhinoceros; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Ratufa bicolor; Rusa unicolor; Symphalangus syndactylus; Trachypithecus cristatus
+6234509,12,1,3,16,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Elephas maximus; Hylobates funereus; Psittacula longicauda; Rhabdotorrhinus corrugatus; Spilornis cheela; Symphalangus syndactylus; Trachypithecus obscurus
+4070548,6,1,9,16,Bos gaurus; Ciconia stormi; Macaca nemestrina; Muntiacus vaginalis; Presbytis rubicunda
+7345250,12,1,3,16,Buceros bicornis; Elephas maximus; Helarctos malayanus; Hylobates lar; Leptoptilos javanicus; Muntiacus vaginalis; Ophiophagus hannah; Presbytis siamensis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rusa unicolor
+750428,12,2,1,15,Anorrhinus galeritus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Helarctos malayanus; Leptoptilos javanicus; Presbytis siamensis; Ratufa affinis; Rusa unicolor; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus
+2495324,10,1,4,15,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Ratufa bicolor; Rhabdotorrhinus corrugatus
+1005635,7,2,6,15,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Helarctos malayanus; Hylobates lar; Nisaetus nanus; Psittacula longicauda; Ratufa affinis; Spilornis cheela; Symphalangus syndactylus; Trachypithecus obscurus
+1007835,7,5,3,15,Anthracoceros malayanus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Hylobates lar; Macaca nemestrina; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Symphalangus syndactylus
+6924064,10,5,0,15,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Helarctos malayanus; Hylobates funereus; Lutra perspicillata; Muntiacus vaginalis; Presbytis rubicunda; Presbytis siamensis; Prionailurus bengalensis; Ratufa bicolor; Rhabdotorrhinus corrugatus; Symphalangus syndactylus
+2586954,9,2,4,15,Cephalopachus bancanus; Hylobates funereus; Nycticebus menagensis; Paradoxurus hermaphroditus; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Symphalangus syndactylus
+8388413,11,1,3,15,Anthracoceros albirostris; Berenicornis comatus; Buceros rhinoceros; Macaca nemestrina; Muntiacus vaginalis; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rusa unicolor; Sus scrofa; Trachypithecus cristatus
+3928280,10,1,4,15,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates lar; Nisaetus nanus; Nycticebus menagensis; Ratufa affinis; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus
+6613603,12,2,1,15,Cephalopachus bancanus; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Symphalangus syndactylus; Trachypithecus cristatus
+24302,11,3,1,15,Anorrhinus galeritus; Anthracoceros albirostris; Berenicornis comatus; Ciconia stormi; Helarctos malayanus; Hylobates funereus; Hylobates lar; Naja kaouthia; Nisaetus nanus; Ophiophagus hannah; Prionailurus bengalensis; Ratufa affinis; Ratufa bicolor
+9594118,9,1,5,15,Anthracoceros malayanus; Cephalopachus bancanus; Ciconia stormi; Helarctos malayanus; Macaca nemestrina; Pongo pygmaeus; Presbytis rubicunda; Rhyticeros undulatus
+3377371,7,1,7,15,Bos gaurus; Buceros bicornis; Leptoptilos javanicus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Rusa unicolor
+5011432,13,1,1,15,Buceros rhinoceros; Hylobates lar; Leptoptilos javanicus; Lutra perspicillata; Macaca nemestrina; Psittacula longicauda; Ratufa bicolor; Rusa unicolor; Trachypithecus obscurus
+920953,8,6,1,15,Anthracoceros malayanus; Cephalopachus bancanus; Elephas maximus; Helarctos malayanus; Presbytis rubicunda; Rhyticeros undulatus; Spilornis cheela; Varanus salvator
+422024,11,3,1,15,Anorrhinus galeritus; Cephalopachus bancanus; Helarctos malayanus; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Psittacula longicauda; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+6451921,9,3,3,15,Buceros bicornis; Cephalopachus bancanus; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Rusa unicolor; Symphalangus syndactylus
+1559498,12,3,0,15,Anorrhinus galeritus; Buceros bicornis; Helarctos malayanus; Hylobates funereus; Hylobates lar; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Ratufa bicolor; Rhyticeros undulatus; Trachypithecus obscurus
+603063,11,2,2,15,Berenicornis comatus; Buceros bicornis; Ciconia stormi; Elephas maximus; Hylobates funereus; Leptoptilos javanicus; Macaca nemestrina; Muntiacus vaginalis; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa bicolor; Symphalangus syndactylus
+1110622,11,2,2,15,Anorrhinus galeritus; Berenicornis comatus; Bos gaurus; Buceros bicornis; Ciconia stormi; Leptoptilos javanicus; Macaca fascicularis; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Psittacula longicauda; Ratufa bicolor; Rhabdotorrhinus corrugatus
+2692769,11,4,0,15,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros bicornis; Elephas maximus; Leptoptilos javanicus; Macaca nemestrina; Presbytis siamensis; Psittacula longicauda; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela; Varanus salvator
+2706220,13,1,1,15,Bos gaurus; Buceros bicornis; Elephas maximus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Psittacula longicauda; Ratufa bicolor; Spilornis cheela
+2680140,10,4,1,15,Bos gaurus; Cephalopachus bancanus; Helarctos malayanus; Hylobates funereus; Macaca nemestrina; Muntiacus vaginalis; Nycticebus menagensis; Paradoxurus hermaphroditus; Prionailurus bengalensis; Ratufa affinis; Ratufa bicolor; Trachypithecus cristatus
+5808897,11,2,2,15,Berenicornis comatus; Bos gaurus; Buceros bicornis; Ciconia stormi; Elephas maximus; Hylobates funereus; Leptoptilos javanicus; Macaca nemestrina; Muntiacus vaginalis; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Rusa unicolor; Spilornis cheela
+4490621,10,5,0,15,Buceros bicornis; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Naja kaouthia; Ophiophagus hannah; Ratufa bicolor; Rhyticeros undulatus
+9293311,11,2,1,14,Cephalopachus bancanus; Hylobates funereus; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Rusa unicolor
+2205392,9,2,3,14,Cephalopachus bancanus; Elephas maximus; Hylobates funereus; Lutra perspicillata; Nasalis larvatus; Presbytis rubicunda; Presbytis siamensis; Prionailurus bengalensis; Symphalangus syndactylus; Trachypithecus cristatus
+9671771,10,2,2,14,Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Leptoptilos javanicus; Macaca nemestrina; Nisaetus nanus; Nycticebus menagensis; Ratufa affinis
+8853,9,0,5,14,Elephas maximus; Leptoptilos javanicus; Lutra perspicillata; Muntiacus vaginalis; Naja kaouthia; Rhyticeros undulatus; Spilornis cheela; Trachypithecus obscurus
+5545620,7,2,5,14,Anorrhinus galeritus; Berenicornis comatus; Buceros rhinoceros; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Nisaetus nanus; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor; Symphalangus syndactylus; Trachypithecus obscurus
+691226,12,0,2,14,Anorrhinus galeritus; Anthracoceros albirostris; Cephalopachus bancanus; Hylobates lar; Pongo pygmaeus; Presbytis siamensis; Ratufa bicolor; Spilornis cheela
+364517,10,1,3,14,Bos gaurus; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Nisaetus nanus; Paradoxurus hermaphroditus; Prionailurus bengalensis; Rhyticeros undulatus; Rusa unicolor; Spilornis cheela; Trachypithecus cristatus
+2767057,11,2,1,14,Anorrhinus galeritus; Cephalopachus bancanus; Ciconia stormi; Elephas maximus; Lutra perspicillata; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus
+229502,9,1,4,14,Bos gaurus; Buceros bicornis; Leptoptilos javanicus; Muntiacus vaginalis; Nasalis larvatus; Paradoxurus hermaphroditus; Prionailurus bengalensis; Ratufa bicolor; Spilornis cheela; Sus scrofa
+3160036,9,1,4,14,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Nasalis larvatus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus
+1994005,12,2,0,14,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+19061,12,2,0,14,Anorrhinus galeritus; Buceros bicornis; Cephalopachus bancanus; Hylobates funereus; Muntiacus vaginalis; Presbytis rubicunda; Ratufa affinis; Ratufa bicolor; Symphalangus syndactylus; Trachypithecus obscurus; Varanus salvator
+4179195,8,2,4,14,Cephalopachus bancanus; Ciconia stormi; Helarctos malayanus; Hylobates funereus; Macaca nemestrina; Muntiacus vaginalis; Nisaetus nanus; Presbytis rubicunda; Ratufa affinis; Ratufa bicolor; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus obscurus
+3111958,12,2,0,14,Anthracoceros albirostris; Bos gaurus; Elephas maximus; Hylobates funereus; Muntiacus vaginalis; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Prionailurus bengalensis; Rhyticeros undulatus; Trachypithecus cristatus
+57516,12,1,1,14,Anorrhinus galeritus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Nasalis larvatus; Nycticebus menagensis; Rhyticeros undulatus
+5087501,13,1,0,14,Anorrhinus galeritus; Hylobates lar; Lutra perspicillata; Macaca nemestrina; Naja kaouthia; Presbytis siamensis; Prionailurus bengalensis; Trachypithecus obscurus; Varanus salvator
+6553795,12,2,0,14,Bos gaurus; Buceros bicornis; Leptoptilos javanicus; Paradoxurus hermaphroditus
+678636,9,4,1,14,Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Pongo pygmaeus; Rhabdotorrhinus corrugatus; Rusa unicolor
+7873642,10,0,4,14,Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Ratufa affinis; Rhabdotorrhinus corrugatus; Spilornis cheela
+8540385,12,1,1,14,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus; Presbytis rubicunda; Rhyticeros undulatus
+2798925,10,2,2,14,Anthracoceros malayanus; Buceros rhinoceros; Elephas maximus; Hylobates funereus; Macaca fascicularis; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus
+2677241,8,5,0,13,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Pongo pygmaeus; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus
+3136152,7,6,0,13,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Hylobates funereus; Presbytis rubicunda; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Rhyticeros undulatus; Symphalangus syndactylus
+3305049,11,0,2,13,Ophiophagus hannah; Prionailurus bengalensis; Rhabdotorrhinus corrugatus; Varanus salvator
+735906,11,2,0,13,Buceros rhinoceros; Helarctos malayanus; Macaca nemestrina; Pongo pygmaeus; Rhyticeros undulatus; Symphalangus syndactylus; Varanus salvator
+17378,7,3,3,13,Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Hylobates lar; Leptoptilos javanicus; Muntiacus vaginalis; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Trachypithecus cristatus
+1510640,12,1,0,13,Cephalopachus bancanus; Lutra perspicillata; Macaca nemestrina; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Ratufa affinis; Trachypithecus cristatus; Varanus salvator
+1514188,7,5,1,13,Anorrhinus galeritus; Buceros bicornis; Helarctos malayanus; Hylobates lar; Nisaetus nanus; Ratufa bicolor; Rhyticeros undulatus; Spilornis cheela; Trachypithecus obscurus; Varanus salvator
+1121064,10,1,2,13,Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Ciconia stormi; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Trachypithecus obscurus
+1230411,9,4,0,13,Buceros rhinoceros; Elephas maximus; Macaca fascicularis; Macaca nemestrina; Presbytis siamensis; Prionailurus bengalensis; Symphalangus syndactylus; Varanus salvator
+6644130,9,1,3,13,Cephalopachus bancanus; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nycticebus menagensis; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus; Varanus salvator
+5485649,9,2,2,13,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Macaca nemestrina; Nisaetus nanus; Nycticebus menagensis; Ratufa affinis
+6408968,10,0,3,13,Cephalopachus bancanus; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Ratufa affinis
+3617467,11,1,1,13,Buceros rhinoceros; Ciconia stormi; Hylobates lar; Nisaetus nanus; Ophiophagus hannah; Presbytis rubicunda; Ratufa affinis; Spilornis cheela; Symphalangus syndactylus; Trachypithecus obscurus
+7598847,6,0,7,13,Bos gaurus; Hylobates lar; Muntiacus vaginalis; Paradoxurus hermaphroditus; Presbytis siamensis; Ratufa bicolor; Rhyticeros undulatus
+9335,10,1,2,13,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus
+9260701,10,2,1,13,Anorrhinus galeritus; Berenicornis comatus; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Psittacula longicauda; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+5295624,9,2,2,13,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Hylobates lar; Naja kaouthia; Nisaetus nanus; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus obscurus
+754668,5,4,3,12,Buceros rhinoceros; Ciconia stormi; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Ratufa affinis; Trachypithecus cristatus
+1909799,2,6,4,12,Buceros bicornis; Buceros rhinoceros; Hylobates lar; Symphalangus syndactylus; Trachypithecus obscurus
+196849,7,4,1,12,Berenicornis comatus; Ciconia stormi; Elephas maximus; Hylobates funereus; Naja kaouthia; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Rusa unicolor; Trachypithecus cristatus
+1922738,10,1,1,12,Anorrhinus galeritus; Cephalopachus bancanus; Nasalis larvatus; Pongo pygmaeus; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela; Trachypithecus cristatus
+7623,9,0,3,12,Hylobates funereus; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Trachypithecus cristatus; Varanus salvator
+9010072,5,0,7,12,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Berenicornis comatus; Ciconia stormi; Macaca nemestrina; Presbytis siamensis; Rhabdotorrhinus corrugatus; Symphalangus syndactylus
+7466241,8,3,1,12,Anorrhinus galeritus; Berenicornis comatus; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Nisaetus nanus; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+5704973,11,0,1,12,Hylobates lar; Muntiacus vaginalis; Ratufa bicolor; Rusa unicolor
+735269,10,2,0,12,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Leptoptilos javanicus; Macaca nemestrina; Nisaetus nanus; Presbytis rubicunda; Spilornis cheela
+8004764,11,0,1,12,Anthracoceros albirostris; Hylobates funereus; Nasalis larvatus; Trachypithecus cristatus
+404534,8,3,1,12,Anthracoceros albirostris; Buceros bicornis; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Ophiophagus hannah; Rhyticeros undulatus
+8799376,9,1,2,12,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Ratufa affinis
+8768737,10,0,2,12,Buceros bicornis; Buceros rhinoceros; Hylobates lar; Lutra perspicillata; Macaca nemestrina; Psittacula longicauda; Ratufa affinis; Rusa unicolor; Spilornis cheela
+3808217,9,1,2,12,Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Nycticebus menagensis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+2574998,10,1,1,12,Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Macaca nemestrina; Nisaetus nanus; Psittacula longicauda; Rhabdotorrhinus corrugatus; Spilornis cheela
+524305,6,3,3,12,Anorrhinus galeritus; Ciconia stormi; Helarctos malayanus; Macaca fascicularis; Nasalis larvatus; Pongo pygmaeus; Prionailurus bengalensis
+2558993,10,2,0,12,Anthracoceros albirostris; Berenicornis comatus; Bos gaurus; Buceros rhinoceros; Hylobates lar; Lutra perspicillata; Nisaetus nanus; Presbytis siamensis; Rusa unicolor; Symphalangus syndactylus
+4614672,9,2,1,12,Bos gaurus; Hylobates funereus; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Paradoxurus hermaphroditus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+6517043,8,0,4,12,Anorrhinus galeritus; Anthracoceros albirostris; Bos gaurus; Buceros bicornis; Leptoptilos javanicus; Nasalis larvatus; Pongo pygmaeus; Ratufa bicolor; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus obscurus
+2137506,8,2,2,12,Anthracoceros albirostris; Anthracoceros malayanus; Lutra perspicillata; Presbytis siamensis; Symphalangus syndactylus; Trachypithecus obscurus
+2312883,7,0,5,12,Anthracoceros malayanus; Buceros rhinoceros; Hylobates funereus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus
+6409627,11,1,0,12,Berenicornis comatus; Bos gaurus; Helarctos malayanus; Lutra perspicillata; Presbytis siamensis; Ratufa bicolor; Trachypithecus obscurus
+1527518,5,2,5,12,Bos gaurus; Elephas maximus; Leptoptilos javanicus; Muntiacus vaginalis; Rusa unicolor; Sus scrofa
+5640707,5,5,2,12,Bos gaurus; Helarctos malayanus; Hylobates lar; Macaca nemestrina; Naja kaouthia; Ratufa bicolor; Rusa unicolor; Trachypithecus obscurus
+579740,10,0,2,12,Anorrhinus galeritus; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus
+110005,8,1,3,12,Anorrhinus galeritus; Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Ratufa affinis; Symphalangus syndactylus; Trachypithecus cristatus
+2455299,10,1,0,11,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+3945495,2,1,8,11,Macaca fascicularis; Macaca nemestrina; Presbytis siamensis; Psittacula longicauda; Trachypithecus obscurus
+514269,6,1,4,11,Lutra perspicillata; Psittacula longicauda; Symphalangus syndactylus; Trachypithecus obscurus; Varanus salvator
+8353920,1,10,0,11,Macaca fascicularis; Naja kaouthia
+6463606,9,2,0,11,Anorrhinus galeritus; Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus
+384889,0,9,2,11,Hylobates lar; Presbytis siamensis; Ratufa affinis; Symphalangus syndactylus
+388913,9,2,0,11,Hylobates funereus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Symphalangus syndactylus
+1421845,9,1,1,11,Buceros bicornis; Ciconia stormi; Elephas maximus; Hylobates lar; Leptoptilos javanicus; Macaca fascicularis; Nasalis larvatus; Pongo pygmaeus; Spilornis cheela
+8294428,7,4,0,11,Anthracoceros albirostris; Helarctos malayanus; Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda
+8481839,3,7,1,11,Buceros rhinoceros; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Trachypithecus cristatus
+3816029,2,6,3,11,Nasalis larvatus; Pongo pygmaeus; Trachypithecus cristatus; Trachypithecus obscurus
+8679728,6,2,3,11,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Leptoptilos javanicus; Nasalis larvatus; Nisaetus nanus; Rhabdotorrhinus corrugatus
+10101889,10,1,0,11,Berenicornis comatus; Ciconia stormi; Hylobates lar; Muntiacus vaginalis; Nycticebus menagensis; Rhyticeros undulatus; Trachypithecus obscurus
+9670587,6,4,1,11,Anorrhinus galeritus; Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda
+5323524,2,0,9,11,Naja kaouthia; Varanus salvator
+3990587,8,3,0,11,Anorrhinus galeritus; Cephalopachus bancanus; Ciconia stormi; Macaca fascicularis; Macaca nemestrina; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus cristatus
+2055419,9,1,1,11,Helarctos malayanus; Muntiacus vaginalis; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor
+791578,8,1,2,11,Cephalopachus bancanus; Macaca nemestrina; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rusa unicolor; Trachypithecus cristatus
+2035809,10,0,1,11,Berenicornis comatus; Cephalopachus bancanus; Ciconia stormi; Helarctos malayanus; Macaca fascicularis; Macaca nemestrina; Nycticebus menagensis; Pongo pygmaeus; Rhabdotorrhinus corrugatus
+1683571,8,1,2,11,Anthracoceros malayanus; Ciconia stormi; Leptoptilos javanicus; Macaca fascicularis; Pongo pygmaeus; Psittacula longicauda
+7705133,10,1,0,11,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Leptoptilos javanicus; Macaca nemestrina; Nisaetus nanus; Pongo pygmaeus; Psittacula longicauda; Rhabdotorrhinus corrugatus
+3376,10,1,0,11,Buceros rhinoceros; Cephalopachus bancanus; Naja kaouthia; Ophiophagus hannah; Pongo pygmaeus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+7022665,7,3,1,11,Anorrhinus galeritus; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Psittacula longicauda; Rhabdotorrhinus corrugatus
+1528865,9,2,0,11,Anorrhinus galeritus; Buceros rhinoceros; Cephalopachus bancanus; Nisaetus nanus; Nycticebus menagensis; Rhyticeros undulatus
+3648883,10,1,0,11,Buceros bicornis; Buceros rhinoceros; Muntiacus vaginalis; Naja kaouthia; Presbytis siamensis; Rhyticeros undulatus; Rusa unicolor; Trachypithecus obscurus
+3223412,9,0,2,11,Hylobates lar; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Symphalangus syndactylus
+6037423,7,4,0,11,Buceros rhinoceros; Cephalopachus bancanus; Hylobates lar; Leptoptilos javanicus; Muntiacus vaginalis; Nisaetus nanus; Nycticebus menagensis; Ratufa affinis; Rhabdotorrhinus corrugatus; Symphalangus syndactylus
+6077608,8,1,2,11,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Ciconia stormi; Nisaetus nanus; Psittacula longicauda; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+4983620,7,3,1,11,Anorrhinus galeritus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda; Rusa unicolor
+3025648,7,1,3,11,Berenicornis comatus; Leptoptilos javanicus; Macaca fascicularis; Macaca nemestrina; Presbytis siamensis; Ratufa bicolor; Rhyticeros undulatus; Rusa unicolor; Symphalangus syndactylus; Trachypithecus obscurus
+3065158,7,2,2,11,Anthracoceros albirostris; Helarctos malayanus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Presbytis siamensis
+1993996,7,0,4,11,Bos gaurus; Buceros bicornis; Elephas maximus; Leptoptilos javanicus; Paradoxurus hermaphroditus; Rusa unicolor; Sus scrofa
+4543841,10,1,0,11,Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Ratufa affinis; Rhabdotorrhinus corrugatus; Spilornis cheela; Symphalangus syndactylus
+10144409,10,1,0,11,Anthracoceros malayanus; Cephalopachus bancanus; Hylobates funereus; Nisaetus nanus; Pongo pygmaeus; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus
+9643221,6,2,2,10,Anorrhinus galeritus; Cephalopachus bancanus; Ciconia stormi; Macaca nemestrina; Muntiacus vaginalis; Nasalis larvatus; Presbytis siamensis; Ratufa affinis; Symphalangus syndactylus; Varanus salvator
+4609202,8,0,2,10,Lutra perspicillata; Macaca fascicularis; Psittacula longicauda; Sus scrofa; Varanus salvator
+6243274,9,1,0,10,Cephalopachus bancanus; Hylobates funereus; Macaca nemestrina; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Symphalangus syndactylus
+748483,8,0,2,10,Bos gaurus; Buceros bicornis; Elephas maximus; Leptoptilos javanicus; Muntiacus vaginalis; Ratufa bicolor; Spilornis cheela
+2007938,6,1,3,10,Helarctos malayanus; Hylobates lar; Macaca nemestrina; Muntiacus vaginalis; Paradoxurus hermaphroditus; Presbytis siamensis; Rusa unicolor; Symphalangus syndactylus
+7602668,6,1,3,10,Anthracoceros malayanus; Helarctos malayanus; Hylobates funereus; Hylobates lar; Presbytis rubicunda; Presbytis siamensis; Ratufa bicolor; Rhyticeros undulatus; Symphalangus syndactylus; Varanus salvator
+3349980,8,1,1,10,Buceros bicornis; Leptoptilos javanicus; Macaca fascicularis; Pongo pygmaeus; Ratufa bicolor; Spilornis cheela
+3499217,5,1,4,10,Bos gaurus; Leptoptilos javanicus; Lutra perspicillata; Muntiacus vaginalis; Paradoxurus hermaphroditus; Ratufa bicolor; Spilornis cheela
+587132,6,0,4,10,Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Ratufa affinis; Rusa unicolor
+3347961,9,1,0,10,Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Rhyticeros undulatus; Symphalangus syndactylus
+10009150,9,1,0,10,Buceros rhinoceros; Ciconia stormi; Hylobates lar; Muntiacus vaginalis; Nasalis larvatus; Nisaetus nanus; Psittacula longicauda
+4851886,4,6,0,10,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Nisaetus nanus; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+4236014,4,6,0,10,Buceros bicornis; Helarctos malayanus; Ratufa bicolor; Rhyticeros undulatus; Trachypithecus obscurus
+4516826,7,2,1,10,Berenicornis comatus; Bos gaurus; Buceros rhinoceros; Cephalopachus bancanus; Helarctos malayanus; Hylobates funereus; Pongo pygmaeus; Symphalangus syndactylus
+5311979,8,2,0,10,Nasalis larvatus; Pongo pygmaeus; Presbytis siamensis; Ratufa bicolor; Rusa unicolor; Trachypithecus cristatus
+10992949,7,0,3,10,Anorrhinus galeritus; Anthracoceros malayanus; Cephalopachus bancanus; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Symphalangus syndactylus
+9120843,8,1,1,10,Bos gaurus; Buceros bicornis; Elephas maximus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Rusa unicolor; Spilornis cheela
+2305367,7,3,0,10,Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda; Trachypithecus cristatus
+1078106,4,3,3,10,Bos gaurus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Rhyticeros undulatus; Spilornis cheela
+8577948,9,0,1,10,Anthracoceros malayanus; Cephalopachus bancanus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus
+8419016,8,2,0,10,Helarctos malayanus; Hylobates lar; Lutra perspicillata; Muntiacus vaginalis; Naja kaouthia; Rhyticeros undulatus; Rusa unicolor; Varanus salvator
+1423584,9,1,0,10,Bos gaurus; Rusa unicolor; Sus scrofa
+3688163,5,0,5,10,Anthracoceros malayanus; Buceros bicornis; Buceros rhinoceros; Macaca fascicularis; Pongo pygmaeus; Ratufa affinis; Rhabdotorrhinus corrugatus; Spilornis cheela; Trachypithecus cristatus
+2675197,5,3,2,10,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus
+1415405,6,4,0,10,Anthracoceros malayanus; Berenicornis comatus; Elephas maximus; Hylobates lar; Leptoptilos javanicus; Presbytis siamensis; Ratufa bicolor; Rusa unicolor; Symphalangus syndactylus
+15211,5,1,4,10,Anthracoceros albirostris; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Ratufa affinis; Rhabdotorrhinus corrugatus; Rusa unicolor; Trachypithecus obscurus
+144442,8,0,2,10,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Rhabdotorrhinus corrugatus
+5559374,8,1,1,10,Anthracoceros malayanus; Cephalopachus bancanus; Ciconia stormi; Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Nycticebus menagensis; Presbytis rubicunda
+3592508,9,0,1,10,Anthracoceros albirostris; Buceros bicornis; Leptoptilos javanicus; Macaca fascicularis; Rhyticeros undulatus; Rusa unicolor; Symphalangus syndactylus; Trachypithecus obscurus
+560621,6,4,0,10,Anorrhinus galeritus; Anthracoceros albirostris; Hylobates lar; Presbytis siamensis; Psittacula longicauda; Ratufa affinis; Symphalangus syndactylus
+4303576,9,1,0,10,Berenicornis comatus; Bos gaurus; Ciconia stormi; Leptoptilos javanicus; Muntiacus vaginalis; Nasalis larvatus; Pongo pygmaeus; Rhabdotorrhinus corrugatus; Rusa unicolor
+2463544,7,3,0,10,Anthracoceros malayanus; Lutra perspicillata; Macaca nemestrina; Nisaetus nanus; Psittacula longicauda; Ratufa affinis; Spilornis cheela; Varanus salvator
+2424427,8,1,1,10,Berenicornis comatus; Cephalopachus bancanus; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus
+4494097,7,3,0,10,Bos gaurus; Leptoptilos javanicus; Muntiacus vaginalis; Naja kaouthia; Ophiophagus hannah; Rusa unicolor
+9725796,7,2,1,10,Bos gaurus; Buceros bicornis; Helarctos malayanus; Macaca fascicularis; Muntiacus vaginalis; Trachypithecus obscurus; Varanus salvator
+1669411,6,1,2,9,Berenicornis comatus; Ciconia stormi; Helarctos malayanus; Hylobates funereus; Lutra perspicillata; Prionailurus bengalensis; Ratufa affinis; Ratufa bicolor
+1686887,8,0,1,9,Ciconia stormi; Hylobates lar; Leptoptilos javanicus; Macaca nemestrina; Nisaetus nanus; Ratufa affinis; Ratufa bicolor
+1749846,8,0,1,9,Anthracoceros malayanus; Buceros rhinoceros; Hylobates funereus; Nasalis larvatus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+164735,8,1,0,9,Anorrhinus galeritus; Anthracoceros albirostris; Ciconia stormi; Nasalis larvatus; Ratufa affinis; Rhabdotorrhinus corrugatus; Varanus salvator
+7540047,7,0,2,9,Berenicornis comatus; Nycticebus menagensis; Pongo pygmaeus; Presbytis siamensis; Prionailurus bengalensis; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus cristatus
+75421,6,1,2,9,Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Nisaetus nanus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+4557115,6,3,0,9,Anthracoceros albirostris; Buceros bicornis; Ciconia stormi; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda
+20260,7,1,1,9,Berenicornis comatus; Presbytis siamensis; Spilornis cheela; Sus scrofa; Symphalangus syndactylus
+3011769,6,2,1,9,Anthracoceros malayanus; Helarctos malayanus; Hylobates lar; Nasalis larvatus; Pongo pygmaeus; Ratufa bicolor; Rhabdotorrhinus corrugatus
+6250688,6,3,0,9,Buceros bicornis; Elephas maximus; Leptoptilos javanicus; Muntiacus vaginalis; Ratufa bicolor; Rusa unicolor; Spilornis cheela
+6261073,6,2,1,9,Anorrhinus galeritus; Buceros rhinoceros; Hylobates funereus; Macaca fascicularis; Nisaetus nanus; Pongo pygmaeus; Rhabdotorrhinus corrugatus
+4539212,3,2,4,9,Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Leptoptilos javanicus; Naja kaouthia; Nasalis larvatus; Nisaetus nanus; Rhyticeros undulatus
+9626438,3,6,0,9,Naja kaouthia; Ophiophagus hannah
+9632830,6,2,1,9,Berenicornis comatus; Buceros rhinoceros; Hylobates lar; Leptoptilos javanicus; Presbytis siamensis; Ratufa affinis; Ratufa bicolor; Symphalangus syndactylus
+6718234,7,1,1,9,Anorrhinus galeritus; Anthracoceros malayanus; Cephalopachus bancanus; Ciconia stormi; Helarctos malayanus; Macaca nemestrina; Nisaetus nanus; Psittacula longicauda; Ratufa affinis
+769885,6,1,2,9,Anorrhinus galeritus; Hylobates funereus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Trachypithecus cristatus
+7610151,4,0,5,9,Bos gaurus; Buceros bicornis; Muntiacus vaginalis; Paradoxurus hermaphroditus
+5838333,7,2,0,9,Anthracoceros malayanus; Cephalopachus bancanus; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Presbytis siamensis; Ratufa affinis; Trachypithecus obscurus
+6030784,8,1,0,9,Anorrhinus galeritus; Cephalopachus bancanus; Ciconia stormi; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus
+1887724,5,4,0,9,Naja kaouthia; Ophiophagus hannah
+5540001,5,0,4,9,Helarctos malayanus; Muntiacus vaginalis; Ophiophagus hannah; Paradoxurus hermaphroditus; Presbytis siamensis; Prionailurus bengalensis; Ratufa bicolor; Symphalangus syndactylus
+83288,6,2,1,9,Berenicornis comatus; Buceros rhinoceros; Macaca nemestrina; Presbytis siamensis; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus
+2168790,5,2,2,9,Buceros bicornis; Cephalopachus bancanus; Nasalis larvatus; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Symphalangus syndactylus; Trachypithecus cristatus
+2298124,7,1,1,9,Buceros rhinoceros; Leptoptilos javanicus; Macaca fascicularis; Presbytis siamensis; Psittacula longicauda; Rhyticeros undulatus; Spilornis cheela
+7978178,7,2,0,9,Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Nycticebus menagensis
+5693965,6,0,3,9,Anorrhinus galeritus; Helarctos malayanus; Hylobates lar; Naja kaouthia; Paradoxurus hermaphroditus; Ratufa bicolor; Rhyticeros undulatus
+5648183,7,2,0,9,Macaca nemestrina; Nasalis larvatus; Nycticebus menagensis; Ratufa bicolor; Trachypithecus cristatus; Trachypithecus obscurus; Varanus salvator
+5379060,5,1,3,9,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Hylobates funereus; Ratufa affinis; Rhabdotorrhinus corrugatus
+5349844,8,1,0,9,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus; Nisaetus nanus; Psittacula longicauda; Ratufa affinis; Spilornis cheela
+1411552,8,1,0,9,Ophiophagus hannah; Paradoxurus hermaphroditus; Prionailurus bengalensis; Ratufa bicolor
+8408220,7,0,2,9,Anorrhinus galeritus; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Ratufa bicolor; Rhyticeros undulatus; Symphalangus syndactylus
+277409,6,0,3,9,Ciconia stormi; Nasalis larvatus; Pongo pygmaeus; Ratufa bicolor; Rhyticeros undulatus; Varanus salvator
+2798400,7,2,0,9,Buceros bicornis; Hylobates lar; Lutra perspicillata; Rusa unicolor; Varanus salvator
+6490,8,1,0,9,Bos gaurus; Buceros bicornis; Elephas maximus; Lutra perspicillata; Macaca fascicularis; Psittacula longicauda; Spilornis cheela
+6514182,5,4,0,9,Anthracoceros albirostris; Bos gaurus; Elephas maximus; Leptoptilos javanicus; Naja kaouthia; Ophiophagus hannah; Spilornis cheela
+5467443,7,2,0,9,Bos gaurus; Buceros bicornis; Elephas maximus; Muntiacus vaginalis; Naja kaouthia; Ophiophagus hannah; Rhyticeros undulatus
+8180686,7,2,0,9,Anorrhinus galeritus; Hylobates funereus; Muntiacus vaginalis; Nisaetus nanus; Paradoxurus hermaphroditus; Presbytis rubicunda; Ratufa affinis
+2155570,4,4,1,9,Buceros rhinoceros; Hylobates lar; Lutra perspicillata; Muntiacus vaginalis; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda; Trachypithecus cristatus
+730306,7,2,0,9,Hylobates lar; Leptoptilos javanicus; Lutra perspicillata; Macaca nemestrina; Psittacula longicauda; Trachypithecus obscurus; Varanus salvator
+5715158,7,2,0,9,Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Pongo pygmaeus; Presbytis rubicunda; Trachypithecus cristatus; Varanus salvator
+1474212,5,0,4,9,Anorrhinus galeritus; Anthracoceros albirostris; Buceros rhinoceros; Cephalopachus bancanus; Macaca nemestrina; Nycticebus menagensis; Presbytis rubicunda; Trachypithecus cristatus
+11320053,6,2,1,9,Berenicornis comatus; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Presbytis rubicunda; Ratufa affinis; Rhabdotorrhinus corrugatus; Spilornis cheela
+1244500,7,1,1,9,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Ciconia stormi; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+418173,7,1,1,9,Bos gaurus; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Leptoptilos javanicus; Muntiacus vaginalis; Pongo pygmaeus; Rhabdotorrhinus corrugatus
+4126754,8,0,1,9,Elephas maximus; Hylobates funereus; Macaca nemestrina; Pongo pygmaeus; Presbytis rubicunda; Presbytis siamensis; Prionailurus bengalensis; Ratufa affinis
+922298,6,2,1,9,Anthracoceros albirostris; Anthracoceros malayanus; Ciconia stormi; Hylobates funereus; Pongo pygmaeus; Presbytis rubicunda; Rhyticeros undulatus; Symphalangus syndactylus
+2393417,7,0,2,9,Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Hylobates funereus; Ophiophagus hannah; Presbytis rubicunda; Trachypithecus cristatus
+2742083,6,1,2,9,Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Elephas maximus; Hylobates funereus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+6549401,5,2,2,9,Anorrhinus galeritus; Ciconia stormi; Pongo pygmaeus; Presbytis rubicunda; Psittacula longicauda; Ratufa affinis; Trachypithecus cristatus
+3956192,6,3,0,9,Buceros bicornis; Macaca fascicularis; Macaca nemestrina; Muntiacus vaginalis; Presbytis rubicunda; Symphalangus syndactylus; Trachypithecus cristatus; Trachypithecus obscurus
+9127722,8,1,0,9,Macaca nemestrina; Psittacula longicauda; Ratufa bicolor; Trachypithecus obscurus
+5406075,7,1,1,9,Helarctos malayanus; Hylobates lar; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Spilornis cheela
+4354237,8,0,1,9,Anthracoceros malayanus; Ciconia stormi; Naja kaouthia; Ratufa affinis; Rhabdotorrhinus corrugatus
+4276218,8,1,0,9,Cephalopachus bancanus; Hylobates funereus; Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda; Trachypithecus cristatus; Trachypithecus obscurus
+4213402,4,0,5,9,Buceros rhinoceros; Macaca nemestrina; Nisaetus nanus; Ophiophagus hannah; Psittacula longicauda
+4867313,8,0,1,9,Anorrhinus galeritus; Bos gaurus; Buceros bicornis; Buceros rhinoceros; Elephas maximus; Hylobates lar; Paradoxurus hermaphroditus; Rusa unicolor; Trachypithecus obscurus
+4277199,6,1,2,9,Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nasalis larvatus; Presbytis rubicunda
+4401155,8,1,0,9,Hylobates lar; Muntiacus vaginalis; Nisaetus nanus; Prionailurus bengalensis; Ratufa bicolor; Rhyticeros undulatus
+4629307,4,4,1,9,Cephalopachus bancanus; Helarctos malayanus; Naja kaouthia; Nisaetus nanus; Nycticebus menagensis; Ophiophagus hannah; Presbytis siamensis; Symphalangus syndactylus
+975616,5,2,1,8,Bos gaurus; Buceros bicornis; Muntiacus vaginalis; Paradoxurus hermaphroditus; Psittacula longicauda; Ratufa bicolor; Rhyticeros undulatus
+45036,7,1,0,8,Anthracoceros malayanus; Macaca fascicularis; Nisaetus nanus; Presbytis siamensis
+4712538,7,0,1,8,Bos gaurus; Leptoptilos javanicus; Paradoxurus hermaphroditus; Rusa unicolor
+2452470,6,1,1,8,Anthracoceros malayanus; Macaca nemestrina; Nisaetus nanus; Ratufa affinis; Ratufa bicolor; Spilornis cheela; Trachypithecus obscurus
+2421647,4,1,3,8,Helarctos malayanus; Hylobates lar; Ophiophagus hannah; Prionailurus bengalensis; Ratufa bicolor; Trachypithecus obscurus
+2477,5,2,1,8,Bos gaurus; Helarctos malayanus; Presbytis siamensis; Prionailurus bengalensis; Ratufa bicolor; Rusa unicolor
+6646640,7,1,0,8,Buceros rhinoceros; Elephas maximus; Nasalis larvatus; Pongo pygmaeus; Rhabdotorrhinus corrugatus; Trachypithecus cristatus; Varanus salvator
+2405914,4,0,4,8,Paradoxurus hermaphroditus; Prionailurus bengalensis
+744893,7,0,1,8,Buceros rhinoceros; Cephalopachus bancanus; Lutra perspicillata; Nycticebus menagensis; Psittacula longicauda; Ratufa affinis; Symphalangus syndactylus; Trachypithecus obscurus
+6218079,6,1,1,8,Anthracoceros albirostris; Anthracoceros malayanus; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus
+742725,6,0,2,8,Leptoptilos javanicus; Rhyticeros undulatus; Symphalangus syndactylus; Trachypithecus cristatus
+6214689,7,1,0,8,Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rusa unicolor
+108966,5,2,1,8,Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Leptoptilos javanicus; Muntiacus vaginalis; Psittacula longicauda
+725730,7,1,0,8,Elephas maximus; Hylobates lar; Muntiacus vaginalis; Ophiophagus hannah; Ratufa bicolor; Spilornis cheela
+645653,7,1,0,8,Anthracoceros malayanus; Buceros bicornis; Buceros rhinoceros; Ciconia stormi; Nasalis larvatus; Presbytis siamensis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+2137276,7,1,0,8,Bos gaurus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Rusa unicolor
+72370,7,1,0,8,Cephalopachus bancanus; Hylobates funereus; Nasalis larvatus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis; Trachypithecus cristatus
+1998322,7,0,1,8,Bos gaurus; Hylobates lar; Lutra perspicillata; Macaca nemestrina; Ratufa affinis
+6304010,1,0,7,8,Ciconia stormi; Macaca nemestrina; Pongo pygmaeus
+6280264,3,5,0,8,Elephas maximus; Hylobates lar; Naja kaouthia; Presbytis siamensis; Rhyticeros undulatus; Symphalangus syndactylus
+7387743,5,0,3,8,Anthracoceros malayanus; Cephalopachus bancanus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Rhyticeros undulatus
+9330842,3,4,1,8,Macaca nemestrina; Ratufa bicolor; Symphalangus syndactylus
+6433964,4,3,1,8,Anorrhinus galeritus; Cephalopachus bancanus; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Ratufa affinis; Trachypithecus cristatus
+2393249,4,3,1,8,Buceros rhinoceros; Ratufa affinis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Spilornis cheela
+432605,7,0,1,8,Prionailurus bengalensis; Spilornis cheela
+938411,5,0,3,8,Cephalopachus bancanus; Macaca fascicularis; Muntiacus vaginalis; Nasalis larvatus; Pongo pygmaeus; Rusa unicolor; Trachypithecus cristatus
+9354914,3,3,2,8,Berenicornis comatus; Cephalopachus bancanus; Ciconia stormi; Nisaetus nanus; Rhabdotorrhinus corrugatus; Symphalangus syndactylus; Trachypithecus cristatus
+5065943,4,1,3,8,Leptoptilos javanicus; Paradoxurus hermaphroditus; Ratufa bicolor; Rhyticeros undulatus
+2264192,6,2,0,8,Berenicornis comatus; Buceros bicornis; Helarctos malayanus; Hylobates lar; Rhyticeros undulatus; Trachypithecus obscurus
+7092569,5,1,2,8,Anthracoceros albirostris; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Nasalis larvatus; Nisaetus nanus; Varanus salvator
+22312,7,0,1,8,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Hylobates funereus; Pongo pygmaeus; Presbytis rubicunda
+2087924,6,0,2,8,Bos gaurus; Buceros bicornis; Elephas maximus; Muntiacus vaginalis
+5171589,6,0,2,8,Anthracoceros malayanus; Berenicornis comatus; Ciconia stormi; Psittacula longicauda; Ratufa affinis
+3605844,3,1,4,8,Bos gaurus; Buceros bicornis; Hylobates funereus; Rhyticeros undulatus; Spilornis cheela; Varanus salvator
+3925978,5,0,3,8,Bos gaurus; Macaca fascicularis; Rusa unicolor; Trachypithecus obscurus; Varanus salvator
+1430307,3,5,0,8,Anorrhinus galeritus; Buceros rhinoceros; Macaca nemestrina; Presbytis siamensis; Ratufa bicolor; Symphalangus syndactylus
+10066092,6,1,1,8,Anthracoceros albirostris; Buceros rhinoceros; Lutra perspicillata; Presbytis siamensis; Psittacula longicauda; Trachypithecus obscurus
+995117,5,1,2,8,Anorrhinus galeritus; Buceros rhinoceros; Ciconia stormi; Leptoptilos javanicus; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Rhyticeros undulatus
+1468127,4,2,2,8,Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Nasalis larvatus; Pongo pygmaeus
+10536445,6,1,1,8,Anthracoceros malayanus; Berenicornis comatus; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Trachypithecus obscurus
+991814,3,2,3,8,Bos gaurus; Leptoptilos javanicus; Muntiacus vaginalis; Rusa unicolor; Spilornis cheela; Sus scrofa
+1766821,4,0,4,8,Anorrhinus galeritus; Anthracoceros malayanus; Macaca nemestrina; Nisaetus nanus; Presbytis rubicunda; Ratufa affinis; Rhyticeros undulatus
+59695,6,1,1,8,Elephas maximus; Lutra perspicillata; Paradoxurus hermaphroditus; Presbytis siamensis; Prionailurus bengalensis; Rusa unicolor; Symphalangus syndactylus
+5806146,4,1,3,8,Anthracoceros albirostris; Hylobates lar; Muntiacus vaginalis; Nasalis larvatus; Ratufa bicolor; Trachypithecus cristatus; Varanus salvator
+7845181,4,3,1,8,Hylobates lar; Macaca fascicularis; Nasalis larvatus; Presbytis rubicunda; Presbytis siamensis; Symphalangus syndactylus; Trachypithecus obscurus
+5759209,4,2,2,8,Hylobates funereus; Nasalis larvatus; Nycticebus menagensis; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+5783280,7,1,0,8,Bos gaurus; Elephas maximus; Sus scrofa
+5888302,7,0,1,8,Leptoptilos javanicus; Presbytis siamensis; Psittacula longicauda; Rhyticeros undulatus; Symphalangus syndactylus
+7756621,3,3,2,8,Anorrhinus galeritus; Berenicornis comatus; Helarctos malayanus; Lutra perspicillata; Muntiacus vaginalis; Presbytis rubicunda; Psittacula longicauda
+3449884,6,0,2,8,Anorrhinus galeritus; Buceros rhinoceros; Helarctos malayanus; Hylobates lar; Macaca nemestrina; Presbytis siamensis; Ratufa bicolor
+1792110,6,0,2,8,Bos gaurus; Helarctos malayanus; Macaca nemestrina; Presbytis rubicunda; Presbytis siamensis; Ratufa affinis; Trachypithecus obscurus
+1966582,3,3,2,8,Anorrhinus galeritus; Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus; Presbytis rubicunda
+19436,5,1,2,8,Anthracoceros albirostris; Elephas maximus; Lutra perspicillata; Muntiacus vaginalis; Varanus salvator
+767530,4,2,2,8,Hylobates funereus; Muntiacus vaginalis; Naja kaouthia; Nycticebus menagensis; Ratufa affinis; Ratufa bicolor; Varanus salvator
+761383,5,1,2,8,Helarctos malayanus; Muntiacus vaginalis; Presbytis siamensis; Prionailurus bengalensis; Ratufa bicolor; Symphalangus syndactylus; Trachypithecus obscurus
+5956273,7,1,0,8,Bos gaurus; Elephas maximus; Leptoptilos javanicus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Rusa unicolor
+327568,6,1,1,8,Anthracoceros malayanus; Leptoptilos javanicus; Muntiacus vaginalis; Nisaetus nanus; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus; Rusa unicolor
+8738421,4,4,0,8,Anorrhinus galeritus; Anthracoceros albirostris; Anthracoceros malayanus; Cephalopachus bancanus; Nisaetus nanus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+8674842,3,4,1,8,Anorrhinus galeritus; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Psittacula longicauda; Ratufa affinis; Trachypithecus cristatus
+8703698,5,1,2,8,Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Pongo pygmaeus; Rhabdotorrhinus corrugatus; Rusa unicolor; Trachypithecus cristatus
+4099609,4,2,2,8,Anthracoceros malayanus; Cephalopachus bancanus; Hylobates lar; Nisaetus nanus; Presbytis siamensis; Ratufa affinis; Rhyticeros undulatus; Trachypithecus obscurus
+1005114,3,4,1,8,Hylobates lar; Macaca fascicularis; Muntiacus vaginalis; Naja kaouthia; Ophiophagus hannah; Rusa unicolor; Trachypithecus obscurus
+10561826,6,0,2,8,Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus; Ratufa bicolor
+5677465,7,1,0,8,Cephalopachus bancanus; Hylobates funereus; Muntiacus vaginalis; Pongo pygmaeus; Ratufa affinis; Trachypithecus cristatus
+1549290,5,0,3,8,Anthracoceros malayanus; Macaca fascicularis; Macaca nemestrina; Rhabdotorrhinus corrugatus; Symphalangus syndactylus; Trachypithecus cristatus
+2113143,1,4,3,8,Bos gaurus; Elephas maximus; Lutra perspicillata; Paradoxurus hermaphroditus
+1879421,6,1,1,8,Bos gaurus; Lutra perspicillata; Muntiacus vaginalis; Nasalis larvatus; Paradoxurus hermaphroditus; Ratufa affinis; Rusa unicolor; Trachypithecus cristatus
+6219334,5,0,2,7,Hylobates funereus; Leptoptilos javanicus; Presbytis rubicunda; Trachypithecus obscurus
+7385709,6,0,1,7,Anthracoceros albirostris; Buceros rhinoceros; Ciconia stormi; Hylobates lar; Nasalis larvatus; Rhabdotorrhinus corrugatus; Trachypithecus obscurus
+515781,6,0,1,7,Cephalopachus bancanus; Hylobates funereus; Macaca nemestrina; Ratufa affinis; Rusa unicolor; Trachypithecus cristatus
+8834509,6,0,1,7,Elephas maximus; Lutra perspicillata; Muntiacus vaginalis; Sus scrofa; Trachypithecus obscurus
+4137598,6,1,0,7,Bos gaurus; Ciconia stormi; Ophiophagus hannah; Presbytis siamensis; Ratufa affinis
+10844814,6,1,0,7,Anthracoceros malayanus; Cephalopachus bancanus; Macaca nemestrina; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda
+960723,3,3,1,7,Buceros rhinoceros; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Pongo pygmaeus
+4724286,5,1,1,7,Anorrhinus galeritus; Anthracoceros albirostris; Buceros bicornis; Leptoptilos javanicus; Macaca nemestrina; Pongo pygmaeus; Prionailurus bengalensis
+2597203,4,0,3,7,Buceros rhinoceros; Ciconia stormi; Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda
+2506414,3,0,4,7,Naja kaouthia; Ophiophagus hannah; Prionailurus bengalensis
+479865,2,5,0,7,Hylobates funereus; Macaca nemestrina; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis
+41338,5,1,1,7,Ciconia stormi; Hylobates funereus; Hylobates lar; Macaca fascicularis; Muntiacus vaginalis; Rhabdotorrhinus corrugatus
+9795825,6,0,1,7,Buceros bicornis; Helarctos malayanus; Presbytis siamensis; Rhabdotorrhinus corrugatus; Rhyticeros undulatus; Symphalangus syndactylus
+10199727,1,4,2,7,Anthracoceros albirostris; Cephalopachus bancanus; Nisaetus nanus; Nycticebus menagensis; Pongo pygmaeus; Ratufa affinis; Rhyticeros undulatus
+9780288,4,3,0,7,Anthracoceros malayanus; Nasalis larvatus; Pongo pygmaeus; Ratufa affinis
+9632925,5,0,2,7,Helarctos malayanus; Psittacula longicauda; Ratufa affinis; Trachypithecus obscurus
+9852748,6,0,1,7,Anorrhinus galeritus; Macaca nemestrina; Psittacula longicauda; Ratufa affinis; Trachypithecus cristatus
+108865,5,1,1,7,Anthracoceros albirostris; Ciconia stormi; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda
+4667089,5,1,1,7,Anorrhinus galeritus; Bos gaurus; Hylobates funereus; Pongo pygmaeus; Presbytis rubicunda; Rusa unicolor
+688548,5,0,2,7,Elephas maximus; Helarctos malayanus; Sus scrofa; Trachypithecus obscurus
+9146906,3,3,1,7,Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Lutra perspicillata; Pongo pygmaeus; Psittacula longicauda; Ratufa affinis
+9309639,1,1,5,7,Bos gaurus; Leptoptilos javanicus; Muntiacus vaginalis; Rusa unicolor
+2187313,6,0,1,7,Anorrhinus galeritus; Buceros rhinoceros; Cephalopachus bancanus; Rhyticeros undulatus
+2678669,5,0,2,7,Anthracoceros albirostris; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda; Symphalangus syndactylus; Varanus salvator
+2297440,2,4,1,7,Buceros rhinoceros; Cephalopachus bancanus; Naja kaouthia; Ophiophagus hannah; Prionailurus bengalensis
+282859,4,1,2,7,Bos gaurus; Elephas maximus; Helarctos malayanus; Ophiophagus hannah; Paradoxurus hermaphroditus; Prionailurus bengalensis
+6603065,5,0,2,7,Elephas maximus; Helarctos malayanus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Prionailurus bengalensis; Ratufa bicolor; Trachypithecus obscurus
+6919161,4,0,3,7,Bos gaurus; Lutra perspicillata; Paradoxurus hermaphroditus
+9555681,5,2,0,7,Berenicornis comatus; Lutra perspicillata; Presbytis siamensis; Prionailurus bengalensis; Symphalangus syndactylus
+4345810,6,0,1,7,Helarctos malayanus; Hylobates lar; Macaca nemestrina; Ratufa affinis; Trachypithecus obscurus
+10521631,4,3,0,7,Anorrhinus galeritus; Macaca nemestrina; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus; Ratufa affinis
+5372751,4,0,3,7,Anorrhinus galeritus; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Pongo pygmaeus; Rhabdotorrhinus corrugatus; Rhyticeros undulatus
+8672112,6,1,0,7,Buceros rhinoceros; Cephalopachus bancanus; Elephas maximus; Nycticebus menagensis; Presbytis rubicunda
+3689810,3,1,3,7,Elephas maximus; Helarctos malayanus; Hylobates funereus; Macaca fascicularis; Nisaetus nanus; Presbytis siamensis; Trachypithecus cristatus
+1064404,2,5,0,7,Buceros bicornis; Presbytis siamensis; Rhyticeros undulatus; Symphalangus syndactylus; Varanus salvator
+3550339,2,5,0,7,Buceros bicornis; Elephas maximus; Hylobates lar; Presbytis siamensis; Ratufa bicolor; Symphalangus syndactylus
+8249140,2,4,1,7,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Nisaetus nanus; Ratufa affinis; Spilornis cheela; Trachypithecus cristatus
+390749,6,1,0,7,Anorrhinus galeritus; Anthracoceros albirostris; Cephalopachus bancanus; Helarctos malayanus; Ratufa affinis; Trachypithecus cristatus
+8481994,4,2,1,7,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Leptoptilos javanicus; Rhabdotorrhinus corrugatus
+3929839,6,0,1,7,Anthracoceros albirostris; Berenicornis comatus; Ciconia stormi; Elephas maximus; Macaca fascicularis; Macaca nemestrina; Nycticebus menagensis
+345105,5,0,2,7,Buceros bicornis; Elephas maximus; Hylobates lar; Leptoptilos javanicus; Presbytis siamensis; Varanus salvator
+1645216,6,0,1,7,Bos gaurus; Lutra perspicillata; Macaca nemestrina; Ophiophagus hannah; Paradoxurus hermaphroditus; Trachypithecus obscurus
+3904381,2,5,0,7,Hylobates funereus; Nycticebus menagensis; Presbytis rubicunda; Ratufa affinis
+3679561,6,1,0,7,Cephalopachus bancanus; Elephas maximus; Hylobates funereus; Lutra perspicillata; Pongo pygmaeus; Presbytis rubicunda
+3465472,3,2,2,7,Anthracoceros malayanus; Cephalopachus bancanus; Hylobates funereus; Presbytis siamensis; Ratufa bicolor; Symphalangus syndactylus
+5581604,4,0,3,7,Elephas maximus; Macaca fascicularis; Nasalis larvatus; Pongo pygmaeus; Psittacula longicauda; Trachypithecus cristatus
+1513729,5,1,1,7,Elephas maximus; Leptoptilos javanicus; Macaca fascicularis; Muntiacus vaginalis; Rusa unicolor; Varanus salvator
+1493478,6,0,1,7,Ophiophagus hannah; Prionailurus bengalensis
+114140,5,1,1,7,Cephalopachus bancanus; Macaca nemestrina; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Trachypithecus cristatus
+579708,5,2,0,7,Bos gaurus; Buceros bicornis; Rusa unicolor; Spilornis cheela
+7822332,4,2,1,7,Hylobates lar; Macaca fascicularis; Muntiacus vaginalis; Nycticebus menagensis; Ratufa bicolor; Trachypithecus cristatus
+32483,6,0,1,7,Anthracoceros malayanus; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda
+3282836,6,0,1,7,Cephalopachus bancanus; Ciconia stormi; Macaca nemestrina; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda
+179567,4,1,2,7,Anorrhinus galeritus; Anthracoceros malayanus; Bos gaurus; Buceros bicornis; Helarctos malayanus; Muntiacus vaginalis; Presbytis rubicunda
+1991113,5,1,1,7,Anthracoceros albirostris; Buceros rhinoceros; Hylobates funereus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda
+3203907,4,3,0,7,Bos gaurus; Rusa unicolor; Varanus salvator
+9044902,4,3,0,7,Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis
+6334207,4,2,1,7,Cephalopachus bancanus; Hylobates funereus; Pongo pygmaeus; Presbytis rubicunda; Ratufa affinis; Rusa unicolor
+2404072,3,4,0,7,Lutra perspicillata; Paradoxurus hermaphroditus; Rusa unicolor; Spilornis cheela
+2386849,4,2,1,7,Anthracoceros albirostris; Buceros bicornis; Helarctos malayanus; Hylobates lar; Ratufa bicolor; Rhyticeros undulatus; Varanus salvator
+479031,6,1,0,7,Anthracoceros albirostris; Hylobates lar; Rhyticeros undulatus; Spilornis cheela
+2245036,4,0,3,7,Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Pongo pygmaeus; Trachypithecus cristatus
+1305207,4,0,3,7,Berenicornis comatus; Elephas maximus; Helarctos malayanus; Macaca nemestrina; Naja kaouthia; Paradoxurus hermaphroditus; Symphalangus syndactylus
+7864791,6,0,1,7,Bos gaurus; Hylobates lar; Muntiacus vaginalis; Naja kaouthia; Rhyticeros undulatus; Trachypithecus obscurus
+11218171,6,1,0,7,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Nasalis larvatus; Nycticebus menagensis; Trachypithecus cristatus
+1863192,5,0,2,7,Bos gaurus; Leptoptilos javanicus; Muntiacus vaginalis; Prionailurus bengalensis
+5838870,5,2,0,7,Cephalopachus bancanus; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Ratufa affinis; Spilornis cheela
+38771,6,0,1,7,Elephas maximus; Helarctos malayanus; Macaca fascicularis; Pongo pygmaeus; Presbytis rubicunda; Rusa unicolor; Symphalangus syndactylus
+6739329,6,0,1,7,Macaca fascicularis; Trachypithecus obscurus; Varanus salvator
+6720271,4,1,2,7,Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Psittacula longicauda; Ratufa affinis; Rhabdotorrhinus corrugatus
+6712630,4,2,1,7,Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Lutra perspicillata; Nasalis larvatus; Nisaetus nanus; Ratufa affinis
+5530148,2,1,4,7,Berenicornis comatus; Hylobates funereus; Nisaetus nanus; Pongo pygmaeus; Presbytis rubicunda
+8469178,6,0,1,7,Anthracoceros malayanus; Cephalopachus bancanus; Ciconia stormi; Hylobates funereus; Nasalis larvatus; Nisaetus nanus; Nycticebus menagensis
+8478489,5,0,2,7,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Macaca nemestrina; Nasalis larvatus; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+4083198,5,0,2,7,Bos gaurus; Elephas maximus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Ratufa bicolor
+7521717,5,2,0,7,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Nisaetus nanus; Rhabdotorrhinus corrugatus
+8958252,2,2,3,7,Bos gaurus; Muntiacus vaginalis; Ophiophagus hannah; Prionailurus bengalensis
+435909,4,0,2,6,Cephalopachus bancanus; Nasalis larvatus; Nycticebus menagensis; Pongo pygmaeus
+277257,5,0,1,6,Anthracoceros malayanus; Buceros rhinoceros; Nasalis larvatus; Nisaetus nanus; Presbytis rubicunda; Ratufa affinis
+2539175,4,0,2,6,Buceros bicornis; Hylobates lar; Macaca fascicularis; Trachypithecus obscurus
+7102786,5,0,1,6,Anthracoceros albirostris; Elephas maximus; Macaca fascicularis; Trachypithecus obscurus
+2243,5,1,0,6,Ophiophagus hannah; Pongo pygmaeus; Presbytis rubicunda; Prionailurus bengalensis; Ratufa bicolor; Spilornis cheela
+2482759,5,0,1,6,Berenicornis comatus; Buceros rhinoceros; Cephalopachus bancanus; Macaca fascicularis; Presbytis rubicunda
+688270,4,2,0,6,Bos gaurus; Leptoptilos javanicus; Muntiacus vaginalis; Rusa unicolor; Spilornis cheela
+97441,2,2,2,6,Anorrhinus galeritus; Anthracoceros malayanus; Cephalopachus bancanus; Nisaetus nanus; Ratufa affinis; Trachypithecus cristatus
+108876,5,0,1,6,Anthracoceros malayanus; Berenicornis comatus; Helarctos malayanus; Pongo pygmaeus; Trachypithecus cristatus
+9596151,4,0,2,6,Anorrhinus galeritus; Ciconia stormi; Hylobates funereus; Nisaetus nanus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+4607406,5,0,1,6,Anthracoceros albirostris; Berenicornis comatus; Macaca fascicularis; Psittacula longicauda; Varanus salvator
+10090700,5,1,0,6,Berenicornis comatus; Leptoptilos javanicus; Lutra perspicillata; Trachypithecus cristatus; Varanus salvator
+6543907,3,0,3,6,Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Hylobates funereus; Presbytis rubicunda
+6432142,3,0,3,6,Helarctos malayanus; Macaca nemestrina; Muntiacus vaginalis; Trachypithecus obscurus
+2946478,4,1,1,6,Anthracoceros albirostris; Cephalopachus bancanus; Muntiacus vaginalis; Nisaetus nanus; Ratufa bicolor; Trachypithecus cristatus
+18222,2,3,1,6,Cephalopachus bancanus; Elephas maximus; Presbytis rubicunda; Sus scrofa; Trachypithecus cristatus
+2148789,4,1,1,6,Buceros rhinoceros; Macaca nemestrina; Psittacula longicauda; Symphalangus syndactylus; Varanus salvator
+4981458,3,2,1,6,Anorrhinus galeritus; Berenicornis comatus; Buceros rhinoceros; Hylobates funereus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+7327111,2,0,4,6,Prionailurus bengalensis; Spilornis cheela
+2902883,5,0,1,6,Lutra perspicillata; Varanus salvator
+28663,5,1,0,6,Anthracoceros albirostris; Hylobates lar; Nisaetus nanus; Ratufa affinis; Rhyticeros undulatus; Trachypithecus obscurus
+2753573,5,1,0,6,Ciconia stormi; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Trachypithecus cristatus
+738676,4,2,0,6,Cephalopachus bancanus; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Nasalis larvatus; Ratufa affinis
+6472908,4,2,0,6,Buceros rhinoceros; Lutra perspicillata; Psittacula longicauda; Rusa unicolor
+275040,1,3,2,6,Bos gaurus; Elephas maximus; Paradoxurus hermaphroditus; Rusa unicolor
+2243582,4,2,0,6,Berenicornis comatus; Buceros rhinoceros; Ciconia stormi; Leptoptilos javanicus; Nasalis larvatus; Presbytis rubicunda
+4379810,3,3,0,6,Muntiacus vaginalis; Paradoxurus hermaphroditus; Prionailurus bengalensis
+2341613,5,1,0,6,Bos gaurus; Buceros bicornis; Elephas maximus; Rusa unicolor
+8951407,2,0,4,6,Buceros bicornis; Buceros rhinoceros; Rhabdotorrhinus corrugatus
+7773600,4,1,1,6,Elephas maximus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Presbytis siamensis; Ratufa bicolor; Trachypithecus obscurus
+343277,3,2,1,6,Cephalopachus bancanus; Hylobates funereus; Macaca nemestrina; Ratufa affinis
+4015367,4,0,2,6,Buceros rhinoceros; Leptoptilos javanicus; Nasalis larvatus
+9001805,5,0,1,6,Anorrhinus galeritus; Buceros rhinoceros; Psittacula longicauda; Trachypithecus cristatus
+9035006,5,1,0,6,Anorrhinus galeritus; Berenicornis comatus; Ciconia stormi; Psittacula longicauda
+11054815,3,3,0,6,Anthracoceros malayanus; Buceros rhinoceros; Elephas maximus; Hylobates funereus; Pongo pygmaeus; Ratufa affinis
+7694632,4,0,2,6,Ciconia stormi; Nasalis larvatus; Pongo pygmaeus; Psittacula longicauda; Rhabdotorrhinus corrugatus; Rusa unicolor
+5952514,3,0,3,6,Anthracoceros albirostris; Helarctos malayanus; Presbytis siamensis; Prionailurus bengalensis; Spilornis cheela
+408938,3,0,3,6,Anthracoceros albirostris; Berenicornis comatus; Muntiacus vaginalis; Ophiophagus hannah; Spilornis cheela
+2134938,2,1,3,6,Bos gaurus; Elephas maximus; Leptoptilos javanicus; Lutra perspicillata; Muntiacus vaginalis; Rusa unicolor
+5961264,3,0,3,6,Elephas maximus; Macaca fascicularis; Macaca nemestrina; Prionailurus bengalensis; Ratufa bicolor
+5865900,4,0,2,6,Cephalopachus bancanus; Hylobates funereus; Lutra perspicillata; Pongo pygmaeus; Ratufa affinis
+5903963,5,1,0,6,Buceros rhinoceros; Ciconia stormi; Lutra perspicillata; Nasalis larvatus; Nisaetus nanus; Pongo pygmaeus
+5897885,4,2,0,6,Buceros bicornis; Leptoptilos javanicus; Naja kaouthia; Paradoxurus hermaphroditus; Prionailurus bengalensis
+5921917,3,3,0,6,Anthracoceros malayanus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Lutra perspicillata; Rhyticeros undulatus
+1862553,4,0,2,6,Macaca nemestrina; Prionailurus bengalensis; Psittacula longicauda; Trachypithecus obscurus; Varanus salvator
+1847050,4,1,1,6,Macaca nemestrina; Nasalis larvatus; Nycticebus menagensis; Sus scrofa; Trachypithecus cristatus; Varanus salvator
+1805517,3,1,2,6,Hylobates funereus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda; Psittacula longicauda
+8558845,4,1,1,6,Buceros rhinoceros; Pongo pygmaeus; Presbytis rubicunda; Prionailurus bengalensis; Sus scrofa
+5268931,4,1,1,6,Anthracoceros albirostris; Leptoptilos javanicus; Lutra perspicillata; Muntiacus vaginalis; Rhyticeros undulatus; Spilornis cheela
+5242416,5,1,0,6,Anorrhinus galeritus; Anthracoceros albirostris; Buceros rhinoceros; Hylobates funereus; Nasalis larvatus; Pongo pygmaeus
+5241137,5,0,1,6,Buceros bicornis; Muntiacus vaginalis; Naja kaouthia; Paradoxurus hermaphroditus; Prionailurus bengalensis
+1768158,5,0,1,6,Buceros rhinoceros; Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus; Trachypithecus cristatus
+178832,5,1,0,6,Hylobates funereus; Presbytis siamensis; Prionailurus bengalensis; Psittacula longicauda
+3988888,3,3,0,6,Anthracoceros albirostris; Helarctos malayanus; Hylobates lar; Macaca fascicularis
+38900,5,0,1,6,Anorrhinus galeritus; Anthracoceros malayanus; Cephalopachus bancanus; Hylobates funereus; Macaca nemestrina; Trachypithecus cristatus
+1594747,3,3,0,6,Elephas maximus; Hylobates funereus; Macaca nemestrina; Ratufa affinis
+173306,3,0,3,6,Elephas maximus; Helarctos malayanus; Hylobates lar; Trachypithecus obscurus
+5680887,1,4,1,6,Hylobates funereus; Nycticebus menagensis; Presbytis rubicunda; Trachypithecus cristatus
+8241778,5,0,1,6,Anthracoceros albirostris; Helarctos malayanus; Rhyticeros undulatus; Trachypithecus obscurus; Varanus salvator
+1688044,5,1,0,6,Anthracoceros albirostris; Psittacula longicauda
+7712827,0,3,3,6,Buceros bicornis; Rhyticeros undulatus
+8085456,5,1,0,6,Helarctos malayanus; Hylobates lar; Macaca nemestrina; Paradoxurus hermaphroditus; Ratufa affinis
+148220,3,3,0,6,Bos gaurus; Elephas maximus; Leptoptilos javanicus; Rusa unicolor; Sus scrofa
+8331826,4,0,2,6,Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Pongo pygmaeus
+5440985,5,1,0,6,Macaca fascicularis; Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus; Trachypithecus cristatus
+9927739,3,1,2,6,Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus; Macaca fascicularis; Pongo pygmaeus; Ratufa affinis
+9940705,3,1,2,6,Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Macaca nemestrina; Ratufa affinis; Trachypithecus obscurus
+8628763,5,0,1,6,Ciconia stormi; Macaca fascicularis; Muntiacus vaginalis; Nisaetus nanus; Nycticebus menagensis; Ratufa bicolor
+144118,4,0,2,6,Bos gaurus; Buceros bicornis; Paradoxurus hermaphroditus; Spilornis cheela
+1385914,4,1,1,6,Anthracoceros albirostris; Buceros rhinoceros; Ciconia stormi; Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda
+14186,1,0,5,6,Buceros bicornis; Spilornis cheela
+1458483,4,0,2,6,Anthracoceros albirostris; Bos gaurus; Muntiacus vaginalis; Prionailurus bengalensis; Rusa unicolor; Trachypithecus obscurus
+8142543,5,0,1,6,Anthracoceros albirostris; Bos gaurus; Helarctos malayanus; Leptoptilos javanicus; Macaca fascicularis; Naja kaouthia
+3784279,1,2,3,6,Leptoptilos javanicus; Muntiacus vaginalis; Presbytis siamensis; Psittacula longicauda; Spilornis cheela; Sus scrofa
+370367,4,0,2,6,Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nycticebus menagensis; Pongo pygmaeus; Presbytis rubicunda
+9485812,5,0,1,6,Anthracoceros albirostris; Leptoptilos javanicus; Lutra perspicillata; Macaca fascicularis; Macaca nemestrina
+951127,5,0,1,6,Bos gaurus; Elephas maximus; Naja kaouthia; Ratufa bicolor; Spilornis cheela
+10512947,4,2,0,6,Cephalopachus bancanus; Paradoxurus hermaphroditus; Symphalangus syndactylus
+10171273,5,0,1,6,Anthracoceros albirostris; Anthracoceros malayanus; Buceros rhinoceros; Pongo pygmaeus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+101268,3,2,0,5,Ciconia stormi; Nasalis larvatus; Rhabdotorrhinus corrugatus
+10124230,3,1,1,5,Anthracoceros malayanus; Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Macaca nemestrina
+10106189,4,1,0,5,Anthracoceros malayanus; Cephalopachus bancanus; Ciconia stormi; Macaca nemestrina; Trachypithecus cristatus
+10536664,1,4,0,5,Ciconia stormi; Hylobates funereus; Pongo pygmaeus; Ratufa affinis
+10593320,2,1,2,5,Bos gaurus; Leptoptilos javanicus; Lutra perspicillata; Ratufa bicolor; Spilornis cheela
+10645256,4,0,1,5,Anthracoceros albirostris; Lutra perspicillata; Varanus salvator
+9529314,2,3,0,5,Lutra perspicillata; Macaca fascicularis; Psittacula longicauda
+9570583,3,2,0,5,Anthracoceros malayanus; Buceros rhinoceros; Ratufa affinis; Rhyticeros undulatus; Varanus salvator
+9705425,4,0,1,5,Buceros bicornis; Buceros rhinoceros; Macaca nemestrina; Rhyticeros undulatus; Rusa unicolor
+10476672,3,0,2,5,Hylobates lar; Naja kaouthia; Presbytis siamensis; Trachypithecus obscurus
+9915400,4,0,1,5,Bos gaurus; Muntiacus vaginalis; Ophiophagus hannah; Paradoxurus hermaphroditus
+9957877,2,0,3,5,Macaca fascicularis; Ophiophagus hannah; Ratufa bicolor
+996512,4,0,1,5,Bos gaurus; Leptoptilos javanicus; Muntiacus vaginalis; Spilornis cheela
+3779492,1,2,2,5,Anthracoceros albirostris; Berenicornis comatus; Hylobates funereus; Ratufa affinis; Trachypithecus cristatus
+1334309,4,1,0,5,Anorrhinus galeritus; Anthracoceros malayanus; Psittacula longicauda; Rhabdotorrhinus corrugatus; Symphalangus syndactylus
+1374382,4,0,1,5,Bos gaurus; Spilornis cheela; Trachypithecus obscurus; Varanus salvator
+3811461,3,1,1,5,Muntiacus vaginalis; Prionailurus bengalensis; Rhyticeros undulatus; Spilornis cheela
+382869,4,0,1,5,Anthracoceros malayanus; Cephalopachus bancanus; Nasalis larvatus; Nisaetus nanus; Rhabdotorrhinus corrugatus
+3880468,3,1,1,5,Berenicornis comatus; Buceros rhinoceros; Hylobates funereus; Pongo pygmaeus
+8399565,3,1,1,5,Cephalopachus bancanus; Macaca nemestrina; Presbytis rubicunda; Ratufa affinis; Trachypithecus cristatus
+8101287,3,1,1,5,Anorrhinus galeritus; Cephalopachus bancanus; Macaca nemestrina; Ratufa bicolor
+8130731,3,0,2,5,Anthracoceros albirostris; Lutra perspicillata; Psittacula longicauda; Symphalangus syndactylus
+1524252,4,0,1,5,Anthracoceros albirostris; Buceros bicornis; Ratufa bicolor; Trachypithecus obscurus; Varanus salvator
+1449645,3,0,2,5,Anthracoceros malayanus; Cephalopachus bancanus; Nisaetus nanus; Nycticebus menagensis; Presbytis rubicunda
+1465242,4,1,0,5,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Nisaetus nanus; Ratufa affinis
+8298776,4,1,0,5,Buceros bicornis; Hylobates lar; Trachypithecus obscurus; Varanus salvator
+8354185,3,2,0,5,Ophiophagus hannah; Paradoxurus hermaphroditus
+5434061,4,1,0,5,Helarctos malayanus; Hylobates funereus; Lutra perspicillata; Pongo pygmaeus; Presbytis siamensis
+36788,4,1,0,5,Cephalopachus bancanus; Nasalis larvatus; Nycticebus menagensis; Ratufa affinis
+1432261,3,1,1,5,Anorrhinus galeritus; Bos gaurus; Buceros bicornis; Nasalis larvatus; Rusa unicolor
+1170084,3,2,0,5,Macaca nemestrina; Nycticebus menagensis; Symphalangus syndactylus; Varanus salvator
+1181027,1,4,0,5,Anorrhinus galeritus; Spilornis cheela
+1269393,4,1,0,5,Macaca fascicularis; Presbytis siamensis; Ratufa bicolor; Rusa unicolor; Symphalangus syndactylus
+8752058,4,0,1,5,Ciconia stormi; Leptoptilos javanicus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+3921764,3,2,0,5,Buceros bicornis; Muntiacus vaginalis; Ophiophagus hannah; Prionailurus bengalensis; Spilornis cheela
+8517639,3,2,0,5,Hylobates lar; Presbytis siamensis; Rusa unicolor; Trachypithecus cristatus; Trachypithecus obscurus
+1603550,2,0,3,5,Ciconia stormi; Hylobates funereus; Nisaetus nanus; Presbytis rubicunda
+1646783,4,1,0,5,Leptoptilos javanicus; Macaca nemestrina; Nasalis larvatus; Trachypithecus cristatus
+7842237,4,0,1,5,Buceros bicornis; Leptoptilos javanicus; Muntiacus vaginalis; Naja kaouthia
+8265134,4,0,1,5,Cephalopachus bancanus; Nasalis larvatus; Pongo pygmaeus; Sus scrofa; Trachypithecus cristatus
+3596813,1,2,2,5,Buceros bicornis; Prionailurus bengalensis; Trachypithecus obscurus
+3611357,1,2,2,5,Cephalopachus bancanus; Ciconia stormi; Nasalis larvatus; Trachypithecus cristatus
+5702552,3,1,1,5,Anthracoceros malayanus; Hylobates funereus; Macaca nemestrina; Nisaetus nanus; Trachypithecus obscurus
+3463101,1,0,4,5,Hylobates lar; Ratufa bicolor; Rhyticeros undulatus; Varanus salvator
+3504483,2,0,3,5,Elephas maximus; Presbytis siamensis; Rusa unicolor
+572465,4,0,1,5,Muntiacus vaginalis; Paradoxurus hermaphroditus
+7819052,4,1,0,5,Anthracoceros albirostris; Ciconia stormi; Leptoptilos javanicus; Rhabdotorrhinus corrugatus; Spilornis cheela
+1325538,3,1,1,5,Bos gaurus; Buceros bicornis; Elephas maximus; Leptoptilos javanicus; Rusa unicolor
+133391,4,0,1,5,Buceros bicornis; Ophiophagus hannah; Prionailurus bengalensis; Ratufa bicolor; Rhyticeros undulatus
+8856478,3,2,0,5,Anorrhinus galeritus; Buceros rhinoceros; Ciconia stormi; Lutra perspicillata; Psittacula longicauda
+11162238,0,1,4,5,Ciconia stormi; Helarctos malayanus; Ophiophagus hannah
+1124519,2,0,3,5,Elephas maximus; Psittacula longicauda; Rusa unicolor
+8901694,2,2,1,5,Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros; Macaca nemestrina; Rhabdotorrhinus corrugatus
+8917981,4,1,0,5,Hylobates lar; Symphalangus syndactylus
+8936339,2,0,3,5,Buceros rhinoceros; Hylobates funereus; Presbytis rubicunda; Ratufa affinis
+1759087,4,1,0,5,Buceros bicornis; Helarctos malayanus; Muntiacus vaginalis; Ratufa bicolor
+7936198,2,2,1,5,Cephalopachus bancanus; Naja kaouthia; Nycticebus menagensis; Pongo pygmaeus; Trachypithecus cristatus
+3408787,4,0,1,5,Buceros bicornis; Elephas maximus; Pongo pygmaeus; Psittacula longicauda
+3413015,3,2,0,5,Nycticebus menagensis; Presbytis siamensis; Prionailurus bengalensis; Trachypithecus cristatus
+3421691,4,1,0,5,Bos gaurus; Buceros bicornis; Elephas maximus
+779678,3,0,2,5,Presbytis siamensis; Psittacula longicauda
+5872793,3,0,2,5,Cephalopachus bancanus; Nycticebus menagensis; Ophiophagus hannah; Ratufa affinis; Symphalangus syndactylus
+1752664,2,2,1,5,Berenicornis comatus; Buceros rhinoceros; Hylobates funereus; Psittacula longicauda; Rhabdotorrhinus corrugatus
+1957891,3,1,1,5,Cephalopachus bancanus; Elephas maximus; Hylobates funereus; Lutra perspicillata; Muntiacus vaginalis
+1101210,4,0,1,5,Helarctos malayanus; Hylobates lar; Ratufa bicolor; Trachypithecus obscurus
+1106349,4,1,0,5,Buceros rhinoceros; Ciconia stormi; Hylobates funereus; Macaca nemestrina; Nasalis larvatus
+4035492,2,1,2,5,Elephas maximus; Nycticebus menagensis; Ratufa affinis; Symphalangus syndactylus
+4055658,3,1,1,5,Bos gaurus; Helarctos malayanus; Macaca nemestrina; Presbytis rubicunda; Rusa unicolor
+2093144,4,0,1,5,Helarctos malayanus; Hylobates lar; Ophiophagus hannah; Trachypithecus obscurus
+2100979,4,1,0,5,Anthracoceros albirostris; Berenicornis comatus; Buceros bicornis; Trachypithecus obscurus
+7539111,1,4,0,5,Anthracoceros malayanus; Macaca nemestrina; Pongo pygmaeus; Presbytis rubicunda
+7570,4,1,0,5,Anorrhinus galeritus; Buceros rhinoceros; Cephalopachus bancanus; Nasalis larvatus; Ratufa affinis
+6195755,3,0,2,5,Anthracoceros albirostris; Bos gaurus; Rusa unicolor
+3130050,3,1,1,5,Buceros bicornis; Elephas maximus; Hylobates lar; Macaca fascicularis
+3150834,4,0,1,5,Muntiacus vaginalis; Prionailurus bengalensis; Spilornis cheela
+5240707,3,1,1,5,Anorrhinus galeritus; Berenicornis comatus; Helarctos malayanus; Hylobates lar; Rhyticeros undulatus
+1090428,3,1,1,5,Anthracoceros malayanus; Buceros rhinoceros; Ciconia stormi; Helarctos malayanus; Rhabdotorrhinus corrugatus
+10906589,4,1,0,5,Buceros bicornis; Hylobates lar; Leptoptilos javanicus; Rusa unicolor
+922012,3,2,0,5,Paradoxurus hermaphroditus; Prionailurus bengalensis; Rusa unicolor
+9225608,4,1,0,5,Anorrhinus galeritus; Anthracoceros malayanus; Hylobates funereus; Presbytis rubicunda; Rhyticeros undulatus
+925480,2,0,3,5,Macaca fascicularis; Symphalangus syndactylus; Trachypithecus cristatus
+9292058,3,1,1,5,Macaca nemestrina; Nycticebus menagensis; Presbytis rubicunda; Presbytis siamensis; Rhabdotorrhinus corrugatus
+413966,3,2,0,5,Nasalis larvatus; Ophiophagus hannah; Ratufa affinis; Symphalangus syndactylus; Trachypithecus cristatus
+4186016,4,1,0,5,Anthracoceros malayanus; Helarctos malayanus; Trachypithecus cristatus
+2174755,4,0,1,5,Cephalopachus bancanus; Helarctos malayanus; Leptoptilos javanicus; Rhyticeros undulatus; Trachypithecus cristatus
+181124,3,2,0,5,Muntiacus vaginalis; Ophiophagus hannah; Paradoxurus hermaphroditus
+6317893,4,0,1,5,Berenicornis comatus; Helarctos malayanus; Hylobates lar; Ratufa bicolor; Varanus salvator
+2842332,3,0,2,5,Buceros bicornis; Leptoptilos javanicus; Macaca fascicularis; Naja kaouthia; Trachypithecus obscurus
+7343713,4,1,0,5,Anthracoceros malayanus; Bos gaurus; Hylobates funereus; Macaca nemestrina
+2867016,2,1,2,5,Ciconia stormi; Ratufa affinis; Ratufa bicolor; Trachypithecus cristatus
+6394512,3,1,1,5,Ophiophagus hannah; Paradoxurus hermaphroditus; Prionailurus bengalensis; Ratufa bicolor
+6408890,4,1,0,5,Bos gaurus; Buceros rhinoceros; Hylobates lar; Muntiacus vaginalis; Trachypithecus obscurus
+6437677,1,4,0,5,Lutra perspicillata; Muntiacus vaginalis; Presbytis siamensis; Sus scrofa
+5033545,4,1,0,5,Leptoptilos javanicus; Paradoxurus hermaphroditus
+5039333,2,1,2,5,Pongo pygmaeus; Ratufa affinis; Rhabdotorrhinus corrugatus; Spilornis cheela
+4747916,3,2,0,5,Bos gaurus; Elephas maximus; Rhyticeros undulatus; Trachypithecus obscurus
+937983,4,1,0,5,Ciconia stormi; Macaca nemestrina; Pongo pygmaeus; Trachypithecus cristatus
+942407,1,1,3,5,Nasalis larvatus; Pongo pygmaeus; Spilornis cheela
+10671888,3,2,0,5,Macaca fascicularis; Muntiacus vaginalis; Rusa unicolor
+4826141,3,0,2,5,Anthracoceros albirostris; Lutra perspicillata; Varanus salvator
+6768178,4,1,0,5,Leptoptilos javanicus; Rusa unicolor
+709244,3,0,2,5,Anthracoceros albirostris; Ratufa bicolor; Rhyticeros undulatus; Spilornis cheela
+2294955,4,0,1,5,Hylobates funereus; Presbytis rubicunda; Ratufa affinis; Trachypithecus cristatus
+7220588,3,2,0,5,Buceros bicornis; Presbytis siamensis; Trachypithecus obscurus
+2532677,4,0,1,5,Macaca fascicularis; Psittacula longicauda; Rhabdotorrhinus corrugatus; Spilornis cheela; Symphalangus syndactylus
+6672036,4,1,0,5,Anthracoceros albirostris; Rhabdotorrhinus corrugatus; Rusa unicolor; Spilornis cheela
+6682510,4,0,1,5,Elephas maximus; Hylobates lar; Prionailurus bengalensis; Rhyticeros undulatus
+2761270,2,2,1,5,Hylobates lar; Lutra perspicillata; Macaca nemestrina; Muntiacus vaginalis; Symphalangus syndactylus
+2744545,3,2,0,5,Nasalis larvatus; Pongo pygmaeus
+7015752,4,0,1,5,Berenicornis comatus; Cephalopachus bancanus; Hylobates funereus; Pongo pygmaeus; Rhabdotorrhinus corrugatus
+7024292,3,2,0,5,Ophiophagus hannah; Prionailurus bengalensis; Ratufa bicolor; Trachypithecus obscurus
+7069486,2,2,1,5,Helarctos malayanus; Presbytis siamensis; Symphalangus syndactylus; Trachypithecus cristatus
+230012,4,1,0,5,Muntiacus vaginalis; Prionailurus bengalensis; Spilornis cheela; Sus scrofa
+2305083,3,0,2,5,Nycticebus menagensis; Presbytis rubicunda; Rusa unicolor; Varanus salvator
+10019262,3,2,0,5,Anthracoceros malayanus; Buceros rhinoceros; Presbytis rubicunda; Psittacula longicauda; Rhyticeros undulatus
+459143,4,0,1,5,Macaca nemestrina; Muntiacus vaginalis; Nasalis larvatus; Presbytis siamensis; Ratufa bicolor
+4343997,4,1,0,5,Helarctos malayanus; Hylobates lar; Ratufa bicolor; Trachypithecus cristatus
+1026835,3,1,1,5,Berenicornis comatus; Hylobates lar; Nisaetus nanus; Rhyticeros undulatus
+10301172,3,2,0,5,Ciconia stormi; Hylobates lar; Leptoptilos javanicus; Rhyticeros undulatus; Symphalangus syndactylus
+9775230,4,1,0,5,Buceros bicornis; Leptoptilos javanicus; Paradoxurus hermaphroditus; Rhyticeros undulatus
+4617558,4,0,1,5,Ciconia stormi; Hylobates funereus; Presbytis rubicunda; Rhabdotorrhinus corrugatus; Rusa unicolor
+979636,2,2,1,5,Leptoptilos javanicus; Presbytis siamensis; Psittacula longicauda; Ratufa bicolor; Rusa unicolor
+9819726,3,1,1,5,Anorrhinus galeritus; Buceros rhinoceros; Cephalopachus bancanus; Ciconia stormi; Ratufa affinis
+98825,2,1,1,4,Bos gaurus; Muntiacus vaginalis; Prionailurus bengalensis; Ratufa bicolor
+9965855,2,2,0,4,Bos gaurus; Elephas maximus; Spilornis cheela
+10016874,3,1,0,4,Buceros bicornis; Hylobates lar; Rhyticeros undulatus; Varanus salvator
+9927868,3,1,0,4,Elephas maximus; Leptoptilos javanicus; Lutra perspicillata; Muntiacus vaginalis
+10031369,2,0,2,4,Anorrhinus galeritus; Buceros rhinoceros; Trachypithecus cristatus
+4630377,1,2,1,4,Anthracoceros albirostris; Bos gaurus; Buceros bicornis; Lutra perspicillata
+10034686,3,0,1,4,Buceros rhinoceros; Ciconia stormi; Nasalis larvatus; Ratufa affinis
+7485527,3,0,1,4,Elephas maximus; Helarctos malayanus; Hylobates lar
+7489689,2,2,0,4,Buceros bicornis; Leptoptilos javanicus; Spilornis cheela
+220795,1,3,0,4,Lutra perspicillata; Psittacula longicauda; Varanus salvator
+2071793,2,1,1,4,Helarctos malayanus; Macaca nemestrina; Prionailurus bengalensis
+2078240,3,1,0,4,Anthracoceros albirostris; Leptoptilos javanicus; Spilornis cheela
+208098,2,2,0,4,Elephas maximus; Hylobates lar; Muntiacus vaginalis
+735780,3,0,1,4,Anthracoceros albirostris; Bos gaurus; Elephas maximus; Rusa unicolor
+9524055,1,2,1,4,Bos gaurus; Buceros bicornis; Leptoptilos javanicus
+4857,1,0,3,4,Bos gaurus; Muntiacus vaginalis; Paradoxurus hermaphroditus
+4888,3,1,0,4,Buceros bicornis; Hylobates lar; Lutra perspicillata; Muntiacus vaginalis
+4645876,1,0,3,4,Paradoxurus hermaphroditus; Psittacula longicauda
+4690550,3,1,0,4,Helarctos malayanus; Macaca fascicularis; Muntiacus vaginalis; Rhyticeros undulatus
+7199735,3,0,1,4,Buceros bicornis; Helarctos malayanus; Naja kaouthia
+2224710,1,1,2,4,Leptoptilos javanicus; Paradoxurus hermaphroditus; Prionailurus bengalensis
+2246942,3,0,1,4,Bos gaurus; Buceros bicornis; Elephas maximus
+7272281,2,0,2,4,Ciconia stormi; Nasalis larvatus; Spilornis cheela; Varanus salvator
+7511622,1,2,1,4,Buceros rhinoceros; Cephalopachus bancanus; Ratufa affinis
+1900790,3,1,0,4,Anthracoceros albirostris; Lutra perspicillata; Psittacula longicauda
+1936066,0,3,1,4,Hylobates lar; Lutra perspicillata; Muntiacus vaginalis; Paradoxurus hermaphroditus
+1962658,3,0,1,4,Ciconia stormi; Presbytis rubicunda; Psittacula longicauda; Trachypithecus cristatus
+1065630,2,1,1,4,Muntiacus vaginalis; Naja kaouthia; Ratufa bicolor; Sus scrofa
+1075594,2,2,0,4,Anthracoceros malayanus; Hylobates funereus; Presbytis siamensis; Symphalangus syndactylus
+10800236,3,0,1,4,Anthracoceros malayanus; Ciconia stormi; Pongo pygmaeus; Ratufa affinis
+9425223,3,0,1,4,Berenicornis comatus; Lutra perspicillata; Macaca nemestrina; Trachypithecus cristatus
+4231868,3,1,0,4,Leptoptilos javanicus; Macaca fascicularis
+4236077,3,1,0,4,Buceros rhinoceros; Leptoptilos javanicus; Nasalis larvatus; Rhabdotorrhinus corrugatus
+9513348,3,0,1,4,Anthracoceros albirostris; Hylobates lar; Lutra perspicillata; Varanus salvator
+184972,3,1,0,4,Buceros bicornis; Muntiacus vaginalis; Rusa unicolor
+7076815,3,1,0,4,Cephalopachus bancanus; Hylobates funereus; Nycticebus menagensis; Symphalangus syndactylus
+2318712,1,1,2,4,Hylobates lar; Ratufa bicolor; Rusa unicolor; Sus scrofa
+2361322,3,0,1,4,Bos gaurus; Elephas maximus; Hylobates lar; Trachypithecus obscurus
+237151,3,1,0,4,Macaca nemestrina; Symphalangus syndactylus; Trachypithecus cristatus
+7083327,3,1,0,4,Anthracoceros albirostris; Buceros rhinoceros; Presbytis siamensis; Ratufa bicolor
+7086364,3,1,0,4,Lutra perspicillata; Macaca nemestrina; Ratufa bicolor; Varanus salvator
+7130039,3,0,1,4,Buceros bicornis; Helarctos malayanus; Hylobates lar; Muntiacus vaginalis
+2433661,3,0,1,4,Bos gaurus; Ophiophagus hannah; Ratufa bicolor; Rusa unicolor
+4052516,3,0,1,4,Bos gaurus; Buceros bicornis; Elephas maximus; Helarctos malayanus
+405549,2,2,0,4,Anthracoceros malayanus; Hylobates funereus; Pongo pygmaeus; Presbytis rubicunda
+514911,2,0,2,4,Hylobates funereus; Naja kaouthia; Pongo pygmaeus; Trachypithecus obscurus
+5158593,2,1,1,4,Presbytis siamensis; Prionailurus bengalensis; Ratufa affinis
+516849,3,1,0,4,Presbytis siamensis; Ratufa bicolor; Varanus salvator
+9272947,3,1,0,4,Elephas maximus; Presbytis siamensis; Rusa unicolor; Varanus salvator
+9325520,3,1,0,4,Anthracoceros albirostris; Helarctos malayanus; Muntiacus vaginalis; Ratufa bicolor
+9376530,1,1,2,4,Ciconia stormi; Elephas maximus; Nisaetus nanus; Trachypithecus obscurus
+7015838,3,0,1,4,Hylobates lar; Muntiacus vaginalis; Prionailurus bengalensis; Rhyticeros undulatus
+7041347,1,2,1,4,Buceros rhinoceros; Cephalopachus bancanus; Elephas maximus; Varanus salvator
+7050146,3,1,0,4,Anthracoceros albirostris; Hylobates lar; Muntiacus vaginalis; Ratufa bicolor
+1796386,3,1,0,4,Hylobates funereus; Macaca nemestrina; Nasalis larvatus; Trachypithecus cristatus
+7630558,3,0,1,4,Cephalopachus bancanus; Ciconia stormi; Nasalis larvatus; Pongo pygmaeus
+11098954,0,2,2,4,Berenicornis comatus; Buceros bicornis; Helarctos malayanus; Trachypithecus obscurus
+9220019,1,0,3,4,Macaca fascicularis; Naja kaouthia
+10868055,3,1,0,4,Anorrhinus galeritus; Anthracoceros malayanus; Nasalis larvatus; Presbytis rubicunda
+9239243,1,1,2,4,Anthracoceros albirostris; Bos gaurus; Helarctos malayanus; Trachypithecus obscurus
+5185044,3,0,1,4,Buceros bicornis; Helarctos malayanus; Muntiacus vaginalis
+5285355,3,1,0,4,Cephalopachus bancanus; Nisaetus nanus; Nycticebus menagensis
+5065744,3,1,0,4,Lutra perspicillata; Macaca fascicularis; Varanus salvator
+679169,3,0,1,4,Anthracoceros malayanus; Berenicornis comatus; Macaca nemestrina; Presbytis rubicunda
+6847038,2,0,2,4,Hylobates lar; Muntiacus vaginalis; Ratufa bicolor
+6984986,2,1,1,4,Lutra perspicillata; Macaca fascicularis; Varanus salvator
+6990124,3,0,1,4,Anorrhinus galeritus; Berenicornis comatus; Hylobates lar; Rhyticeros undulatus
+2601269,3,1,0,4,Hylobates lar; Psittacula longicauda; Rhabdotorrhinus corrugatus; Spilornis cheela
+26296,3,1,0,4,Rusa unicolor; Sus scrofa
+2638597,3,0,1,4,Lutra perspicillata; Macaca fascicularis; Psittacula longicauda
+2512111,3,0,1,4,Anorrhinus galeritus; Buceros rhinoceros; Trachypithecus cristatus
+2556898,2,1,1,4,Naja kaouthia; Paradoxurus hermaphroditus; Ratufa bicolor
+670650,3,1,0,4,Macaca fascicularis; Presbytis siamensis; Ratufa bicolor
+1697360,3,1,0,4,Hylobates lar; Muntiacus vaginalis; Nasalis larvatus
+1712608,3,1,0,4,Bos gaurus; Hylobates funereus; Hylobates lar; Ophiophagus hannah
+173848,3,1,0,4,Nasalis larvatus; Pongo pygmaeus; Presbytis rubicunda
+9027355,3,0,1,4,Buceros bicornis; Muntiacus vaginalis; Paradoxurus hermaphroditus; Spilornis cheela
+9034918,2,0,2,4,Berenicornis comatus; Helarctos malayanus; Nasalis larvatus; Ratufa affinis
+9035609,3,0,1,4,Psittacula longicauda; Ratufa bicolor; Spilornis cheela; Varanus salvator
+3986524,2,2,0,4,Lutra perspicillata; Presbytis siamensis; Symphalangus syndactylus
+3938310,3,1,0,4,Anthracoceros albirostris; Pongo pygmaeus
+10957318,3,1,0,4,Buceros rhinoceros; Ciconia stormi; Nasalis larvatus; Pongo pygmaeus
+269948,0,3,1,4,Bos gaurus; Muntiacus vaginalis
+2732281,3,0,1,4,Lutra perspicillata; Macaca nemestrina; Presbytis siamensis; Psittacula longicauda
+2747187,3,0,1,4,Ciconia stormi; Nisaetus nanus; Pongo pygmaeus; Rhabdotorrhinus corrugatus
+2564410,3,0,1,4,Paradoxurus hermaphroditus; Sus scrofa; Varanus salvator
+161086,2,1,1,4,Presbytis rubicunda; Prionailurus bengalensis; Ratufa bicolor; Varanus salvator
+1639,1,1,2,4,Helarctos malayanus; Hylobates lar; Muntiacus vaginalis; Ratufa bicolor
+16470,3,0,1,4,Bos gaurus; Cephalopachus bancanus; Pongo pygmaeus
+1651421,2,2,0,4,Hylobates lar; Macaca nemestrina; Naja kaouthia; Trachypithecus obscurus
+2909641,2,2,0,4,Leptoptilos javanicus; Muntiacus vaginalis; Rusa unicolor
+6405132,3,1,0,4,Buceros bicornis; Elephas maximus; Hylobates lar
+2815562,1,3,0,4,Anthracoceros albirostris; Presbytis siamensis; Ratufa bicolor
+6502559,3,1,0,4,Presbytis siamensis; Rhabdotorrhinus corrugatus; Spilornis cheela; Symphalangus syndactylus
+8070583,1,3,0,4,Rusa unicolor; Spilornis cheela
+5410725,3,0,1,4,Anorrhinus galeritus; Anthracoceros malayanus; Ciconia stormi; Psittacula longicauda
+3869370,2,0,2,4,Muntiacus vaginalis; Paradoxurus hermaphroditus; Presbytis siamensis; Ratufa bicolor
+5415372,2,2,0,4,Anthracoceros albirostris; Macaca fascicularis
+5475981,3,0,1,4,Anorrhinus galeritus; Ratufa bicolor; Symphalangus syndactylus; Trachypithecus cristatus
+5488911,2,0,2,4,Hylobates lar; Muntiacus vaginalis; Ratufa bicolor
+8902632,3,1,0,4,Cephalopachus bancanus; Nisaetus nanus; Ratufa affinis; Spilornis cheela
+8912691,3,0,1,4,Helarctos malayanus; Pongo pygmaeus; Presbytis rubicunda; Spilornis cheela
+8958808,3,0,1,4,Cephalopachus bancanus; Prionailurus bengalensis; Ratufa affinis
+8991127,2,1,1,4,Bos gaurus; Buceros bicornis; Leptoptilos javanicus; Ophiophagus hannah
+1234501,2,1,1,4,Anthracoceros malayanus; Ciconia stormi; Nasalis larvatus; Trachypithecus cristatus
+3788473,2,0,2,4,Pongo pygmaeus; Ratufa affinis; Rhabdotorrhinus corrugatus; Trachypithecus cristatus
+5528544,3,0,1,4,Buceros bicornis; Helarctos malayanus; Ratufa bicolor; Trachypithecus obscurus
+5565731,3,0,1,4,Berenicornis comatus; Nasalis larvatus; Ophiophagus hannah; Varanus salvator
+5607830,3,0,1,4,Bos gaurus; Paradoxurus hermaphroditus; Rusa unicolor
+8849093,2,0,2,4,Berenicornis comatus; Presbytis siamensis; Ratufa affinis; Symphalangus syndactylus
+8872757,3,1,0,4,Paradoxurus hermaphroditus; Rusa unicolor; Sus scrofa
+11198457,3,1,0,4,Buceros bicornis; Leptoptilos javanicus; Muntiacus vaginalis; Rusa unicolor
+1122582,1,0,3,4,Buceros bicornis; Naja kaouthia; Ratufa bicolor; Rhyticeros undulatus
+11246916,2,2,0,4,Anorrhinus galeritus; Anthracoceros malayanus; Ciconia stormi; Presbytis siamensis
+812007,1,3,0,4,Muntiacus vaginalis; Ophiophagus hannah
+2880388,3,1,0,4,Muntiacus vaginalis; Paradoxurus hermaphroditus; Spilornis cheela
+2908921,3,0,1,4,Cephalopachus bancanus; Macaca nemestrina; Nycticebus menagensis; Presbytis rubicunda
+1570295,2,0,2,4,Anthracoceros albirostris; Hylobates lar; Muntiacus vaginalis; Naja kaouthia
+8238319,3,0,1,4,Anorrhinus galeritus; Hylobates funereus; Nycticebus menagensis; Pongo pygmaeus
+8289233,2,0,2,4,Anorrhinus galeritus; Prionailurus bengalensis; Ratufa affinis
+6271851,3,1,0,4,Nisaetus nanus; Psittacula longicauda; Ratufa bicolor
+6333746,2,2,0,4,Prionailurus bengalensis; Ratufa bicolor; Trachypithecus obscurus
+6168118,3,1,0,4,Cephalopachus bancanus; Muntiacus vaginalis; Nasalis larvatus; Ratufa bicolor
+3582371,2,1,1,4,Hylobates funereus; Macaca fascicularis; Presbytis rubicunda; Ratufa affinis
+3610545,1,1,2,4,Muntiacus vaginalis; Rhyticeros undulatus; Rusa unicolor
+3643589,3,0,1,4,Anorrhinus galeritus; Hylobates funereus; Nisaetus nanus; Rhabdotorrhinus corrugatus
+5661585,3,0,1,4,Anorrhinus galeritus; Buceros bicornis; Hylobates lar; Trachypithecus obscurus
+5703596,1,3,0,4,Elephas maximus; Muntiacus vaginalis; Paradoxurus hermaphroditus; Prionailurus bengalensis
+1162189,2,0,2,4,Helarctos malayanus; Muntiacus vaginalis
+1205623,3,0,1,4,Bos gaurus; Hylobates lar; Macaca fascicularis; Rusa unicolor
+1226884,3,0,1,4,Anthracoceros albirostris; Lutra perspicillata; Psittacula longicauda; Ratufa bicolor
+3153186,2,0,2,4,Anthracoceros malayanus; Buceros rhinoceros; Helarctos malayanus; Presbytis rubicunda
+3180664,0,1,3,4,Anthracoceros malayanus; Buceros rhinoceros; Trachypithecus cristatus
+6231466,3,0,1,4,Naja kaouthia; Presbytis siamensis; Ratufa bicolor
+59856,3,0,1,4,Lutra perspicillata; Macaca fascicularis; Ratufa bicolor
+6014575,1,2,1,4,Anthracoceros albirostris; Hylobates funereus; Ratufa affinis; Rusa unicolor
+6086230,3,1,0,4,Anthracoceros malayanus; Buceros bicornis; Pongo pygmaeus; Psittacula longicauda
+6097,3,1,0,4,Buceros rhinoceros; Leptoptilos javanicus; Ratufa bicolor; Trachypithecus cristatus
+350245,3,1,0,4,Bos gaurus; Buceros bicornis; Hylobates lar; Muntiacus vaginalis
+3540961,3,0,1,4,Naja kaouthia; Presbytis siamensis; Prionailurus bengalensis; Sus scrofa
+3546655,3,0,1,4,Buceros bicornis; Naja kaouthia; Paradoxurus hermaphroditus; Ratufa bicolor
+5782549,2,1,1,4,Berenicornis comatus; Hylobates lar; Muntiacus vaginalis; Rhyticeros undulatus
+5809642,1,2,1,4,Bos gaurus; Leptoptilos javanicus; Rusa unicolor
+133804,3,0,1,4,Anthracoceros albirostris; Macaca nemestrina; Pongo pygmaeus; Rusa unicolor
+8577024,2,1,1,4,Elephas maximus; Macaca fascicularis; Rusa unicolor; Trachypithecus obscurus
+860826,3,0,1,4,Lutra perspicillata; Macaca fascicularis; Varanus salvator
+6099155,1,2,1,4,Bos gaurus; Leptoptilos javanicus; Paradoxurus hermaphroditus
+6114828,2,1,1,4,Anthracoceros malayanus; Macaca nemestrina; Nasalis larvatus; Pongo pygmaeus
+6164054,2,2,0,4,Elephas maximus; Leptoptilos javanicus; Rusa unicolor; Varanus salvator
+8298223,3,0,1,4,Buceros bicornis; Ciconia stormi; Naja kaouthia; Trachypithecus cristatus
+1503701,3,0,1,4,Macaca fascicularis; Nasalis larvatus; Pongo pygmaeus; Ratufa bicolor
+1517370,1,2,1,4,Bos gaurus; Lutra perspicillata; Rusa unicolor
+1520486,2,2,0,4,Elephas maximus; Spilornis cheela; Trachypithecus cristatus
+143333,1,1,2,4,Cephalopachus bancanus; Hylobates funereus; Nycticebus menagensis; Presbytis rubicunda
+1433912,3,1,0,4,Bos gaurus; Leptoptilos javanicus; Ratufa bicolor
+1457177,3,0,1,4,Cephalopachus bancanus; Helarctos malayanus; Nycticebus menagensis; Ratufa affinis
+8427218,2,0,2,4,Buceros rhinoceros; Macaca nemestrina; Rhabdotorrhinus corrugatus; Symphalangus syndactylus
+84276,3,0,1,4,Bos gaurus; Lutra perspicillata; Rusa unicolor
+8448340,2,1,1,4,Elephas maximus; Muntiacus vaginalis; Rusa unicolor; Trachypithecus obscurus
+342643,1,1,2,4,Bos gaurus; Buceros bicornis; Muntiacus vaginalis; Paradoxurus hermaphroditus
+3445702,3,0,1,4,Anthracoceros albirostris; Leptoptilos javanicus; Spilornis cheela; Sus scrofa
+3304880,1,1,2,4,Bos gaurus; Buceros bicornis; Ophiophagus hannah
+34585,3,1,0,4,Leptoptilos javanicus; Ophiophagus hannah; Paradoxurus hermaphroditus
+3462520,2,1,1,4,Macaca nemestrina; Presbytis siamensis; Symphalangus syndactylus; Trachypithecus obscurus
+3478855,2,0,2,4,Ciconia stormi; Hylobates lar; Nasalis larvatus; Pongo pygmaeus
+8331656,3,0,1,4,Anorrhinus galeritus; Anthracoceros albirostris; Ratufa bicolor; Trachypithecus obscurus
+337978,2,0,2,4,Bos gaurus; Elephas maximus; Lutra perspicillata; Paradoxurus hermaphroditus
+5813980,2,0,2,4,Muntiacus vaginalis; Naja kaouthia; Rhyticeros undulatus
+5824729,3,1,0,4,Anorrhinus galeritus; Buceros rhinoceros; Helarctos malayanus; Ratufa affinis
+5825286,3,1,0,4,Leptoptilos javanicus; Presbytis siamensis; Psittacula longicauda; Symphalangus syndactylus
+3234199,2,1,1,4,Nasalis larvatus; Presbytis rubicunda; Trachypithecus cristatus
+3238019,3,1,0,4,Anorrhinus galeritus; Anthracoceros malayanus; Berenicornis comatus; Buceros rhinoceros
+13803,3,0,1,4,Buceros bicornis; Leptoptilos javanicus; Paradoxurus hermaphroditus; Rusa unicolor
+1396067,2,1,1,4,Hylobates funereus; Macaca nemestrina; Pongo pygmaeus; Ratufa affinis
+140112,2,2,0,4,Cephalopachus bancanus; Macaca nemestrina; Nasalis larvatus; Trachypithecus cristatus
+1401423,3,0,1,4,Symphalangus syndactylus; Trachypithecus obscurus
+4632619,2,0,2,4,Leptoptilos javanicus; Rhyticeros undulatus; Trachypithecus cristatus
+10190489,3,1,0,4,Helarctos malayanus; Pongo pygmaeus; Presbytis rubicunda; Varanus salvator
+9759012,1,0,3,4,Helarctos malayanus; Ophiophagus hannah; Ratufa bicolor
+9805784,3,1,0,4,Anorrhinus galeritus; Buceros rhinoceros; Helarctos malayanus; Symphalangus syndactylus
+203683,3,1,0,4,Helarctos malayanus; Muntiacus vaginalis
+4544307,1,0,3,4,Lutra perspicillata; Muntiacus vaginalis; Paradoxurus hermaphroditus; Rhyticeros undulatus
+4594936,3,0,1,4,Buceros bicornis; Hylobates lar; Ophiophagus hannah; Trachypithecus obscurus
+4369692,2,1,1,4,Bos gaurus; Helarctos malayanus; Presbytis siamensis; Ratufa bicolor
+469295,3,0,1,4,Buceros bicornis; Elephas maximus; Macaca fascicularis; Rhabdotorrhinus corrugatus
+4693377,3,0,1,4,Nasalis larvatus; Presbytis siamensis; Symphalangus syndactylus
+4711533,3,0,1,4,Muntiacus vaginalis; Ophiophagus hannah; Sus scrofa
+10199194,2,1,1,4,Anthracoceros albirostris; Buceros bicornis; Hylobates lar; Trachypithecus obscurus
+103024,0,3,1,4,Buceros bicornis; Paradoxurus hermaphroditus; Spilornis cheela
+10398009,0,2,2,4,Anorrhinus galeritus; Buceros rhinoceros; Hylobates funereus; Presbytis rubicunda
+9638757,1,3,0,4,Anorrhinus galeritus; Buceros rhinoceros; Hylobates funereus
+10389421,1,1,1,3,Bos gaurus; Leptoptilos javanicus; Rusa unicolor
+10348763,1,1,1,3,Buceros rhinoceros; Hylobates lar; Lutra perspicillata
+10302882,1,2,0,3,Buceros bicornis; Helarctos malayanus; Trachypithecus obscurus
+4385114,1,2,0,3,Lutra perspicillata; Varanus salvator
+4360630,2,0,1,3,Nasalis larvatus; Ratufa bicolor; Trachypithecus obscurus
+4574645,2,0,1,3,Hylobates funereus; Presbytis rubicunda
+746541,1,1,1,3,Hylobates lar; Ratufa bicolor; Rusa unicolor
+2035020,2,0,1,3,Anorrhinus galeritus; Pongo pygmaeus; Presbytis rubicunda
+2025717,2,1,0,3,Elephas maximus; Hylobates lar; Rhyticeros undulatus
+2023265,2,1,0,3,Bos gaurus; Prionailurus bengalensis
+739973,2,1,0,3,Macaca nemestrina; Trachypithecus obscurus
+9801355,1,0,2,3,Macaca fascicularis; Presbytis siamensis; Symphalangus syndactylus
+97897,2,0,1,3,Nasalis larvatus; Trachypithecus obscurus
+10146861,2,0,1,3,Cephalopachus bancanus; Macaca nemestrina; Ratufa affinis
+10142358,2,0,1,3,Lutra perspicillata; Macaca fascicularis; Varanus salvator
+1013209,2,0,1,3,Macaca fascicularis; Ratufa bicolor
+9676875,1,1,1,3,Nasalis larvatus; Nycticebus menagensis; Ratufa affinis
+1390967,2,0,1,3,Anthracoceros albirostris; Spilornis cheela
+8382790,2,0,1,3,Buceros rhinoceros; Cephalopachus bancanus; Hylobates funereus
+8357826,1,0,2,3,Elephas maximus; Rusa unicolor
+5959910,1,1,1,3,Bos gaurus; Paradoxurus hermaphroditus; Sus scrofa
+327210,2,0,1,3,Cephalopachus bancanus; Nisaetus nanus; Symphalangus syndactylus
+3357820,2,0,1,3,Anthracoceros albirostris; Buceros bicornis; Trachypithecus obscurus
+3331500,2,1,0,3,Nasalis larvatus; Ratufa bicolor; Trachypithecus obscurus
+3314770,0,1,2,3,Buceros bicornis; Rhyticeros undulatus; Trachypithecus obscurus
+330941,1,0,2,3,Buceros bicornis; Ophiophagus hannah
+3425639,2,1,0,3,Anthracoceros albirostris; Helarctos malayanus; Hylobates lar
+3409629,2,1,0,3,Helarctos malayanus; Rhyticeros undulatus; Trachypithecus obscurus
+3408713,2,1,0,3,Anthracoceros albirostris; Macaca nemestrina; Ratufa affinis
+1459984,2,0,1,3,Elephas maximus; Leptoptilos javanicus; Macaca fascicularis
+1458557,2,0,1,3,Hylobates lar; Naja kaouthia; Varanus salvator
+1433844,2,1,0,3,Macaca nemestrina; Nycticebus menagensis; Pongo pygmaeus
+1520878,2,1,0,3,Anorrhinus galeritus; Berenicornis comatus; Nycticebus menagensis
+149222,1,1,1,3,Ratufa bicolor; Trachypithecus cristatus; Trachypithecus obscurus
+611517,2,0,1,3,Nasalis larvatus; Pongo pygmaeus; Trachypithecus cristatus
+8668279,2,0,1,3,Bos gaurus; Buceros bicornis; Lutra perspicillata
+8655424,2,1,0,3,Buceros bicornis; Hylobates lar; Trachypithecus obscurus
+8630910,1,2,0,3,Paradoxurus hermaphroditus; Rhyticeros undulatus
+1372577,1,2,0,3,Ciconia stormi; Pongo pygmaeus
+1364240,1,1,1,3,Buceros bicornis; Hylobates lar; Trachypithecus obscurus
+1354686,2,1,0,3,Ratufa bicolor; Rhyticeros undulatus; Spilornis cheela
+128628,2,0,1,3,Buceros rhinoceros; Macaca nemestrina; Symphalangus syndactylus
+57835,1,0,2,3,Macaca nemestrina; Nisaetus nanus
+6020773,0,1,2,3,Berenicornis comatus; Nycticebus menagensis; Presbytis rubicunda
+6262188,2,1,0,3,Helarctos malayanus; Psittacula longicauda; Spilornis cheela
+6229001,1,2,0,3,Bos gaurus; Elephas maximus
+3192801,2,1,0,3,Hylobates lar; Muntiacus vaginalis; Trachypithecus obscurus
+317165,1,1,1,3,Elephas maximus; Macaca fascicularis; Varanus salvator
+3136777,0,1,2,3,Ophiophagus hannah; Presbytis siamensis
+3121672,1,2,0,3,Bos gaurus; Hylobates lar; Trachypithecus obscurus
+3120383,2,0,1,3,Anthracoceros albirostris; Hylobates lar; Rusa unicolor
+3115350,2,0,1,3,Hylobates funereus; Presbytis rubicunda; Ratufa affinis
+1231059,2,0,1,3,Muntiacus vaginalis; Paradoxurus hermaphroditus; Ratufa bicolor
+1228461,2,1,0,3,Cephalopachus bancanus; Leptoptilos javanicus; Nisaetus nanus
+120940,1,0,2,3,Hylobates lar; Leptoptilos javanicus; Muntiacus vaginalis
+5655975,2,0,1,3,Elephas maximus; Helarctos malayanus; Rhyticeros undulatus
+5655763,2,1,0,3,Cephalopachus bancanus; Hylobates funereus; Presbytis rubicunda
+5646826,2,0,1,3,Elephas maximus; Ophiophagus hannah; Prionailurus bengalensis
+3612377,1,1,1,3,Buceros bicornis; Muntiacus vaginalis; Paradoxurus hermaphroditus
+355844,2,0,1,3,Anthracoceros albirostris; Rusa unicolor; Spilornis cheela
+2954085,1,1,1,3,Helarctos malayanus; Lutra perspicillata; Presbytis siamensis
+6379978,1,2,0,3,Macaca nemestrina; Nasalis larvatus; Trachypithecus cristatus
+6372478,2,1,0,3,Hylobates lar; Trachypithecus obscurus; Varanus salvator
+6356178,1,0,2,3,Anthracoceros malayanus; Macaca nemestrina
+6334211,0,1,2,3,Psittacula longicauda; Ratufa bicolor
+6298437,1,1,1,3,Macaca fascicularis; Nasalis larvatus; Presbytis rubicunda
+6293374,2,0,1,3,Berenicornis comatus; Nasalis larvatus; Trachypithecus cristatus
+827099,2,1,0,3,Leptoptilos javanicus; Spilornis cheela
+819459,2,1,0,3,Ratufa affinis; Rhyticeros undulatus; Trachypithecus cristatus
+8182335,1,1,1,3,Anthracoceros malayanus; Nasalis larvatus; Presbytis rubicunda
+160274,2,0,1,3,Hylobates funereus; Presbytis rubicunda
+1568039,1,1,1,3,Buceros bicornis; Rhyticeros undulatus; Rusa unicolor
+155951,2,1,0,3,Buceros bicornis; Muntiacus vaginalis; Trachypithecus obscurus
+1540887,2,1,0,3,Elephas maximus; Prionailurus bengalensis; Symphalangus syndactylus
+2907732,2,1,0,3,Buceros bicornis; Muntiacus vaginalis; Naja kaouthia
+2852333,1,2,0,3,Bos gaurus; Lutra perspicillata; Spilornis cheela
+2850982,1,0,2,3,Bos gaurus; Rusa unicolor
+3091914,2,1,0,3,Macaca nemestrina; Presbytis siamensis; Rusa unicolor
+30631,2,1,0,3,Nasalis larvatus; Nycticebus menagensis; Trachypithecus cristatus
+3055967,1,2,0,3,Anorrhinus galeritus; Anthracoceros albirostris; Nisaetus nanus
+3047144,2,1,0,3,Cephalopachus bancanus; Pongo pygmaeus; Ratufa affinis
+2993351,1,1,1,3,Helarctos malayanus; Hylobates lar; Trachypithecus obscurus
+811913,1,1,1,3,Macaca nemestrina; Muntiacus vaginalis; Symphalangus syndactylus
+8887175,2,0,1,3,Anthracoceros albirostris; Macaca nemestrina; Nasalis larvatus
+114209,1,1,1,3,Pongo pygmaeus; Presbytis rubicunda; Varanus salvator
+1130766,0,1,2,3,Elephas maximus; Hylobates lar; Ratufa bicolor
+8853523,2,0,1,3,Bos gaurus; Leptoptilos javanicus; Muntiacus vaginalis
+5556630,1,0,2,3,Buceros bicornis; Trachypithecus cristatus
+5521503,2,0,1,3,Prionailurus bengalensis; Rusa unicolor
+9001423,1,2,0,3,Bos gaurus; Elephas maximus; Rhyticeros undulatus
+8987409,2,1,0,3,Lutra perspicillata; Ophiophagus hannah; Trachypithecus obscurus
+5479078,2,0,1,3,Buceros bicornis; Leptoptilos javanicus; Rhyticeros undulatus
+5438541,2,0,1,3,Buceros bicornis; Helarctos malayanus; Hylobates lar
+3843630,1,0,2,3,Buceros rhinoceros; Presbytis rubicunda
+382042,0,1,2,3,Rhabdotorrhinus corrugatus; Symphalangus syndactylus
+8892394,1,0,2,3,Lutra perspicillata; Naja kaouthia
+7989154,1,1,1,3,Elephas maximus; Muntiacus vaginalis; Paradoxurus hermaphroditus
+7975452,1,0,2,3,Buceros bicornis; Paradoxurus hermaphroditus; Prionailurus bengalensis
+793403,2,1,0,3,Hylobates lar; Muntiacus vaginalis; Rhyticeros undulatus
+7921170,2,0,1,3,Pongo pygmaeus; Presbytis rubicunda; Rhabdotorrhinus corrugatus
+7887988,1,0,2,3,Helarctos malayanus; Prionailurus bengalensis
+7871381,1,2,0,3,Macaca nemestrina; Trachypithecus cristatus
+1661254,2,1,0,3,Anthracoceros malayanus; Bos gaurus; Leptoptilos javanicus
+1645632,2,0,1,3,Helarctos malayanus; Ratufa bicolor; Varanus salvator
+1609208,2,1,0,3,Anthracoceros albirostris; Elephas maximus; Macaca fascicularis
+7812173,2,1,0,3,Cephalopachus bancanus; Ratufa affinis; Symphalangus syndactylus
+7808929,1,2,0,3,Cephalopachus bancanus; Ciconia stormi; Nasalis larvatus
+780024,2,1,0,3,Elephas maximus; Paradoxurus hermaphroditus; Prionailurus bengalensis
+66382,2,1,0,3,Helarctos malayanus; Ratufa bicolor; Rusa unicolor
+6624694,2,1,0,3,Anthracoceros albirostris; Lutra perspicillata
+6598930,2,0,1,3,Leptoptilos javanicus; Spilornis cheela
+6577625,2,1,0,3,Hylobates lar; Ratufa bicolor; Rhyticeros undulatus
+2700222,1,2,0,3,Berenicornis comatus; Rhyticeros undulatus
+2693003,1,1,1,3,Bos gaurus; Buceros bicornis; Muntiacus vaginalis
+6531813,1,0,2,3,Bos gaurus; Leptoptilos javanicus; Prionailurus bengalensis
+5376742,2,0,1,3,Berenicornis comatus; Leptoptilos javanicus; Varanus salvator
+5351969,2,0,1,3,Bos gaurus; Muntiacus vaginalis
+3947842,2,0,1,3,Hylobates lar; Ratufa bicolor; Trachypithecus obscurus
+3946868,1,1,1,3,Anorrhinus galeritus; Bos gaurus; Symphalangus syndactylus
+390493,2,1,0,3,Anorrhinus galeritus; Nasalis larvatus; Spilornis cheela
+4015389,1,1,1,3,Ciconia stormi; Nasalis larvatus; Trachypithecus cristatus
+3957299,2,1,0,3,Elephas maximus; Rusa unicolor; Varanus salvator
+3951869,2,1,0,3,Naja kaouthia; Psittacula longicauda; Trachypithecus obscurus
+9026007,2,1,0,3,Bos gaurus; Buceros bicornis
+9017092,0,1,2,3,Cephalopachus bancanus; Hylobates funereus; Nisaetus nanus
+778419,0,1,2,3,Buceros rhinoceros; Cephalopachus bancanus; Nisaetus nanus
+7769566,2,0,1,3,Lutra perspicillata; Macaca fascicularis
+7766483,1,1,1,3,Anorrhinus galeritus; Berenicornis comatus; Rhabdotorrhinus corrugatus
+7765983,1,0,2,3,Anthracoceros albirostris; Leptoptilos javanicus; Ratufa bicolor
+1720104,1,1,1,3,Hylobates funereus; Macaca nemestrina; Nisaetus nanus
+171864,2,1,0,3,Helarctos malayanus; Symphalangus syndactylus
+17043,2,1,0,3,Macaca nemestrina; Ratufa bicolor; Symphalangus syndactylus
+1681838,2,1,0,3,Leptoptilos javanicus; Macaca nemestrina; Trachypithecus obscurus
+773759,2,0,1,3,Nasalis larvatus; Nisaetus nanus; Varanus salvator
+6654846,2,1,0,3,Presbytis siamensis; Prionailurus bengalensis; Trachypithecus cristatus
+2638054,2,0,1,3,Anthracoceros albirostris; Trachypithecus cristatus
+2626119,2,1,0,3,Macaca nemestrina; Presbytis siamensis; Ratufa bicolor
+2602076,2,0,1,3,Anthracoceros albirostris; Hylobates funereus; Pongo pygmaeus
+2421993,1,0,2,3,Leptoptilos javanicus; Rhyticeros undulatus; Rusa unicolor
+6971,2,1,0,3,Bos gaurus; Naja kaouthia; Rusa unicolor
+6935680,1,2,0,3,Anthracoceros albirostris; Macaca fascicularis
+6887197,1,1,1,3,Buceros bicornis; Elephas maximus; Spilornis cheela
+6754777,2,1,0,3,Anthracoceros albirostris; Lutra perspicillata; Trachypithecus cristatus
+7686107,2,0,1,3,Buceros rhinoceros; Nycticebus menagensis; Psittacula longicauda
+5302457,2,0,1,3,Hylobates lar; Leptoptilos javanicus; Varanus salvator
+5285107,2,1,0,3,Macaca fascicularis; Spilornis cheela; Trachypithecus obscurus
+5221966,2,0,1,3,Buceros bicornis; Trachypithecus obscurus; Varanus salvator
+10933227,2,0,1,3,Nasalis larvatus; Pongo pygmaeus; Trachypithecus cristatus
+10855137,2,0,1,3,Macaca fascicularis; Nasalis larvatus; Varanus salvator
+10853842,2,1,0,3,Leptoptilos javanicus; Paradoxurus hermaphroditus; Spilornis cheela
+91751,2,1,0,3,Rusa unicolor; Sus scrofa
+9150112,2,1,0,3,Ciconia stormi; Nasalis larvatus; Spilornis cheela
+10985271,1,0,2,3,Buceros rhinoceros; Hylobates lar; Symphalangus syndactylus
+1792969,1,2,0,3,Leptoptilos javanicus; Lutra perspicillata; Ratufa bicolor
+1784737,1,0,2,3,Buceros rhinoceros; Hylobates funereus; Ratufa affinis
+176845,2,1,0,3,Lutra perspicillata; Macaca nemestrina; Trachypithecus obscurus
+1759633,1,1,1,3,Buceros rhinoceros; Rhyticeros undulatus; Symphalangus syndactylus
+7580,2,0,1,3,Prionailurus bengalensis; Ratufa bicolor; Trachypithecus obscurus
+706426,2,1,0,3,Anorrhinus galeritus; Ciconia stormi; Hylobates funereus
+7037050,2,0,1,3,Buceros bicornis; Hylobates lar; Varanus salvator
+7005764,1,1,1,3,Anthracoceros albirostris; Ratufa affinis; Varanus salvator
+2471734,1,0,2,3,Lutra perspicillata; Varanus salvator
+2465234,2,1,0,3,Nisaetus nanus; Pongo pygmaeus; Trachypithecus cristatus
+2451443,0,1,2,3,Macaca nemestrina; Nasalis larvatus; Prionailurus bengalensis
+10645800,2,1,0,3,Naja kaouthia; Paradoxurus hermaphroditus
+9372299,1,2,0,3,Buceros rhinoceros; Hylobates lar; Varanus salvator
+9325644,2,0,1,3,Anthracoceros albirostris; Helarctos malayanus; Rusa unicolor
+9296460,2,1,0,3,Anthracoceros malayanus; Nisaetus nanus; Ratufa affinis
+4062341,2,0,1,3,Buceros rhinoceros; Ciconia stormi; Psittacula longicauda
+4044440,0,2,1,3,Naja kaouthia; Psittacula longicauda
+5109850,2,1,0,3,Naja kaouthia; Prionailurus bengalensis
+5103244,2,1,0,3,Buceros bicornis; Elephas maximus; Muntiacus vaginalis
+2434910,2,0,1,3,Buceros bicornis; Ratufa bicolor; Rhyticeros undulatus
+2422572,2,1,0,3,Helarctos malayanus; Hylobates lar; Naja kaouthia
+242224,2,0,1,3,Leptoptilos javanicus; Muntiacus vaginalis; Varanus salvator
+710553,2,1,0,3,Naja kaouthia; Paradoxurus hermaphroditus
+1871300,2,0,1,3,Bos gaurus; Naja kaouthia
+1849425,1,1,1,3,Macaca fascicularis; Ratufa bicolor; Trachypithecus obscurus
+1819353,1,2,0,3,Anthracoceros albirostris; Buceros bicornis; Rhyticeros undulatus
+9507486,1,1,1,3,Cephalopachus bancanus; Presbytis siamensis; Rhabdotorrhinus corrugatus
+4168228,2,0,1,3,Trachypithecus obscurus; Varanus salvator
+4143132,2,0,1,3,Cephalopachus bancanus; Nisaetus nanus; Nycticebus menagensis
+411429,2,0,1,3,Ciconia stormi; Macaca nemestrina; Ratufa affinis
+4109244,2,0,1,3,Bos gaurus; Leptoptilos javanicus; Muntiacus vaginalis
+4307984,1,0,2,3,Muntiacus vaginalis; Sus scrofa; Varanus salvator
+9466108,2,1,0,3,Macaca nemestrina; Muntiacus vaginalis
+9426585,2,0,1,3,Bos gaurus; Buceros bicornis; Naja kaouthia
+10719686,2,0,1,3,Anorrhinus galeritus; Anthracoceros malayanus; Ciconia stormi
+1986316,2,1,0,3,Lutra perspicillata; Rhyticeros undulatus; Rusa unicolor
+1941035,1,1,1,3,Buceros bicornis; Hylobates lar; Trachypithecus obscurus
+7269548,2,1,0,3,Buceros rhinoceros; Cephalopachus bancanus; Nasalis larvatus
+7229119,0,1,2,3,Elephas maximus; Paradoxurus hermaphroditus
+2297755,1,1,1,3,Nasalis larvatus; Spilornis cheela; Sus scrofa
+2229955,2,1,0,3,Buceros rhinoceros; Ciconia stormi; Presbytis rubicunda
+2229700,2,1,0,3,Anorrhinus galeritus; Ciconia stormi; Spilornis cheela
+716083,1,2,0,3,Bos gaurus; Leptoptilos javanicus; Spilornis cheela
+468531,2,1,0,3,Anthracoceros malayanus; Buceros rhinoceros; Nisaetus nanus
+4653651,1,0,2,3,Naja kaouthia; Varanus salvator
+493784,2,0,1,3,Anthracoceros albirostris; Buceros rhinoceros; Nisaetus nanus
+489548,2,0,1,3,Bos gaurus; Naja kaouthia; Ratufa bicolor
+4822666,1,1,1,3,Macaca fascicularis; Ratufa bicolor; Spilornis cheela
+4808586,1,2,0,3,Cephalopachus bancanus; Macaca fascicularis; Psittacula longicauda
+477,2,1,0,3,Hylobates funereus; Presbytis rubicunda; Trachypithecus obscurus
+474634,1,0,2,3,Buceros bicornis; Macaca fascicularis; Rusa unicolor
+9570591,1,0,2,3,Bos gaurus; Buceros bicornis
+10554496,2,1,0,3,Macaca fascicularis; Pongo pygmaeus; Rusa unicolor
+10544252,2,0,1,3,Helarctos malayanus; Hylobates lar; Spilornis cheela
+7149466,2,0,1,3,Buceros rhinoceros; Lutra perspicillata; Macaca fascicularis
+734822,2,0,1,3,Macaca fascicularis; Naja kaouthia; Ratufa bicolor
+2069297,2,1,0,3,Buceros bicornis; Nisaetus nanus; Trachypithecus obscurus
+2054718,1,2,0,3,Buceros bicornis; Ratufa bicolor
+2192422,0,1,2,3,Buceros bicornis; Prionailurus bengalensis
+2185068,2,1,0,3,Anthracoceros albirostris; Ciconia stormi; Macaca nemestrina
+217004,2,0,1,3,Ophiophagus hannah; Prionailurus bengalensis; Spilornis cheela
+21542,2,0,1,3,Paradoxurus hermaphroditus; Prionailurus bengalensis; Spilornis cheela
+7476039,1,1,1,3,Hylobates funereus; Prionailurus bengalensis; Trachypithecus obscurus
+10035165,2,0,1,3,Anthracoceros albirostris; Buceros bicornis; Helarctos malayanus
+4614783,1,0,2,3,Ratufa bicolor; Varanus salvator
+994368,2,0,1,3,Elephas maximus; Helarctos malayanus; Nycticebus menagensis
+9933995,1,2,0,3,Lutra perspicillata; Nasalis larvatus
+9836678,1,0,2,3,Cephalopachus bancanus; Hylobates funereus; Ratufa affinis
+9847203,2,0,1,3,Anthracoceros malayanus; Prionailurus bengalensis; Symphalangus syndactylus
+10084943,2,0,1,3,Buceros rhinoceros; Ciconia stormi; Lutra perspicillata
+10023910,1,1,0,2,Presbytis rubicunda; Trachypithecus cristatus
+9594038,1,1,0,2,Buceros rhinoceros; Macaca nemestrina
+4717572,1,1,0,2,Muntiacus vaginalis; Spilornis cheela
+44449,1,0,1,2,Macaca fascicularis; Presbytis siamensis
+457497,1,1,0,2,Ratufa bicolor; Rhyticeros undulatus
+4936724,1,1,0,2,Nasalis larvatus; Trachypithecus cristatus
+4907512,1,0,1,2,Naja kaouthia; Sus scrofa
+4906110,0,1,1,2,Leptoptilos javanicus; Rhyticeros undulatus
+487871,1,1,0,2,Buceros rhinoceros; Macaca nemestrina
+484270,0,1,1,2,Elephas maximus; Hylobates lar
+4834069,1,0,1,2,Cephalopachus bancanus; Nycticebus menagensis
+483128,1,0,1,2,Anthracoceros malayanus; Varanus salvator
+4823105,1,0,1,2,Presbytis rubicunda; Prionailurus bengalensis
+9559600,1,1,0,2,Pongo pygmaeus; Trachypithecus obscurus
+9545786,1,1,0,2,Cephalopachus bancanus; Hylobates funereus
+954255,1,1,0,2,Buceros rhinoceros; Presbytis rubicunda
+10594233,0,1,1,2,Bos gaurus; Ratufa bicolor
+1898845,1,1,0,2,Leptoptilos javanicus; Psittacula longicauda
+7489961,1,0,1,2,Macaca nemestrina; Pongo pygmaeus
+7305101,0,1,1,2,Buceros rhinoceros; Symphalangus syndactylus
+7246642,1,0,1,2,Muntiacus vaginalis; Prionailurus bengalensis
+7223273,1,1,0,2,Elephas maximus; Pongo pygmaeus
+2283205,1,1,0,2,Bos gaurus; Rusa unicolor
+719982,1,0,1,2,Helarctos malayanus; Ratufa bicolor
+2074753,0,1,1,2,Buceros bicornis; Paradoxurus hermaphroditus
+2198919,1,1,0,2,Lutra perspicillata; Psittacula longicauda
+2164607,0,1,1,2,Presbytis siamensis; Trachypithecus obscurus
+732632,1,0,1,2,Berenicornis comatus; Trachypithecus obscurus
+7487104,0,1,1,2,Nasalis larvatus; Trachypithecus cristatus
+748237,1,0,1,2,Nisaetus nanus; Presbytis rubicunda
+742957,1,1,0,2,Bos gaurus; Ratufa bicolor
+741524,1,1,0,2,Elephas maximus; Sus scrofa
+2023741,1,1,0,2,Macaca fascicularis; Varanus salvator
+1877147,1,1,0,2,Bos gaurus; Paradoxurus hermaphroditus
+7057865,1,1,0,2,Bos gaurus; Hylobates lar
+7050579,1,0,1,2,Cephalopachus bancanus; Hylobates funereus
+700672,1,1,0,2,Macaca nemestrina; Varanus salvator
+7141126,1,0,1,2,Buceros bicornis; Naja kaouthia
+7132807,1,1,0,2,Helarctos malayanus; Trachypithecus obscurus
+7132706,1,1,0,2,Helarctos malayanus; Hylobates lar
+712253,1,1,0,2,Helarctos malayanus; Trachypithecus obscurus
+7111117,1,0,1,2,Paradoxurus hermaphroditus; Rusa unicolor
+2376854,1,1,0,2,Anthracoceros malayanus; Varanus salvator
+2362965,1,0,1,2,Bos gaurus; Buceros bicornis
+2299171,1,0,1,2,Presbytis rubicunda; Ratufa affinis
+1861078,1,1,0,2,Buceros rhinoceros; Symphalangus syndactylus
+1830818,1,0,1,2,Nycticebus menagensis; Trachypithecus cristatus
+1821980,1,1,0,2,Lutra perspicillata; Sus scrofa
+1937209,1,1,0,2,Nasalis larvatus; Trachypithecus cristatus
+2611175,1,0,1,2,Cephalopachus bancanus; Rhabdotorrhinus corrugatus
+2573804,1,0,1,2,Muntiacus vaginalis; Varanus salvator
+6943117,1,1,0,2,Ciconia stormi; Hylobates funereus
+6894832,1,0,1,2,Naja kaouthia; Varanus salvator
+6884440,1,1,0,2,Anorrhinus galeritus; Ophiophagus hannah
+6834136,1,1,0,2,Naja kaouthia; Varanus salvator
+6824581,1,0,1,2,Presbytis siamensis; Ratufa bicolor
+6780762,1,0,1,2,Nisaetus nanus; Ratufa affinis
+6779996,1,1,0,2,Muntiacus vaginalis; Trachypithecus obscurus
+7716307,1,0,1,2,Anorrhinus galeritus; Hylobates funereus
+768150,1,0,1,2,Ratufa bicolor; Sus scrofa
+1810128,1,1,0,2,Macaca fascicularis; Psittacula longicauda
+7597475,1,0,1,2,Lutra perspicillata; Muntiacus vaginalis
+755975,1,1,0,2,Helarctos malayanus; Lutra perspicillata
+7523135,0,1,1,2,Leptoptilos javanicus; Rusa unicolor
+7519622,1,1,0,2,Macaca nemestrina; Pongo pygmaeus
+1641168,1,0,1,2,Bos gaurus; Rusa unicolor
+1630921,1,1,0,2,Paradoxurus hermaphroditus; Ratufa bicolor
+7819962,1,0,1,2,Buceros bicornis; Rhyticeros undulatus
+2561912,1,0,1,2,Cephalopachus bancanus; Symphalangus syndactylus
+6545635,1,0,1,2,Macaca nemestrina; Nasalis larvatus
+2731039,1,0,1,2,Prionailurus bengalensis; Spilornis cheela
+269864,1,1,0,2,Muntiacus vaginalis; Rusa unicolor
+6514420,1,0,1,2,Helarctos malayanus; Paradoxurus hermaphroditus
+1748054,1,0,1,2,Hylobates lar; Trachypithecus obscurus
+17160,0,1,1,2,Muntiacus vaginalis; Paradoxurus hermaphroditus
+775177,1,1,0,2,Macaca nemestrina; Symphalangus syndactylus
+7749878,1,0,1,2,Macaca fascicularis; Macaca nemestrina
+6692839,0,1,1,2,Nasalis larvatus; Presbytis siamensis
+2527774,1,1,0,2,Psittacula longicauda; Ratufa bicolor
+2504757,1,1,0,2,Leptoptilos javanicus; Ratufa affinis
+2634102,1,1,0,2,Buceros rhinoceros; Rhyticeros undulatus
+7862455,1,1,0,2,Leptoptilos javanicus; Varanus salvator
+6494635,1,1,0,2,Ophiophagus hannah; Prionailurus bengalensis
+6492965,1,0,1,2,Anthracoceros malayanus; Leptoptilos javanicus
+6484190,0,1,1,2,Buceros rhinoceros; Cephalopachus bancanus
+6478404,1,0,1,2,Symphalangus syndactylus; Trachypithecus cristatus
+6478074,1,0,1,2,Rusa unicolor; Spilornis cheela
+2780255,1,0,1,2,Presbytis siamensis; Ratufa bicolor
+27795,1,1,0,2,Leptoptilos javanicus; Macaca nemestrina
+2753948,0,1,1,2,Nasalis larvatus; Ratufa bicolor
+2751585,1,0,1,2,Anorrhinus galeritus; Buceros bicornis
+6417843,1,0,1,2,Ophiophagus hannah; Rhyticeros undulatus
+6401170,1,0,1,2,Muntiacus vaginalis; Trachypithecus obscurus
+2925541,1,0,1,2,Hylobates lar; Ratufa bicolor
+7846723,1,1,0,2,Anthracoceros albirostris; Buceros bicornis
+7828268,0,1,1,2,Bos gaurus; Buceros bicornis
+166504,1,0,1,2,Helarctos malayanus; Naja kaouthia
+8230557,1,0,1,2,Macaca fascicularis; Trachypithecus obscurus
+8185708,1,1,0,2,Muntiacus vaginalis; Ratufa bicolor
+1587259,1,1,0,2,Spilornis cheela; Trachypithecus obscurus
+1539554,1,0,1,2,Buceros rhinoceros; Rhabdotorrhinus corrugatus
+2885296,1,0,1,2,Anthracoceros malayanus; Helarctos malayanus
+2876749,1,1,0,2,Presbytis rubicunda; Presbytis siamensis
+2836334,1,1,0,2,Macaca fascicularis; Rhyticeros undulatus
+3110291,1,1,0,2,Anthracoceros albirostris; Berenicornis comatus
+3023100,1,1,0,2,Macaca fascicularis; Varanus salvator
+302214,1,1,0,2,Prionailurus bengalensis; Spilornis cheela
+818056,1,0,1,2,Nasalis larvatus; Trachypithecus cristatus
+8160414,1,1,0,2,Anthracoceros albirostris; Cephalopachus bancanus
+811554,1,0,1,2,Hylobates funereus; Nasalis larvatus
+8058200,1,0,1,2,Presbytis rubicunda; Ratufa affinis
+8017326,1,0,1,2,Muntiacus vaginalis; Psittacula longicauda
+7876425,1,0,1,2,Helarctos malayanus; Presbytis rubicunda
+6052022,1,0,1,2,Presbytis siamensis; Symphalangus syndactylus
+6005530,0,1,1,2,Anthracoceros albirostris; Macaca fascicularis
+5983209,1,1,0,2,Macaca nemestrina; Nasalis larvatus
+6271425,1,0,1,2,Buceros rhinoceros; Leptoptilos javanicus
+3174592,1,0,1,2,Lutra perspicillata; Macaca fascicularis
+3137162,1,1,0,2,Nisaetus nanus; Trachypithecus cristatus
+6214997,1,1,0,2,Nycticebus menagensis; Trachypithecus cristatus
+29930,1,0,1,2,Nasalis larvatus; Nisaetus nanus
+634887,1,0,1,2,Bos gaurus; Helarctos malayanus
+6338670,1,1,0,2,Presbytis siamensis; Symphalangus syndactylus
+63375,1,1,0,2,Buceros bicornis; Rusa unicolor
+6336049,1,0,1,2,Ophiophagus hannah; Rhyticeros undulatus
+6330693,1,1,0,2,Rusa unicolor; Trachypithecus obscurus
+6310359,1,0,1,2,Naja kaouthia; Nisaetus nanus
+8255537,1,0,1,2,Paradoxurus hermaphroditus; Ratufa bicolor
+8232264,0,1,1,2,Anthracoceros albirostris; Rhyticeros undulatus
+8360934,1,1,0,2,Hylobates funereus; Ratufa bicolor
+5925231,1,0,1,2,Prionailurus bengalensis; Ratufa bicolor
+3286531,1,1,0,2,Prionailurus bengalensis; Ratufa bicolor
+3281087,1,0,1,2,Bos gaurus; Muntiacus vaginalis
+3275949,1,0,1,2,Buceros rhinoceros; Ratufa bicolor
+3238312,1,1,0,2,Bos gaurus; Sus scrofa
+3219274,1,1,0,2,Buceros bicornis; Hylobates lar
+5921191,1,0,1,2,Macaca fascicularis; Trachypithecus cristatus
+5919771,1,0,1,2,Nasalis larvatus; Trachypithecus obscurus
+8339556,1,0,1,2,Buceros rhinoceros; Ratufa bicolor
+144065,1,0,1,2,Leptoptilos javanicus; Rusa unicolor
+1511720,1,0,1,2,Hylobates funereus; Macaca nemestrina
+6157346,1,0,1,2,Anthracoceros albirostris; Bos gaurus
+6127518,1,0,1,2,Naja kaouthia; Varanus salvator
+6123703,1,1,0,2,Muntiacus vaginalis; Ophiophagus hannah
+6059861,0,1,1,2,Macaca nemestrina; Nycticebus menagensis
+5785995,1,0,1,2,Leptoptilos javanicus; Spilornis cheela
+5730146,1,1,0,2,Anthracoceros albirostris; Psittacula longicauda
+355160,0,1,1,2,Pongo pygmaeus; Trachypithecus cristatus
+3494,1,1,0,2,Helarctos malayanus; Nasalis larvatus
+3481664,1,0,1,2,Hylobates lar; Ratufa bicolor
+3377859,1,1,0,2,Hylobates funereus; Nasalis larvatus
+3365619,1,1,0,2,Bos gaurus; Rusa unicolor
+3338249,0,1,1,2,Bos gaurus; Muntiacus vaginalis
+3446524,1,1,0,2,Naja kaouthia; Ophiophagus hannah
+3429243,1,1,0,2,Elephas maximus; Rhyticeros undulatus
+3412077,1,0,1,2,Hylobates lar; Trachypithecus obscurus
+8487885,1,1,0,2,Lutra perspicillata; Psittacula longicauda
+1429207,1,0,1,2,Anthracoceros malayanus; Paradoxurus hermaphroditus
+1423206,0,1,1,2,Buceros bicornis; Macaca fascicularis
+8370530,1,1,0,2,Hylobates lar; Ratufa bicolor
+836783,1,0,1,2,Leptoptilos javanicus; Macaca fascicularis
+116868,1,0,1,2,Naja kaouthia; Ophiophagus hannah
+8703256,1,0,1,2,Leptoptilos javanicus; Rhyticeros undulatus
+5713344,1,1,0,2,Cephalopachus bancanus; Presbytis rubicunda
+5701956,1,1,0,2,Anthracoceros albirostris; Varanus salvator
+5640622,1,1,0,2,Hylobates lar; Rhyticeros undulatus
+3659671,1,1,0,2,Muntiacus vaginalis; Paradoxurus hermaphroditus
+3576569,1,0,1,2,Buceros rhinoceros; Lutra perspicillata
+3558554,1,0,1,2,Ciconia stormi; Pongo pygmaeus
+8671754,1,0,1,2,Anthracoceros malayanus; Presbytis rubicunda
+1358299,1,1,0,2,Ophiophagus hannah; Rhyticeros undulatus
+1337481,1,0,1,2,Pongo pygmaeus; Presbytis rubicunda
+1292996,0,1,1,2,Presbytis rubicunda; Spilornis cheela
+8545218,1,1,0,2,Macaca nemestrina; Pongo pygmaeus
+8540619,1,0,1,2,Anthracoceros malayanus; Nisaetus nanus
+3391368,1,1,0,2,Naja kaouthia; Paradoxurus hermaphroditus
+5813467,1,0,1,2,Berenicornis comatus; Ophiophagus hannah
+5632648,1,0,1,2,Anthracoceros malayanus; Rusa unicolor
+5577425,1,0,1,2,Ciconia stormi; Macaca nemestrina
+3776045,1,1,0,2,Anthracoceros albirostris; Rhyticeros undulatus
+3765356,1,1,0,2,Lutra perspicillata; Varanus salvator
+3759843,1,1,0,2,Hylobates lar; Trachypithecus obscurus
+3732168,1,1,0,2,Buceros bicornis; Rhyticeros undulatus
+3702735,1,1,0,2,Macaca fascicularis; Macaca nemestrina
+5522106,1,1,0,2,Muntiacus vaginalis; Trachypithecus obscurus
+5496913,1,0,1,2,Leptoptilos javanicus; Spilornis cheela
+8834766,1,1,0,2,Presbytis rubicunda; Ratufa affinis
+8807333,1,0,1,2,Psittacula longicauda; Varanus salvator
+8797407,1,1,0,2,Muntiacus vaginalis; Rusa unicolor
+8790198,1,1,0,2,Elephas maximus; Macaca fascicularis
+8769230,1,0,1,2,Helarctos malayanus; Hylobates lar
+1210165,1,1,0,2,Bos gaurus; Paradoxurus hermaphroditus
+1195500,1,0,1,2,Nasalis larvatus; Pongo pygmaeus
+8921777,1,1,0,2,Psittacula longicauda; Varanus salvator
+8902267,1,1,0,2,Elephas maximus; Paradoxurus hermaphroditus
+5466552,1,1,0,2,Presbytis siamensis; Symphalangus syndactylus
+5427446,1,1,0,2,Leptoptilos javanicus; Muntiacus vaginalis
+5421611,1,0,1,2,Anthracoceros albirostris; Hylobates lar
+3864577,1,0,1,2,Psittacula longicauda; Sus scrofa
+3848588,1,0,1,2,Anorrhinus galeritus; Buceros rhinoceros
+3838162,1,1,0,2,Buceros rhinoceros; Elephas maximus
+5400374,1,1,0,2,Ciconia stormi; Rusa unicolor
+8900855,1,1,0,2,Buceros rhinoceros; Nasalis larvatus
+8880615,1,1,0,2,Anthracoceros malayanus; Naja kaouthia
+11261979,1,1,0,2,Buceros rhinoceros; Trachypithecus obscurus
+11202133,1,0,1,2,Anthracoceros albirostris; Macaca nemestrina
+11176976,1,0,1,2,Anthracoceros albirostris; Psittacula longicauda
+11156823,1,1,0,2,Buceros bicornis; Paradoxurus hermaphroditus
+5636370,1,1,0,2,Macaca nemestrina; Ratufa bicolor
+11129148,1,0,1,2,Anthracoceros albirostris; Naja kaouthia
+11117757,1,1,0,2,Macaca fascicularis; Muntiacus vaginalis
+1109638,1,1,0,2,Leptoptilos javanicus; Naja kaouthia
+11016728,1,1,0,2,Bos gaurus; Rusa unicolor
+10976446,1,0,1,2,Pongo pygmaeus; Ratufa bicolor
+10976231,1,1,0,2,Helarctos malayanus; Symphalangus syndactylus
+1097584,1,0,1,2,Buceros bicornis; Muntiacus vaginalis
+5378637,1,0,1,2,Buceros rhinoceros; Pongo pygmaeus
+5357730,1,1,0,2,Lutra perspicillata; Varanus salvator
+3946854,0,1,1,2,Ratufa bicolor; Trachypithecus obscurus
+4021578,1,0,1,2,Anthracoceros malayanus; Trachypithecus cristatus
+4009235,1,0,1,2,Ratufa bicolor; Varanus salvator
+398555,1,0,1,2,Cephalopachus bancanus; Ciconia stormi
+9022966,1,0,1,2,Bos gaurus; Trachypithecus obscurus
+901831,1,0,1,2,Elephas maximus; Varanus salvator
+8989214,1,0,1,2,Hylobates lar; Trachypithecus cristatus
+5194819,1,0,1,2,Naja kaouthia; Rhyticeros undulatus
+5187448,1,0,1,2,Muntiacus vaginalis; Spilornis cheela
+922232,1,0,1,2,Nasalis larvatus; Pongo pygmaeus
+109479,1,0,1,2,Pongo pygmaeus; Trachypithecus cristatus
+1092367,1,1,0,2,Elephas maximus; Paradoxurus hermaphroditus
+10865631,1,1,0,2,Hylobates lar; Macaca nemestrina
+10861546,1,1,0,2,Macaca nemestrina; Pongo pygmaeus
+10839978,1,0,1,2,Macaca nemestrina; Symphalangus syndactylus
+9208244,1,1,0,2,Bos gaurus; Lutra perspicillata
+9169877,1,0,1,2,Presbytis rubicunda; Varanus salvator
+9141656,1,1,0,2,Anthracoceros albirostris; Varanus salvator
+9132673,1,1,0,2,Lutra perspicillata; Macaca fascicularis
+9111129,1,1,0,2,Cephalopachus bancanus; Nycticebus menagensis
+9104256,1,0,1,2,Anthracoceros albirostris; Presbytis rubicunda
+9092097,1,1,0,2,Anthracoceros albirostris; Muntiacus vaginalis
+9091970,1,0,1,2,Anorrhinus galeritus; Symphalangus syndactylus
+9269569,0,1,1,2,Buceros rhinoceros; Macaca nemestrina
+4105936,1,0,1,2,Cephalopachus bancanus; Trachypithecus cristatus
+410488,1,0,1,2,Hylobates lar; Leptoptilos javanicus
+4050931,1,1,0,2,Anthracoceros albirostris; Psittacula longicauda
+5123334,1,1,0,2,Leptoptilos javanicus; Spilornis cheela
+5075446,1,1,0,2,Hylobates funereus; Nycticebus menagensis
+5048370,1,0,1,2,Prionailurus bengalensis; Ratufa bicolor
+3950235,1,0,1,2,Leptoptilos javanicus; Psittacula longicauda
+5321862,1,0,1,2,Naja kaouthia; Paradoxurus hermaphroditus
+5314796,1,1,0,2,Ciconia stormi; Pongo pygmaeus
+5310001,1,0,1,2,Hylobates lar; Rhyticeros undulatus
+5301992,1,1,0,2,Buceros bicornis; Rhyticeros undulatus
+5271320,1,1,0,2,Bos gaurus; Paradoxurus hermaphroditus
+5271030,1,0,1,2,Macaca fascicularis; Rusa unicolor
+5244126,1,0,1,2,Anthracoceros albirostris; Muntiacus vaginalis
+5223602,1,1,0,2,Helarctos malayanus; Trachypithecus cristatus
+9463,1,1,0,2,Macaca fascicularis; Sus scrofa
+9445033,1,0,1,2,Anthracoceros malayanus; Nycticebus menagensis
+9442392,0,1,1,2,Leptoptilos javanicus; Muntiacus vaginalis
+10816544,1,0,1,2,Elephas maximus; Presbytis siamensis
+10808457,1,1,0,2,Buceros rhinoceros; Nisaetus nanus
+10779082,1,1,0,2,Hylobates lar; Macaca nemestrina
+10774649,1,1,0,2,Ciconia stormi; Pongo pygmaeus
+10763310,1,0,1,2,Paradoxurus hermaphroditus; Prionailurus bengalensis
+1068866,1,1,0,2,Nasalis larvatus; Presbytis rubicunda
+10659078,1,0,1,2,Cephalopachus bancanus; Macaca nemestrina
+9370964,1,0,1,2,Buceros bicornis; Spilornis cheela
+9346130,1,0,1,2,Hylobates lar; Trachypithecus obscurus
+9334979,1,0,1,2,Ophiophagus hannah; Prionailurus bengalensis
+9322531,1,1,0,2,Paradoxurus hermaphroditus; Spilornis cheela
+930518,1,0,1,2,Nisaetus nanus; Ratufa affinis
+9294820,1,0,1,2,Macaca fascicularis; Varanus salvator
+1049566,1,1,0,2,Rusa unicolor; Spilornis cheela
+10476408,1,1,0,2,Bos gaurus; Lutra perspicillata
+1045928,1,1,0,2,Presbytis siamensis; Symphalangus syndactylus
+9519764,1,0,1,2,Anthracoceros albirostris; Buceros rhinoceros
+9514337,1,1,0,2,Hylobates funereus; Nisaetus nanus
+9497792,1,0,1,2,Psittacula longicauda; Sus scrofa
+5019120,1,1,0,2,Paradoxurus hermaphroditus; Sus scrofa
+49977,1,0,1,2,Lutra perspicillata; Pongo pygmaeus
+417288,1,1,0,2,Lutra perspicillata; Prionailurus bengalensis
+4130781,1,0,1,2,Anorrhinus galeritus; Buceros rhinoceros
+4125074,1,1,0,2,Pongo pygmaeus; Trachypithecus obscurus
+430828,1,1,0,2,Helarctos malayanus; Hylobates funereus
+4292,1,0,1,2,Macaca fascicularis; Spilornis cheela
+4189965,1,0,1,2,Anthracoceros malayanus; Ciconia stormi
+4950053,1,0,1,2,Ophiophagus hannah; Trachypithecus obscurus
+9470937,1,0,1,2,Nisaetus nanus; Pongo pygmaeus
+10066464,1,1,0,2,Helarctos malayanus; Naja kaouthia
+9965567,1,0,1,2,Hylobates lar; Muntiacus vaginalis
+10032670,1,1,0,2,Cephalopachus bancanus; Ciconia stormi
+10058055,1,1,0,2,Buceros rhinoceros; Hylobates lar
+9828773,1,0,1,2,Macaca fascicularis; Nasalis larvatus
+9809283,1,1,0,2,Naja kaouthia; Varanus salvator
+9808580,1,1,0,2,Anthracoceros albirostris; Ratufa affinis
+9807634,0,1,1,2,Rusa unicolor; Sus scrofa
+9666559,1,0,1,2,Lutra perspicillata; Varanus salvator
+10422514,1,1,0,2,Muntiacus vaginalis; Paradoxurus hermaphroditus
+10398102,1,1,0,2,Bos gaurus; Elephas maximus
+10393953,1,0,1,2,Buceros bicornis; Varanus salvator
+1035624,1,0,1,2,Hylobates lar; Macaca nemestrina
+10355366,1,1,0,2,Nisaetus nanus; Ratufa affinis
+10218359,1,0,1,2,Paradoxurus hermaphroditus; Varanus salvator
+9596849,1,1,0,2,Nasalis larvatus; Pongo pygmaeus
+737006,1,1,0,2,Helarctos malayanus; Ophiophagus hannah
+73671,1,0,1,2,Hylobates lar; Varanus salvator
+10160542,1,0,1,2,Macaca nemestrina; Rhabdotorrhinus corrugatus
+10155935,1,1,0,2,Helarctos malayanus; Nasalis larvatus
+10129873,1,0,1,2,Anthracoceros albirostris; Lutra perspicillata
+10108666,1,0,1,2,Buceros bicornis; Rusa unicolor
+9727724,1,0,1,2,Elephas maximus; Muntiacus vaginalis
+9696272,1,0,1,2,Bos gaurus; Muntiacus vaginalis
+9672275,1,0,1,2,Trachypithecus cristatus; Trachypithecus obscurus
+4633518,0,1,1,2,Anthracoceros albirostris; Helarctos malayanus
+4625532,1,1,0,2,Macaca fascicularis; Ratufa bicolor
+9938137,1,1,0,2,Pongo pygmaeus; Presbytis rubicunda
+9925554,0,1,1,2,Bos gaurus; Elephas maximus
+9904153,1,0,1,2,Anorrhinus galeritus; Buceros rhinoceros
+9894789,1,0,1,2,Hylobates lar; Muntiacus vaginalis
+9853609,1,1,0,2,Bos gaurus; Muntiacus vaginalis

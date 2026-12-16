@@ -1,0 +1,12 @@
+{
+ "photos": 400,
+ "accuracy_C": 0.765,
+ "accuracy_D": 0.8325,
+ "both_correct": 286,
+ "only_D_correct": 47,
+ "only_C_correct": 20,
+ "both_wrong": 47,
+ "mcnemar_exact_p_two_sided": 0.0013071686857635996,
+ "head_run": "r50_head40_s42",
+ "ft_run": "r50_ft40_s42"
+}

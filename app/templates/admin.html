@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Kenali admin</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+</head>
+<body>
+  <header class="top">
+    <h1>Kenali admin</h1>
+    <p id="who" class="who"></p>
+    <span class="top-links">
+      {% if live_view %}<a id="live-view" class="who" href="/demo/live">Live view</a>{% endif %}
+      <a id="open-app" class="who" href="/">Open the app</a>
+    </span>
+  </header>
+  <nav id="tabs" class="tabs" aria-label="Admin sections" hidden></nav>
+  <main id="main" tabindex="-1"><p>Loading...</p></main>
+  <p id="live" class="sr-only" role="status" aria-live="polite"></p>
+  <noscript><p class="note">The admin page needs JavaScript.</p></noscript>
+  <script type="module" src="{{ url_for('static', filename='admin.js') }}"></script>
+</body>
+</html>

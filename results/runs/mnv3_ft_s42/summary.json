@@ -1,0 +1,8 @@
+{
+ "run_name": "mnv3_ft_s42",
+ "best_epoch": 5,
+ "best_val_macro_f1": 0.8224090335204519,
+ "stopped": "early stop: no better val macro F1 for 5 epochs",
+ "seed": 42,
+ "total_seconds": 561.4
+}

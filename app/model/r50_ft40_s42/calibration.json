@@ -1,0 +1,12 @@
+{
+ "temperature": 2.388370744581182,
+ "threshold": 0.6624058409400781,
+ "source_run": "r50_ft40_s42",
+ "splits_file": "data/splits_40.csv",
+ "arch": "resnet50",
+ "created": "2026-12-01T06:37:01+00:00",
+ "num_classes": 40,
+ "target_accuracy_on_validation": 0.95,
+ "best_epoch": 29,
+ "weights_sha256": "67293fc96f8705e915c179a7124fb619808dd5710a0f074222ac3f9e2c4ba445"
+}

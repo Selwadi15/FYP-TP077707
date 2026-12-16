@@ -1,0 +1,11 @@
+unknown_observation_id,unknown_species,unknown_path,match,hamming,train_observation_id,train_species,train_path
+20939660,Tapirus indicus,data/unknown/tapirus_indicus/20939660.jpg,near,5,111493184,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/111493184.jpg
+34610539,Viverra tangalunga,data/unknown/viverra_tangalunga/34610539.jpg,near,5,44698560,Elephas maximus,data/raw/elephas_maximus/44698560.jpg
+105432081,Haliastur indus,data/unknown/haliastur_indus/105432081.jpg,near,4,222213343,Buceros rhinoceros,data/raw/buceros_rhinoceros/222213343.jpg
+158129145,Haliastur indus,data/unknown/haliastur_indus/158129145.jpg,near,5,412929439,Buceros rhinoceros,data/raw/buceros_rhinoceros/412929439.jpg
+306924219,Haliastur indus,data/unknown/haliastur_indus/306924219.jpg,near,5,226783472,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/226783472.jpg
+321701719,Viverra tangalunga,data/unknown/viverra_tangalunga/321701719.jpg,near,4,405950890,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/405950890.jpg
+329545635,Haliastur indus,data/unknown/haliastur_indus/329545635.jpg,near,5,412929439,Buceros rhinoceros,data/raw/buceros_rhinoceros/412929439.jpg
+343271998,Haliastur indus,data/unknown/haliastur_indus/343271998.jpg,near,5,333294567,Sus scrofa,data/raw/sus_scrofa/333294567.jpg
+372304985,Haliastur indus,data/unknown/haliastur_indus/372304985.jpg,near,4,182962229,Naja kaouthia,data/raw/naja_kaouthia/182962229.jpg
+389672906,Viverra tangalunga,data/unknown/viverra_tangalunga/389672906.jpg,near,3,226783472,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/226783472.jpg

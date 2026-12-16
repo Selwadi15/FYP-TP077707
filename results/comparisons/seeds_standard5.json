@@ -1,0 +1,269 @@
+{
+ "label": "standard5",
+ "splits": "data/splits.csv",
+ "test_photos": 1433,
+ "seed_bootstrap": 42,
+ "resamples": 10000,
+ "arms": {
+  "baseline": {
+   "runs": [
+    {
+     "run": "r50_head30_s42",
+     "seed": 42,
+     "accuracy": 0.8115840893230984,
+     "macro_f1": 0.8103526937527757,
+     "accuracy_seen": 0.8333333333333334,
+     "accuracy_unseen": 0.784251968503937,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    },
+    {
+     "run": "r50_head30_s43",
+     "seed": 43,
+     "accuracy": 0.8171667829727843,
+     "macro_f1": 0.8162156836636709,
+     "accuracy_seen": 0.8383458646616542,
+     "accuracy_unseen": 0.7905511811023622,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    },
+    {
+     "run": "r50_head30_s44",
+     "seed": 44,
+     "accuracy": 0.8185624563852059,
+     "macro_f1": 0.817200812535626,
+     "accuracy_seen": 0.8395989974937343,
+     "accuracy_unseen": 0.7921259842519685,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    },
+    {
+     "run": "r50_head30_s45",
+     "seed": 45,
+     "accuracy": 0.8122819260293092,
+     "macro_f1": 0.8122341546949041,
+     "accuracy_seen": 0.8320802005012531,
+     "accuracy_unseen": 0.7874015748031497,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    },
+    {
+     "run": "r50_head30_s46",
+     "seed": 46,
+     "accuracy": 0.8171667829727843,
+     "macro_f1": 0.8165565840133681,
+     "accuracy_seen": 0.8421052631578947,
+     "accuracy_unseen": 0.7858267716535433,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    }
+   ],
+   "accuracy_mean": 0.8153524075366365,
+   "accuracy_sd": 0.0031826250526144533,
+   "macro_f1_mean": 0.8145119857320691,
+   "macro_f1_sd": 0.0030331906615166542,
+   "accuracy_seen_mean": 0.837092731829574,
+   "accuracy_unseen_mean": 0.788031496062992
+  },
+  "treatment": {
+   "runs": [
+    {
+     "run": "r50_ft_s42",
+     "seed": 42,
+     "accuracy": 0.8632240055826936,
+     "macro_f1": 0.8607796135936366,
+     "accuracy_seen": 0.8822055137844611,
+     "accuracy_unseen": 0.8393700787401575,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    },
+    {
+     "run": "r50_ft30_s43",
+     "seed": 43,
+     "accuracy": 0.8527564549895325,
+     "macro_f1": 0.8513315298438681,
+     "accuracy_seen": 0.8721804511278195,
+     "accuracy_unseen": 0.8283464566929134,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    },
+    {
+     "run": "r50_ft30_s44",
+     "seed": 44,
+     "accuracy": 0.8436845778087927,
+     "macro_f1": 0.840954046045438,
+     "accuracy_seen": 0.8784461152882206,
+     "accuracy_unseen": 0.8,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    },
+    {
+     "run": "r50_ft30_s45",
+     "seed": 45,
+     "accuracy": 0.8464759246336357,
+     "macro_f1": 0.8453270117168292,
+     "accuracy_seen": 0.8709273182957393,
+     "accuracy_unseen": 0.815748031496063,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    },
+    {
+     "run": "r50_ft30_s46",
+     "seed": 46,
+     "accuracy": 0.8471737613398465,
+     "macro_f1": 0.8452655909286287,
+     "accuracy_seen": 0.868421052631579,
+     "accuracy_unseen": 0.8204724409448819,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    }
+   ],
+   "accuracy_mean": 0.8506629448709002,
+   "accuracy_sd": 0.007755097966117544,
+   "macro_f1_mean": 0.8487315584256802,
+   "macro_f1_sd": 0.0076812930635684895,
+   "accuracy_seen_mean": 0.8744360902255638,
+   "accuracy_unseen_mean": 0.8207874015748031
+  }
+ },
+ "pairs": [
+  {
+   "seed": 42,
+   "baseline": "r50_head30_s42",
+   "treatment": "r50_ft_s42",
+   "accuracy_baseline": 0.8115840893230984,
+   "accuracy_treatment": 0.8632240055826936,
+   "macro_f1_baseline": 0.8103526937527757,
+   "macro_f1_treatment": 0.8607796135936366,
+   "accuracy_difference": 0.05163991625959519,
+   "macro_f1_difference": 0.050426919840860895,
+   "only_treatment_correct": 133,
+   "only_baseline_correct": 59,
+   "both_correct": 1104,
+   "both_wrong": 137,
+   "mcnemar_exact_p_two_sided": 9.662849171339736e-08,
+   "bootstrap_95ci_by_observer": [
+    0.03243616287094548,
+    0.0707304071931809
+   ],
+   "observers": 943
+  },
+  {
+   "seed": 43,
+   "baseline": "r50_head30_s43",
+   "treatment": "r50_ft30_s43",
+   "accuracy_baseline": 0.8171667829727843,
+   "accuracy_treatment": 0.8527564549895325,
+   "macro_f1_baseline": 0.8162156836636709,
+   "macro_f1_treatment": 0.8513315298438681,
+   "accuracy_difference": 0.03558967201674812,
+   "macro_f1_difference": 0.03511584618019714,
+   "only_treatment_correct": 114,
+   "only_baseline_correct": 63,
+   "both_correct": 1108,
+   "both_wrong": 148,
+   "mcnemar_exact_p_two_sided": 0.00015548082207836246,
+   "bootstrap_95ci_by_observer": [
+    0.01658217004151491,
+    0.05424294644905211
+   ],
+   "observers": 943
+  },
+  {
+   "seed": 44,
+   "baseline": "r50_head30_s44",
+   "treatment": "r50_ft30_s44",
+   "accuracy_baseline": 0.8185624563852059,
+   "accuracy_treatment": 0.8436845778087927,
+   "macro_f1_baseline": 0.817200812535626,
+   "macro_f1_treatment": 0.840954046045438,
+   "accuracy_difference": 0.02512212142358683,
+   "macro_f1_difference": 0.023753233509811955,
+   "only_treatment_correct": 117,
+   "only_baseline_correct": 81,
+   "both_correct": 1092,
+   "both_wrong": 143,
+   "mcnemar_exact_p_two_sided": 0.012672957953535673,
+   "bootstrap_95ci_by_observer": [
+    0.004794356576654236,
+    0.04532780242769782
+   ],
+   "observers": 943
+  },
+  {
+   "seed": 45,
+   "baseline": "r50_head30_s45",
+   "treatment": "r50_ft30_s45",
+   "accuracy_baseline": 0.8122819260293092,
+   "accuracy_treatment": 0.8464759246336357,
+   "macro_f1_baseline": 0.8122341546949041,
+   "macro_f1_treatment": 0.8453270117168292,
+   "accuracy_difference": 0.03419399860432659,
+   "macro_f1_difference": 0.033092857021925104,
+   "only_treatment_correct": 129,
+   "only_baseline_correct": 80,
+   "both_correct": 1084,
+   "both_wrong": 140,
+   "mcnemar_exact_p_two_sided": 0.0008568149157815788,
+   "bootstrap_95ci_by_observer": [
+    0.013212566001154023,
+    0.05551796591872926
+   ],
+   "observers": 943
+  },
+  {
+   "seed": 46,
+   "baseline": "r50_head30_s46",
+   "treatment": "r50_ft30_s46",
+   "accuracy_baseline": 0.8171667829727843,
+   "accuracy_treatment": 0.8471737613398465,
+   "macro_f1_baseline": 0.8165565840133681,
+   "macro_f1_treatment": 0.8452655909286287,
+   "accuracy_difference": 0.03000697836706212,
+   "macro_f1_difference": 0.028709006915260682,
+   "only_treatment_correct": 117,
+   "only_baseline_correct": 74,
+   "both_correct": 1097,
+   "both_wrong": 145,
+   "mcnemar_exact_p_two_sided": 0.002287461485179226,
+   "bootstrap_95ci_by_observer": [
+    0.010981280474658546,
+    0.049374345369941106
+   ],
+   "observers": 943
+  }
+ ],
+ "across_seeds": {
+  "seeds": 5,
+  "mean_accuracy_difference": 0.03531053733426377,
+  "sd_accuracy_difference": 0.009998809272620831,
+  "mean_macro_f1_difference": 0.03421957269361116,
+  "seeds_treatment_wins": 5,
+  "seeds_baseline_wins": 0,
+  "seeds_tied": 0,
+  "sign_test_exact_p_two_sided": 0.0625,
+  "paired_t_statistic": 7.896616451887006,
+  "paired_t_p_two_sided": 0.0013909956090435239,
+  "note": "n = 5 seeds. With n seeds the smallest possible two-sided sign test p is 0.0625; the t-test assumes roughly normal differences, which cannot be checked with so few seeds. The seeds share the same test photos and observers, so they are not independent samples of the population."
+ }
+}

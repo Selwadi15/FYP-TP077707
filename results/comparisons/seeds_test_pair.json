@@ -1,0 +1,89 @@
+{
+ "label": "test_pair",
+ "splits": "data/splits.csv",
+ "test_photos": 1433,
+ "seed_bootstrap": 42,
+ "resamples": 10000,
+ "arms": {
+  "baseline": {
+   "runs": [
+    {
+     "run": "r50_head_s42",
+     "seed": 42,
+     "accuracy": 0.8115840893230984,
+     "macro_f1": 0.8103526937527757,
+     "accuracy_seen": 0.8333333333333334,
+     "accuracy_unseen": 0.784251968503937,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    }
+   ],
+   "accuracy_mean": 0.8115840893230984,
+   "accuracy_sd": null,
+   "macro_f1_mean": 0.8103526937527757,
+   "macro_f1_sd": null,
+   "accuracy_seen_mean": 0.8333333333333334,
+   "accuracy_unseen_mean": 0.784251968503937
+  },
+  "treatment": {
+   "runs": [
+    {
+     "run": "r50_ft_s42",
+     "seed": 42,
+     "accuracy": 0.8632240055826936,
+     "macro_f1": 0.8607796135936366,
+     "accuracy_seen": 0.8822055137844611,
+     "accuracy_unseen": 0.8393700787401575,
+     "photos_seen": 798,
+     "photos_unseen": 635,
+     "observers_seen": 441,
+     "observers_unseen": 502
+    }
+   ],
+   "accuracy_mean": 0.8632240055826936,
+   "accuracy_sd": null,
+   "macro_f1_mean": 0.8607796135936366,
+   "macro_f1_sd": null,
+   "accuracy_seen_mean": 0.8822055137844611,
+   "accuracy_unseen_mean": 0.8393700787401575
+  }
+ },
+ "pairs": [
+  {
+   "seed": 42,
+   "baseline": "r50_head_s42",
+   "treatment": "r50_ft_s42",
+   "accuracy_baseline": 0.8115840893230984,
+   "accuracy_treatment": 0.8632240055826936,
+   "macro_f1_baseline": 0.8103526937527757,
+   "macro_f1_treatment": 0.8607796135936366,
+   "accuracy_difference": 0.05163991625959519,
+   "macro_f1_difference": 0.050426919840860895,
+   "only_treatment_correct": 133,
+   "only_baseline_correct": 59,
+   "both_correct": 1104,
+   "both_wrong": 137,
+   "mcnemar_exact_p_two_sided": 9.662849171339736e-08,
+   "bootstrap_95ci_by_observer": [
+    0.03243616287094548,
+    0.0707304071931809
+   ],
+   "observers": 943
+  }
+ ],
+ "across_seeds": {
+  "seeds": 1,
+  "mean_accuracy_difference": 0.05163991625959519,
+  "sd_accuracy_difference": null,
+  "mean_macro_f1_difference": 0.050426919840860895,
+  "seeds_treatment_wins": 1,
+  "seeds_baseline_wins": 0,
+  "seeds_tied": 0,
+  "sign_test_exact_p_two_sided": 1.0,
+  "paired_t_statistic": null,
+  "paired_t_p_two_sided": null,
+  "note": "n = 1 seeds. With n seeds the smallest possible two-sided sign test p is 1; the t-test assumes roughly normal differences, which cannot be checked with so few seeds. The seeds share the same test photos and observers, so they are not independent samples of the population."
+ }
+}

@@ -1,0 +1,55 @@
+/* The admin page. It uses the Kenali colours (css/theme.css) but not the app layout. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font); background: var(--bg); color: var(--text); line-height: var(--lh-body); }
+.top { background: var(--forest); color: var(--on-forest); padding: var(--s-3) var(--s-4); display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); align-items: baseline; }
+.top h1 { margin: 0; font-size: var(--fs-xl); }
+.who { margin: 0; font-size: var(--fs-sm); }
+.top-links { margin-left: auto; display: flex; gap: var(--s-4); }
+.top a.who { color: inherit; font-weight: 700; }
+.tabs { display: flex; flex-wrap: wrap; gap: var(--s-2); padding: var(--s-3) var(--s-4) 0; max-width: 1100px; margin: 0 auto; }
+.tabs button { min-height: var(--tap); padding: 0 var(--s-4); border: 1px solid var(--line); border-radius: var(--r-pill); background: var(--surface); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+.tabs button[aria-current="page"] { background: var(--forest); color: var(--on-forest); border-color: var(--forest); }
+main { padding: var(--s-4); max-width: 1100px; margin: 0 auto; }
+h2 { font-size: var(--fs-lg); margin: 0 0 var(--s-3); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-4); margin-bottom: var(--s-4); max-width: 480px; }
+.field { display: grid; gap: var(--s-1); margin-bottom: var(--s-3); }
+label { font-weight: 700; }
+input, select { min-height: var(--tap); padding: 0 var(--s-3); font: inherit; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface); color: var(--text); }
+.btn { min-height: var(--tap); padding: 0 var(--s-4); border: 1px solid var(--accent); border-radius: var(--r-pill); background: var(--accent); color: var(--on-accent); font: inherit; font-weight: 700; cursor: pointer; }
+.btn.small { min-height: 36px; padding: 0 var(--s-3); font-size: var(--fs-sm); }
+.btn.plain { background: var(--surface); color: var(--text); border-color: var(--line); }
+.btn.danger { background: var(--danger-bg); color: var(--danger-fg); border-color: var(--danger-fg); }
+.btn:disabled { opacity: 0.6; cursor: default; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.filters { display: flex; flex-wrap: wrap; gap: var(--s-3); align-items: end; margin-bottom: var(--s-4); }
+.filters .field { margin: 0; }
+.scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); }
+table { border-collapse: collapse; width: 100%; font-size: var(--fs-sm); }
+th, td { text-align: left; padding: var(--s-2) var(--s-3); border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--surface-2); white-space: nowrap; }
+td.actions { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.badge { display: inline-block; padding: 1px 10px; border-radius: var(--r-pill); font-weight: 700; font-size: var(--fs-xs); background: var(--surface-2); }
+.badge.approved { background: var(--st-lc-bg); color: var(--st-lc-fg); }
+.badge.pending { background: var(--st-vu-bg); color: var(--st-vu-fg); }
+.badge.rejected, .badge.deactivated { background: var(--st-cr-bg); color: var(--st-cr-fg); }
+.error { color: var(--danger-fg); background: var(--danger-bg); padding: var(--s-2) var(--s-3); border-radius: var(--r-sm); }
+.note { color: var(--muted); }
+.pager { display: flex; gap: var(--s-3); align-items: center; margin-top: var(--s-3); }
+.temp { font-family: ui-monospace, Consolas, monospace; font-size: var(--fs-lg); background: var(--caution-bg); color: var(--caution-fg); padding: var(--s-2) var(--s-3); border-radius: var(--r-sm); display: inline-block; user-select: all; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--s-2) var(--s-4); margin: 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.password-row { display: flex; gap: var(--s-2); align-items: center; }
+.password-row input { flex: 1; min-width: 0; }
+.password-row .btn { white-space: nowrap; }
+.role-change { display: inline-flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }
+/* a checkbox in the app colours: an empty box, and a filled one with a tick when it is checked */
+input[type="checkbox"] { appearance: none; -webkit-appearance: none; display: grid; place-content: center; flex: none; width: 24px; min-height: 24px; height: 24px; padding: 0; margin: 0; border: 2px solid var(--line); border-radius: 6px; background: var(--surface); cursor: pointer; }
+input[type="checkbox"]::before { content: ""; width: 14px; height: 14px; background: var(--on-accent); clip-path: polygon(14% 52%, 0 66%, 38% 100%, 100% 22%, 86% 8%, 38% 72%); transform: scale(0); }
+input[type="checkbox"]:checked { background: var(--accent); border-color: var(--accent); }
+input[type="checkbox"]:checked::before { transform: scale(1); }
+.field.check { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: var(--s-2); min-height: var(--tap); }
+.admin-confirm { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; padding: var(--s-2) var(--s-3); border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface-2); }
+.admin-confirm input { min-width: 16rem; }

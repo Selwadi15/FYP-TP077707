@@ -1,0 +1,19 @@
+test_observation_id,test_user_id,test_species,test_path,nearest_distance,train_observation_id,train_user_id,train_species,train_path,same_species,same_observer
+202970542,6336049,Ophiophagus hannah,data/raw/ophiophagus_hannah/202970542.jpg,1,142444402,4967366,Ophiophagus hannah,data/raw/ophiophagus_hannah/142444402.jpg,1,0
+407058457,9010072,Anorrhinus galeritus,data/raw/anorrhinus_galeritus/407058457.jpg,2,237577593,8209169,Leptoptilos javanicus,data/raw/leptoptilos_javanicus/237577593.jpg,0,0
+345317162,9370964,Spilornis cheela,data/raw/spilornis_cheela/345317162.jpg,3,343111266,5035014,Spilornis cheela,data/raw/spilornis_cheela/343111266.jpg,1,0
+33525360,991853,Spilornis cheela,data/raw/spilornis_cheela/33525360.jpg,3,216763309,2390044,Rhyticeros undulatus,data/raw/rhyticeros_undulatus/216763309.jpg,0,0
+417381789,9761576,Spilornis cheela,data/raw/spilornis_cheela/417381789.jpg,3,269459873,4417823,Leptoptilos javanicus,data/raw/leptoptilos_javanicus/269459873.jpg,0,0
+412929439,4803771,Buceros rhinoceros,data/raw/buceros_rhinoceros/412929439.jpg,3,332412046,7277572,Ciconia stormi,data/raw/ciconia_stormi/332412046.jpg,0,0
+309699090,1245454,Spilornis cheela,data/raw/spilornis_cheela/309699090.jpg,4,77271904,1064483,Spilornis cheela,data/raw/spilornis_cheela/77271904.jpg,1,0
+412680020,5897149,Sus scrofa,data/raw/sus_scrofa/412680020.jpg,4,207912435,6249416,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/207912435.jpg,0,0
+251993521,1309118,Macaca fascicularis,data/raw/macaca_fascicularis/251993521.jpg,4,207912445,6249416,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/207912445.jpg,0,0
+203988631,4953456,Spilornis cheela,data/raw/spilornis_cheela/203988631.jpg,4,262104388,8607579,Buceros bicornis,data/raw/buceros_bicornis/262104388.jpg,0,0
+252231417,2700222,Rhyticeros undulatus,data/raw/rhyticeros_undulatus/252231417.jpg,5,37526644,1428736,Spilornis cheela,data/raw/spilornis_cheela/37526644.jpg,0,0
+220632223,6577658,Anorrhinus galeritus,data/raw/anorrhinus_galeritus/220632223.jpg,5,154440775,2390044,Spilornis cheela,data/raw/spilornis_cheela/154440775.jpg,0,0
+256488588,7512203,Spilornis cheela,data/raw/spilornis_cheela/256488588.jpg,5,207912435,6249416,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/207912435.jpg,0,0
+274711445,5949176,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/274711445.jpg,5,405950890,852868,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/405950890.jpg,1,0
+43888429,1585643,Spilornis cheela,data/raw/spilornis_cheela/43888429.jpg,5,153720514,96781,Rhabdotorrhinus corrugatus,data/raw/rhabdotorrhinus_corrugatus/153720514.jpg,0,0
+186655584,4632619,Rhyticeros undulatus,data/raw/rhyticeros_undulatus/186655584.jpg,5,272658442,7783169,Rhabdotorrhinus corrugatus,data/raw/rhabdotorrhinus_corrugatus/272658442.jpg,0,0
+411316093,4803771,Anorrhinus galeritus,data/raw/anorrhinus_galeritus/411316093.jpg,5,332412046,7277572,Ciconia stormi,data/raw/ciconia_stormi/332412046.jpg,0,0
+374298613,8703698,Anthracoceros malayanus,data/raw/anthracoceros_malayanus/374298613.jpg,5,153720514,96781,Rhabdotorrhinus corrugatus,data/raw/rhabdotorrhinus_corrugatus/153720514.jpg,0,0

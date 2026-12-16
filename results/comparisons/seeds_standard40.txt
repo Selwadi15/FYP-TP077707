@@ -1,0 +1,45 @@
+Comparison 'standard40'. Splits file data/splits_40.csv. Test photos 2813, identical and in the same order in all runs.
+Bootstrap: 10000 resamples of observers, seed 42. Test split only; nothing here may guide a training decision.
+
+== 1 and 2. baseline: per seed, then mean and SD across 3 seed(s)
+  run              seed  accuracy  macro F1
+  r50_head40_s42     42    0.7590    0.7552
+  r50_head40_s43     43    0.7583    0.7561
+  r50_head40_s44     44    0.7547    0.7519
+  mean                     0.7573    0.7544
+  SD (n-1)                 0.0023    0.0022
+
+== 1 and 2. treatment: per seed, then mean and SD across 3 seed(s)
+  run              seed  accuracy  macro F1
+  r50_ft40_s42       42    0.8311    0.8308
+  r50_ft40_s43       43    0.8340    0.8341
+  r50_ft40_s44       44    0.8322    0.8317
+  mean                     0.8324    0.8322
+  SD (n-1)                 0.0014    0.0017
+
+== 3. Per seed pair, treatment minus baseline
+  seed baseline         treatment         acc diff  F1 diff only T only B  McNemar p  95% interval (observers)
+    42 r50_head40_s42   r50_ft40_s42       +0.0722  +0.0756    333    130  1.346e-21  [+0.0571, +0.0867]
+    43 r50_head40_s43   r50_ft40_s43       +0.0757  +0.0779    341    128  2.109e-23  [+0.0600, +0.0918]
+    44 r50_head40_s44   r50_ft40_s44       +0.0775  +0.0798    351    133  1.013e-23  [+0.0624, +0.0924]
+
+== 4. Across 3 seed(s)
+  mean accuracy difference +0.0751, SD 0.0027, mean macro F1 difference +0.0778
+  treatment wins in 3 of 3 seeds (baseline wins 0, ties 0); exact sign test p = 0.25
+  paired t-test on accuracy: t = 47.926, p = 0.0004351
+  Note: n = 3 seeds. With n seeds the smallest possible two-sided sign test p is 0.25; the t-test assumes roughly normal differences, which cannot be checked with so few seeds. The seeds share the same test photos and observers, so they are not independent samples of the population.
+
+== 5. Accuracy by whether the observer also has training photos
+  baseline
+    run               seen acc  photos  observers | unseen acc  photos  observers
+    r50_head40_s42      0.7624    2071        925 |     0.7493     742        594
+    r50_head40_s43      0.7615    2071        925 |     0.7493     742        594
+    r50_head40_s44      0.7591    2071        925 |     0.7426     742        594
+    mean                0.7610                    |     0.7471
+  treatment
+    run               seen acc  photos  observers | unseen acc  photos  observers
+    r50_ft40_s42        0.8445    2071        925 |     0.7938     742        594
+    r50_ft40_s43        0.8479    2071        925 |     0.7951     742        594
+    r50_ft40_s44        0.8489    2071        925 |     0.7857     742        594
+    mean                0.8471                    |     0.7916
+  Seen means the observer has at least one photo in the train split (any species), as in audit_leakage.py check 6.

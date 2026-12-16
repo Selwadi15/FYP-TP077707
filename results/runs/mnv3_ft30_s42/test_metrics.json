@@ -1,0 +1,19 @@
+{
+ "run": "mnv3_ft30_s42",
+ "arch": "mobilenet_v3_large",
+ "best_epoch": 29,
+ "seed_bootstrap_and_scaling": 42,
+ "test_photos": 1433,
+ "val_photos": 1434,
+ "top1_accuracy": 0.837404047452896,
+ "macro_f1": 0.8351909983784214,
+ "temperature": 2.354358139912177,
+ "ece_15_bins_test_before": 0.10240758565532024,
+ "ece_15_bins_test_after": 0.01936851011359105,
+ "ece_15_bins_val_before": 0.10180797137974693,
+ "ece_15_bins_val_after": 0.029459108846623172,
+ "nll_test_before": 0.7997755408287048,
+ "nll_test_after": 0.5363116264343262,
+ "nll_val_before": 0.8302558064460754,
+ "nll_val_after": 0.5492666959762573
+}

@@ -1,0 +1,12 @@
+/* The presenter page /demo/live. Layout and colours come from css/theme.css and admin.css (the same look as /admin);
+   this file only adds the warning bar and a few marks. It is not part of the Kenali app shell and is never cached. */
+.warn { background: var(--danger-bg); color: var(--danger-fg); padding: var(--s-2) var(--s-4); font-weight: 700; border-bottom: 1px solid var(--danger-fg); }
+.top .meta { margin: 0; font-size: var(--fs-sm); }
+.top a { color: inherit; font-weight: 700; }
+.top-links { margin-left: auto; display: flex; gap: var(--s-4); }
+.panel { margin-bottom: var(--s-4); }
+.panel h2 { margin-bottom: var(--s-2); }
+.scroll { max-height: 22rem; overflow-y: auto; }
+th { position: sticky; top: 0; }
+td.exact { color: var(--danger-fg); font-weight: 700; font-family: ui-monospace, Consolas, monospace; }
+.yes { color: var(--st-lc-fg); font-weight: 700; }

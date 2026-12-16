@@ -1,0 +1,8 @@
+{
+ "run_name": "r50_ft40_l34_s42",
+ "best_epoch": 28,
+ "best_val_macro_f1": 0.8277785268491504,
+ "stopped": "reached the epoch limit",
+ "seed": 42,
+ "total_seconds": 2298.9
+}

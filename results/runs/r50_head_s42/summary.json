@@ -1,0 +1,7 @@
+{
+ "run_name": "r50_head_s42",
+ "best_epoch": 16,
+ "best_val_macro_f1": 0.8167192443735111,
+ "stopped": "early stop: no better val macro F1 for 5 epochs",
+ "seed": 42
+}

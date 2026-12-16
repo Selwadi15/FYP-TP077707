@@ -1,0 +1,20 @@
+{
+ "run": "r50_ft30_s45",
+ "splits": "data/splits.csv",
+ "arch": "resnet50",
+ "best_epoch": 25,
+ "seed_bootstrap_and_scaling": 42,
+ "test_photos": 1433,
+ "val_photos": 1434,
+ "top1_accuracy": 0.8464759246336357,
+ "macro_f1": 0.8453270117168292,
+ "temperature": 2.390721025680931,
+ "ece_15_bins_test_before": 0.09729757612806386,
+ "ece_15_bins_test_after": 0.021407033242051312,
+ "ece_15_bins_val_before": 0.09528429166126787,
+ "ece_15_bins_val_after": 0.02190301431189684,
+ "nll_test_before": 0.7396508455276489,
+ "nll_test_after": 0.5035986304283142,
+ "nll_val_before": 0.8468149304389954,
+ "nll_val_after": 0.5444942712783813
+}

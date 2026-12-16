@@ -1,0 +1,201 @@
+observation_id,species,local_path,top1_class,top1_prob,top2_class,top2_prob,top3_class,top3_prob,top4_class,top4_prob,top5_class,top5_prob
+36338884,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/36338884.jpg,toucan,0.2601442,magpie,0.13961945,hornbill,0.13672143,bee eater,0.11266506,vulture,0.050176937
+40684202,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/40684202.jpg,hornbill,0.99909294,toucan,0.00089230086,magpie,3.8726325e-06,coucal,2.814285e-06,colobus,1.9139704e-06
+123810811,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/123810811.jpg,indri,0.7235372,magpie,0.106398374,hornbill,0.10203164,colobus,0.03682834,capuchin,0.008924834
+126454197,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/126454197.jpg,hornbill,0.973394,toucan,0.010276648,magpie,0.008559782,jacamar,0.004201458,coucal,0.0013489428
+129224654,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/129224654.jpg,hornbill,0.73153037,magpie,0.058333505,toucan,0.03196126,colobus,0.019849684,macaw,0.015781824
+141345829,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/141345829.jpg,hornbill,0.8551456,magpie,0.11136328,toucan,0.007643131,colobus,0.0066744853,chickadee,0.0042057247
+195445799,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/195445799.jpg,hornbill,0.9998752,toucan,0.000117092386,bald eagle,1.5037826e-06,vulture,1.0571547e-06,white stork,1.0352867e-06
+227700074,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/227700074.jpg,hornbill,0.7634667,toucan,0.086268194,magpie,0.045872398,bald eagle,0.027725616,capuchin,0.02276045
+262434432,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/262434432.jpg,hornbill,0.99678636,toucan,0.0028501514,bee eater,6.560992e-05,vulture,5.4263786e-05,coucal,4.8354752e-05
+336674542,Anthracoceros albirostris,data/raw/anthracoceros_albirostris/336674542.jpg,hornbill,0.8495748,black stork,0.1068058,magpie,0.014705271,toucan,0.008029141,white stork,0.006677195
+37851376,Bos gaurus,data/raw/bos_gaurus/37851376.jpg,ox,0.7223191,water buffalo,0.070457235,oxcart,0.0629605,hog,0.04803996,hippopotamus,0.027665354
+71101272,Bos gaurus,data/raw/bos_gaurus/71101272.jpg,coral fungus,0.20827341,dingo,0.14017355,Walker hound,0.11150943,stinkhorn,0.09675439,hen-of-the-woods,0.045956407
+187219144,Bos gaurus,data/raw/bos_gaurus/187219144.jpg,valley,0.60703343,lakeside,0.091335624,cliff,0.07048722,volcano,0.062219292,seashore,0.021148203
+223674789,Bos gaurus,data/raw/bos_gaurus/223674789.jpg,ox,0.42159435,water buffalo,0.1633696,oxcart,0.114787005,hartebeest,0.059285972,plow,0.028878938
+228014594,Bos gaurus,data/raw/bos_gaurus/228014594.jpg,bighorn,0.29379317,ox,0.18884815,water buffalo,0.17054713,ram,0.1303478,ibex,0.082251206
+228488447,Bos gaurus,data/raw/bos_gaurus/228488447.jpg,bison,0.97074014,water buffalo,0.009614356,warthog,0.0059912195,American black bear,0.004207241,wild boar,0.002494244
+337564359,Bos gaurus,data/raw/bos_gaurus/337564359.jpg,bison,0.59627414,ox,0.20741324,American black bear,0.07941546,water buffalo,0.034399506,ram,0.010829665
+346555387,Bos gaurus,data/raw/bos_gaurus/346555387.jpg,cliff,0.069805756,echidna,0.03773617,valley,0.036497377,hen-of-the-woods,0.026380567,American black bear,0.024743177
+360247307,Bos gaurus,data/raw/bos_gaurus/360247307.jpg,water buffalo,0.72958684,oxcart,0.12852466,ox,0.11616508,bison,0.0067003346,plow,0.0053907135
+416559114,Bos gaurus,data/raw/bos_gaurus/416559114.jpg,hartebeest,0.34335825,water buffalo,0.20326956,ox,0.17405313,gazelle,0.089199625,warthog,0.06080357
+32335882,Buceros bicornis,data/raw/buceros_bicornis/32335882.jpg,hornbill,0.9969313,toucan,0.0023727794,capuchin,0.00015056285,indri,0.00011341974,colobus,9.538457e-05
+103682068,Buceros bicornis,data/raw/buceros_bicornis/103682068.jpg,toucan,0.24643897,bald eagle,0.11787826,king penguin,0.09973703,cliff,0.08890453,colobus,0.05789952
+149033473,Buceros bicornis,data/raw/buceros_bicornis/149033473.jpg,hornbill,0.9997881,toucan,0.00021153646,bald eagle,1.0545458e-07,bee eater,9.954157e-08,coucal,4.9846765e-08
+157578949,Buceros bicornis,data/raw/buceros_bicornis/157578949.jpg,hornbill,0.9994723,toucan,0.00052709517,magpie,1.9485964e-07,coucal,1.6197671e-07,black stork,9.725246e-08
+196743782,Buceros bicornis,data/raw/buceros_bicornis/196743782.jpg,hornbill,0.97690946,toucan,0.021772416,indri,0.00015494769,colobus,0.0001509236,magpie,0.0001274373
+236233434,Buceros bicornis,data/raw/buceros_bicornis/236233434.jpg,toucan,0.589361,hornbill,0.40615773,jacamar,0.00092639105,bee eater,0.00065288437,goldfinch,0.00051137345
+289748087,Buceros bicornis,data/raw/buceros_bicornis/289748087.jpg,hornbill,0.76694554,coucal,0.06074759,toucan,0.030267917,bee eater,0.026135834,partridge,0.0130125955
+336177248,Buceros bicornis,data/raw/buceros_bicornis/336177248.jpg,hornbill,0.924126,toucan,0.026216839,bow,0.0047449586,colobus,0.0032300986,macaw,0.0025878025
+410149122,Buceros bicornis,data/raw/buceros_bicornis/410149122.jpg,hornbill,0.9926898,toucan,0.0032276022,proboscis monkey,0.0005980431,bee eater,0.0005237669,goldfinch,0.00047116482
+417018551,Buceros bicornis,data/raw/buceros_bicornis/417018551.jpg,hornbill,0.4376198,howler monkey,0.1177648,indri,0.09251753,toucan,0.072866835,colobus,0.06801282
+75661028,Buceros rhinoceros,data/raw/buceros_rhinoceros/75661028.jpg,black stork,0.5118309,crane bird,0.13469903,kite,0.07396259,white stork,0.07216379,pelican,0.07107204
+150566137,Buceros rhinoceros,data/raw/buceros_rhinoceros/150566137.jpg,three-toed sloth,0.29363233,howler monkey,0.20203452,indri,0.16658624,titi,0.07245708,proboscis monkey,0.057624046
+156355508,Buceros rhinoceros,data/raw/buceros_rhinoceros/156355508.jpg,hornbill,0.99894696,toucan,0.00091612275,black stork,3.772275e-05,vulture,3.3631077e-05,European gallinule,1.8301924e-05
+176718772,Buceros rhinoceros,data/raw/buceros_rhinoceros/176718772.jpg,toucan,0.90982676,hornbill,0.027137654,macaw,0.023733646,howler monkey,0.012762541,lorikeet,0.0100222295
+296706851,Buceros rhinoceros,data/raw/buceros_rhinoceros/296706851.jpg,hornbill,0.62015444,toucan,0.31731653,howler monkey,0.022881677,capuchin,0.014805765,three-toed sloth,0.007412557
+324996361,Buceros rhinoceros,data/raw/buceros_rhinoceros/324996361.jpg,hornbill,0.97897696,toucan,0.020802824,coucal,9.008227e-05,bee eater,6.659655e-05,macaw,3.760736e-05
+326416193,Buceros rhinoceros,data/raw/buceros_rhinoceros/326416193.jpg,toucan,0.88533366,hornbill,0.11091177,macaw,0.0017391373,bald eagle,0.0004340473,black grouse,0.00039876217
+334829722,Buceros rhinoceros,data/raw/buceros_rhinoceros/334829722.jpg,hornbill,0.39211103,toucan,0.37541452,European gallinule,0.21509181,coucal,0.0026952145,black swan,0.0017920608
+378503385,Buceros rhinoceros,data/raw/buceros_rhinoceros/378503385.jpg,hornbill,0.20714127,toucan,0.088571,cliff,0.0666962,mountain bike,0.06419165,macaw,0.05701828
+402572828,Buceros rhinoceros,data/raw/buceros_rhinoceros/402572828.jpg,hornbill,0.9775313,toucan,0.022280283,macaw,5.5784432e-05,bee eater,4.8952388e-05,vulture,2.8531873e-05
+87875402,Elephas maximus,data/raw/elephas_maximus/87875402.jpg,hen-of-the-woods,0.38156784,coral fungus,0.19679809,dung beetle,0.079425104,hognose snake,0.034208212,pot,0.028781986
+104038085,Elephas maximus,data/raw/elephas_maximus/104038085.jpg,water buffalo,0.9465223,warthog,0.019371618,hippopotamus,0.010720011,African elephant,0.0056962064,wild boar,0.0048737708
+147579844,Elephas maximus,data/raw/elephas_maximus/147579844.jpg,platypus,0.1512099,valley,0.08678606,electric ray,0.045059837,lakeside,0.043913368,seashore,0.035986144
+235370404,Elephas maximus,data/raw/elephas_maximus/235370404.jpg,hog,0.096151836,wild boar,0.05738551,cliff,0.047333978,valley,0.044342235,bighorn,0.02975302
+261111284,Elephas maximus,data/raw/elephas_maximus/261111284.jpg,Indian elephant,0.42033964,African elephant,0.20044361,wild boar,0.15993732,tusker,0.07104483,warthog,0.05978657
+325492187,Elephas maximus,data/raw/elephas_maximus/325492187.jpg,tusker,0.6756113,Indian elephant,0.2897632,African elephant,0.034079388,bison,0.000114439186,water buffalo,8.16061e-05
+337097687,Elephas maximus,data/raw/elephas_maximus/337097687.jpg,tusker,0.46663377,Indian elephant,0.45706913,African elephant,0.07424681,warthog,0.0018613169,wild boar,8.317939e-05
+414563286,Elephas maximus,data/raw/elephas_maximus/414563286.jpg,Indian elephant,0.6630221,tusker,0.3006206,African elephant,0.026916826,Komodo dragon,0.0026681838,hen-of-the-woods,0.0017335877
+415522953,Elephas maximus,data/raw/elephas_maximus/415522953.jpg,Indian elephant,0.54720867,tusker,0.41337398,African elephant,0.039407104,Great Dane,5.760769e-06,gorilla,1.0272821e-06
+416559115,Elephas maximus,data/raw/elephas_maximus/416559115.jpg,African elephant,0.47474945,Indian elephant,0.30686525,tusker,0.21831216,warthog,2.4538727e-05,Arabian camel,8.774764e-06
+81035091,Helarctos malayanus,data/raw/helarctos_malayanus/81035091.jpg,American black bear,0.48509145,sloth bear,0.39710066,badger,0.020121058,chimpanzee,0.01651471,brown bear,0.008190638
+172622454,Helarctos malayanus,data/raw/helarctos_malayanus/172622454.jpg,cliff,0.98057634,cliff dwelling,0.007385941,ant,0.0011556321,stone wall,0.00062248256,mink,0.0006028833
+194898517,Helarctos malayanus,data/raw/helarctos_malayanus/194898517.jpg,American black bear,0.5205567,sloth bear,0.15306018,wombat,0.056158338,chimpanzee,0.05079249,mink,0.040321544
+203564457,Helarctos malayanus,data/raw/helarctos_malayanus/203564457.jpg,American black bear,0.93248427,sloth bear,0.062391277,brown bear,0.00069549144,chimpanzee,0.0006806457,badger,0.00034725526
+241858017,Helarctos malayanus,data/raw/helarctos_malayanus/241858017.jpg,American black bear,0.9247658,sloth bear,0.07397579,brown bear,0.00095392484,howler monkey,0.00016707473,siamang,2.7234979e-05
+241858019,Helarctos malayanus,data/raw/helarctos_malayanus/241858019.jpg,American black bear,0.99799585,sloth bear,0.0009954334,brown bear,0.0009550395,howler monkey,3.5231424e-05,chimpanzee,5.5077376e-06
+267221699,Helarctos malayanus,data/raw/helarctos_malayanus/267221699.jpg,American black bear,0.8219939,sloth bear,0.10109835,wombat,0.022555852,brown bear,0.006149015,chimpanzee,0.0055835806
+330307408,Helarctos malayanus,data/raw/helarctos_malayanus/330307408.jpg,sloth bear,0.6464499,American black bear,0.25706422,badger,0.045542873,giant panda,0.021785334,brown bear,0.01658892
+370291672,Helarctos malayanus,data/raw/helarctos_malayanus/370291672.jpg,ringneck snake,0.4632125,thunder snake,0.08384027,hognose snake,0.079590544,centipede,0.07557937,dragonfly,0.03481324
+409141622,Helarctos malayanus,data/raw/helarctos_malayanus/409141622.jpg,sloth bear,0.59502995,American black bear,0.399258,chimpanzee,0.0022558249,siamang,0.00091594044,giant panda,0.00061974744
+104537434,Hylobates lar,data/raw/hylobates_lar/104537434.jpg,howler monkey,0.36544222,siamang,0.32023552,spider monkey,0.27937725,gibbon,0.030827178,capuchin,0.0017288034
+187893011,Hylobates lar,data/raw/hylobates_lar/187893011.jpg,langur,0.78781253,gibbon,0.12441441,spider monkey,0.031156508,capuchin,0.025976066,colobus,0.00732734
+190059515,Hylobates lar,data/raw/hylobates_lar/190059515.jpg,gibbon,0.9059854,langur,0.058983378,titi,0.007379263,howler monkey,0.0071050194,spider monkey,0.0057145283
+198274690,Hylobates lar,data/raw/hylobates_lar/198274690.jpg,gibbon,0.9792823,indri,0.008214696,titi,0.0027963894,howler monkey,0.001494081,langur,0.0014476366
+206306025,Hylobates lar,data/raw/hylobates_lar/206306025.jpg,langur,0.16939758,spider monkey,0.1289546,baboon,0.084465876,indri,0.08358816,gorilla,0.05825464
+235277918,Hylobates lar,data/raw/hylobates_lar/235277918.jpg,langur,0.3615331,howler monkey,0.21505933,indri,0.19547026,gibbon,0.0597662,colobus,0.052343965
+266528504,Hylobates lar,data/raw/hylobates_lar/266528504.jpg,gibbon,0.98929334,indri,0.0033041274,three-toed sloth,0.0017664633,siamang,0.0013035969,howler monkey,0.0010325497
+319685431,Hylobates lar,data/raw/hylobates_lar/319685431.jpg,siamang,0.7234381,gibbon,0.26414344,three-toed sloth,0.0067713135,indri,0.003998875,howler monkey,0.0010533024
+344259797,Hylobates lar,data/raw/hylobates_lar/344259797.jpg,three-toed sloth,0.2700986,langur,0.13101208,capuchin,0.11928878,titi,0.09937859,koala,0.0892575
+389020550,Hylobates lar,data/raw/hylobates_lar/389020550.jpg,gibbon,0.4926597,siamang,0.13809744,howler monkey,0.118720554,sloth bear,0.0780744,langur,0.030078553
+48972682,Lutra perspicillata,data/raw/lutra_perspicillata/48972682.jpg,wallaby,0.6156677,mongoose,0.3109679,otter,0.041784067,mousetrap,0.018253045,weasel,0.0033588004
+68443662,Lutra perspicillata,data/raw/lutra_perspicillata/68443662.jpg,otter,0.74083644,marmot,0.113611065,beaver,0.076692656,sea lion,0.026938118,wild boar,0.006781862
+195260877,Lutra perspicillata,data/raw/lutra_perspicillata/195260877.jpg,hog,0.36276743,indri,0.20242411,pug,0.0443582,badger,0.037767503,wombat,0.036173638
+195894385,Lutra perspicillata,data/raw/lutra_perspicillata/195894385.jpg,warthog,0.7323628,wild boar,0.050910383,water buffalo,0.050472252,hippopotamus,0.029127225,hog,0.026664386
+217811716,Lutra perspicillata,data/raw/lutra_perspicillata/217811716.jpg,wild boar,0.15319416,lion,0.15087794,otter,0.14277849,Arabian camel,0.066868275,hyena,0.06406865
+252278727,Lutra perspicillata,data/raw/lutra_perspicillata/252278727.jpg,mongoose,0.2722949,sea lion,0.123077884,wallaby,0.118049115,otter,0.1142004,black-footed ferret,0.040034357
+253851378,Lutra perspicillata,data/raw/lutra_perspicillata/253851378.jpg,otter,0.9946228,mink,0.0038037046,sea lion,0.00068663136,weasel,0.0006104942,beaver,0.00024114361
+310149374,Lutra perspicillata,data/raw/lutra_perspicillata/310149374.jpg,black-footed ferret,0.31298333,weasel,0.2005475,sea lion,0.16367067,otter,0.1613345,platypus,0.07420286
+399324791,Lutra perspicillata,data/raw/lutra_perspicillata/399324791.jpg,weasel,0.8097274,otter,0.092949845,mongoose,0.046179287,meerkat,0.016129479,mink,0.010887701
+415101035,Lutra perspicillata,data/raw/lutra_perspicillata/415101035.jpg,platypus,0.86676776,water snake,0.08053789,beaver,0.034511834,otter,0.009486665,terrapin,0.0015996691
+64795113,Macaca nemestrina,data/raw/macaca_nemestrina/64795113.jpg,macaque,0.9219745,proboscis monkey,0.031076487,patas,0.01683911,capuchin,0.01264192,titi,0.007780265
+177506814,Macaca nemestrina,data/raw/macaca_nemestrina/177506814.jpg,macaque,0.82592446,baboon,0.046038345,capuchin,0.02518861,proboscis monkey,0.022872612,langur,0.019964121
+229255719,Macaca nemestrina,data/raw/macaca_nemestrina/229255719.jpg,macaque,0.19483258,baboon,0.14820497,patas,0.13046254,dingo,0.049927562,kit fox,0.039081883
+246597663,Macaca nemestrina,data/raw/macaca_nemestrina/246597663.jpg,macaque,0.93311375,capuchin,0.023576602,proboscis monkey,0.011599837,langur,0.0072338865,baboon,0.00667318
+285539438,Macaca nemestrina,data/raw/macaca_nemestrina/285539438.jpg,macaque,0.49554402,proboscis monkey,0.3689538,baboon,0.0432895,spider monkey,0.023103306,guenon,0.015857575
+326248184,Macaca nemestrina,data/raw/macaca_nemestrina/326248184.jpg,baboon,0.49807712,macaque,0.36264712,hog,0.058604684,guenon,0.020338751,spider monkey,0.014223172
+343124541,Macaca nemestrina,data/raw/macaca_nemestrina/343124541.jpg,macaque,0.88792306,titi,0.042688362,patas,0.028358178,squirrel monkey,0.020021318,guenon,0.008212204
+365047874,Macaca nemestrina,data/raw/macaca_nemestrina/365047874.jpg,rain barrel,0.3264154,ashcan,0.27946028,macaque,0.1680305,barrel,0.08664726,bucket,0.04697905
+406633806,Macaca nemestrina,data/raw/macaca_nemestrina/406633806.jpg,macaque,0.9447267,patas,0.01836553,guenon,0.010378633,capuchin,0.0069831316,titi,0.006072786
+412916082,Macaca nemestrina,data/raw/macaca_nemestrina/412916082.jpg,macaque,0.7294564,titi,0.06900945,capuchin,0.054809812,patas,0.040178034,guenon,0.031635176
+112811526,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/112811526.jpg,ear,0.10878516,honeycomb,0.095649265,acorn,0.088670574,buckeye,0.06827998,stinkhorn,0.067478344
+198675403,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/198675403.jpg,dhole,0.45940125,impala,0.16685364,hartebeest,0.08622325,dingo,0.057522036,red fox,0.04085327
+202666155,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/202666155.jpg,dhole,0.8769684,impala,0.08402873,dingo,0.02028591,gazelle,0.010570352,red wolf,0.0021185225
+233056628,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/233056628.jpg,gazelle,0.38043535,impala,0.37793836,hare,0.08389813,weasel,0.06338685,llama,0.057326823
+309892002,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/309892002.jpg,ibex,0.8166533,impala,0.06748553,dhole,0.026528064,wallaby,0.021816915,gazelle,0.017526606
+335846688,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/335846688.jpg,ibex,0.5201591,hartebeest,0.13419546,impala,0.11681596,wallaby,0.04495324,gazelle,0.039010372
+338703543,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/338703543.jpg,ibex,0.5778992,mink,0.12729117,dhole,0.08585848,weasel,0.05790829,impala,0.033799194
+386469932,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/386469932.jpg,dhole,0.40915677,warthog,0.3159111,ibex,0.14089103,wild boar,0.06277747,hog,0.015424635
+400101936,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/400101936.jpg,maze,0.0679941,mountain bike,0.046027828,head cabbage,0.042932082,stone wall,0.03681905,worm fence,0.028987652
+415566428,Muntiacus vaginalis,data/raw/muntiacus_vaginalis/415566428.jpg,dhole,0.23540944,red wolf,0.20271239,ibex,0.120980114,hartebeest,0.07422811,warthog,0.071587764
+9955701,Naja kaouthia,data/raw/naja_kaouthia/9955701.jpg,Indian cobra,0.41140318,water snake,0.15564047,thunder snake,0.11525159,hognose snake,0.10143195,night snake,0.042095594
+32253614,Naja kaouthia,data/raw/naja_kaouthia/32253614.jpg,Indian cobra,0.9999709,armadillo,9.572362e-06,hognose snake,2.9292191e-06,mongoose,2.395159e-06,diamondback,2.2952138e-06
+50685627,Naja kaouthia,data/raw/naja_kaouthia/50685627.jpg,knot,0.09982269,water snake,0.076092,bolo tie,0.063328445,Indian elephant,0.04054373,whistle,0.034745615
+94295186,Naja kaouthia,data/raw/naja_kaouthia/94295186.jpg,ringneck snake,0.37481055,water snake,0.2977307,Indian cobra,0.14517392,thunder snake,0.07115826,hognose snake,0.06203658
+104491389,Naja kaouthia,data/raw/naja_kaouthia/104491389.jpg,Indian cobra,0.24894887,dung beetle,0.17751828,armadillo,0.14618365,mud turtle,0.035307616,mongoose,0.032797366
+231344299,Naja kaouthia,data/raw/naja_kaouthia/231344299.jpg,Indian cobra,0.44257215,hognose snake,0.08842912,water snake,0.06926586,polecat,0.06367629,thunder snake,0.052455015
+231344344,Naja kaouthia,data/raw/naja_kaouthia/231344344.jpg,Indian cobra,0.989303,thunder snake,0.0060683265,hognose snake,0.0012295722,ringneck snake,0.0011697501,mongoose,0.00037087168
+267302590,Naja kaouthia,data/raw/naja_kaouthia/267302590.jpg,ringneck snake,0.4489958,thunder snake,0.362706,garter snake,0.088993154,vine snake,0.023303669,night snake,0.019706758
+332712997,Naja kaouthia,data/raw/naja_kaouthia/332712997.jpg,diamondback,0.109847486,hognose snake,0.092619725,horned viper,0.092581,sidewinder,0.07644185,honeycomb,0.075876705
+364602465,Naja kaouthia,data/raw/naja_kaouthia/364602465.jpg,sea snake,0.5833248,water snake,0.29477823,gar,0.025736688,American egret,0.015514141,crane bird,0.008552073
+383674,Nasalis larvatus,data/raw/nasalis_larvatus/383674.jpg,capuchin,0.35499942,titi,0.33188853,proboscis monkey,0.1199626,spider monkey,0.088339716,squirrel monkey,0.069675714
+47246571,Nasalis larvatus,data/raw/nasalis_larvatus/47246571.jpg,proboscis monkey,0.99862444,patas,0.0008276829,macaque,0.0001316802,guenon,9.4195224e-05,langur,4.091734e-05
+66900415,Nasalis larvatus,data/raw/nasalis_larvatus/66900415.jpg,proboscis monkey,0.9955413,patas,0.0039816843,titi,0.00022685708,langur,0.000117812626,indri,5.8537906e-05
+199462116,Nasalis larvatus,data/raw/nasalis_larvatus/199462116.jpg,proboscis monkey,0.9561496,macaque,0.026088933,patas,0.011100777,langur,0.0061428794,titi,0.00014310163
+222062218,Nasalis larvatus,data/raw/nasalis_larvatus/222062218.jpg,howler monkey,0.14808896,buckeye,0.088223815,spider monkey,0.0844047,colobus,0.06923703,lakeside,0.04287788
+317448128,Nasalis larvatus,data/raw/nasalis_larvatus/317448128.jpg,proboscis monkey,0.9994647,patas,0.00031974938,langur,0.00013248788,macaque,6.3614345e-05,guenon,1.2594638e-05
+317448129,Nasalis larvatus,data/raw/nasalis_larvatus/317448129.jpg,proboscis monkey,0.9936194,patas,0.0034338173,macaque,0.0014956924,langur,0.00024124292,guenon,0.00018206531
+325497775,Nasalis larvatus,data/raw/nasalis_larvatus/325497775.jpg,proboscis monkey,0.9972492,patas,0.001196275,macaque,0.00046887746,langur,0.00015154303,indri,0.0001297432
+340169022,Nasalis larvatus,data/raw/nasalis_larvatus/340169022.jpg,proboscis monkey,0.4478501,macaque,0.4454146,capuchin,0.03826705,langur,0.0194778,baboon,0.018031325
+373874366,Nasalis larvatus,data/raw/nasalis_larvatus/373874366.jpg,proboscis monkey,0.99994195,langur,3.607795e-05,patas,1.6978991e-05,indri,2.5078145e-06,macaque,7.368609e-07
+44222445,Ophiophagus hannah,data/raw/ophiophagus_hannah/44222445.jpg,Indian cobra,0.50852877,vine snake,0.16540226,green mamba,0.04748508,hognose snake,0.04609471,thunder snake,0.043956913
+112486118,Ophiophagus hannah,data/raw/ophiophagus_hannah/112486118.jpg,Indian cobra,0.72027797,banded gecko,0.057500564,night snake,0.037382804,hognose snake,0.024778347,king snake,0.017764663
+138073776,Ophiophagus hannah,data/raw/ophiophagus_hannah/138073776.jpg,night snake,0.51798385,Indian cobra,0.29856065,sidewinder,0.042016134,water snake,0.02206258,sea snake,0.02090507
+159839293,Ophiophagus hannah,data/raw/ophiophagus_hannah/159839293.jpg,Indian cobra,0.992814,night snake,0.0030604175,water snake,0.00087334914,garter snake,0.0006364073,sidewinder,0.0005896463
+202953068,Ophiophagus hannah,data/raw/ophiophagus_hannah/202953068.jpg,Indian cobra,0.90626675,sea snake,0.05521139,night snake,0.026089642,water snake,0.0074208337,ringneck snake,0.0011592106
+246142323,Ophiophagus hannah,data/raw/ophiophagus_hannah/246142323.jpg,Indian cobra,0.9993337,sea snake,0.0004786077,night snake,5.5648452e-05,water snake,5.0083156e-05,king snake,2.4799036e-05
+277320559,Ophiophagus hannah,data/raw/ophiophagus_hannah/277320559.jpg,garter snake,0.5112555,Indian cobra,0.15599284,water snake,0.11598374,night snake,0.068120345,sidewinder,0.036589198
+299464553,Ophiophagus hannah,data/raw/ophiophagus_hannah/299464553.jpg,sea snake,0.30383253,water snake,0.29904616,Indian cobra,0.13240829,diamondback,0.08266025,king snake,0.05039239
+317749735,Ophiophagus hannah,data/raw/ophiophagus_hannah/317749735.jpg,ringneck snake,0.7171721,water snake,0.21196333,thunder snake,0.025575839,night snake,0.024514783,sea snake,0.01619945
+387151483,Ophiophagus hannah,data/raw/ophiophagus_hannah/387151483.jpg,Indian cobra,0.99611026,night snake,0.0015350542,sidewinder,0.00060359173,thunder snake,0.00037561663,horned viper,0.00032406714
+4481411,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/4481411.jpg,badger,0.33200544,skunk,0.18781506,African hunting dog,0.07141135,grey fox,0.05382452,kit fox,0.040432274
+59235569,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/59235569.jpg,spider monkey,0.31961235,tarantula,0.24422891,rock python,0.03988403,thunder snake,0.031739425,wallaby,0.03117637
+110989130,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/110989130.jpg,capuchin,0.24953562,titi,0.22614378,marmoset,0.09103957,three-toed sloth,0.073686585,custard apple,0.042388704
+113641159,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/113641159.jpg,indri,0.08793454,valley,0.060275845,schipperke,0.057049595,lakeside,0.027935198,groenendael,0.025184011
+127066148,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/127066148.jpg,American alligator,0.148854,African crocodile,0.11884348,mountain bike,0.08253475,leopard,0.05857915,lynx,0.040794402
+139339380,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/139339380.jpg,gar,0.07924434,head cabbage,0.0706452,titi,0.044618495,tiger shark,0.04246039,vine snake,0.029873364
+222082900,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/222082900.jpg,European fire salamander,0.13844967,skunk,0.13403396,African hunting dog,0.117699325,Gila monster,0.058479935,weasel,0.04154989
+287326024,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/287326024.jpg,thunder snake,0.11571848,whiptail,0.07012652,weasel,0.044898927,garter snake,0.03733668,spotted salamander,0.031361695
+338016506,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/338016506.jpg,mink,0.18516226,weasel,0.14452738,mongoose,0.13172951,marmoset,0.13119292,wombat,0.07617096
+382338089,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/382338089.jpg,Staffordshire bullterrier,0.28883162,kelpie,0.19544983,Scottish deerhound,0.08546,French bulldog,0.07026597,Cardigan,0.047198467
+12102158,Pongo pygmaeus,data/raw/pongo_pygmaeus/12102158.jpg,orangutan,0.69129646,spider monkey,0.06696221,capuchin,0.060725436,titi,0.037720278,howler monkey,0.03260827
+54010945,Pongo pygmaeus,data/raw/pongo_pygmaeus/54010945.jpg,orangutan,0.9589054,spider monkey,0.021882972,howler monkey,0.013303716,siamang,0.003463241,gibbon,0.00062038976
+137844934,Pongo pygmaeus,data/raw/pongo_pygmaeus/137844934.jpg,orangutan,0.4547698,howler monkey,0.28205273,gorilla,0.16531712,titi,0.02469339,three-toed sloth,0.012199436
+168791480,Pongo pygmaeus,data/raw/pongo_pygmaeus/168791480.jpg,orangutan,0.49989107,gyromitra,0.10383238,earthstar,0.07817614,buckeye,0.06710939,stinkhorn,0.033320908
+213710054,Pongo pygmaeus,data/raw/pongo_pygmaeus/213710054.jpg,three-toed sloth,0.38214648,chimpanzee,0.14432602,howler monkey,0.06778548,capuchin,0.063611925,titi,0.049345847
+275797011,Pongo pygmaeus,data/raw/pongo_pygmaeus/275797011.jpg,orangutan,0.9330493,chimpanzee,0.024998382,howler monkey,0.018465746,siamang,0.012636611,spider monkey,0.0030316238
+291891687,Pongo pygmaeus,data/raw/pongo_pygmaeus/291891687.jpg,orangutan,0.96836424,howler monkey,0.0240804,titi,0.003278973,gorilla,0.0012921845,spider monkey,0.0008071544
+298568811,Pongo pygmaeus,data/raw/pongo_pygmaeus/298568811.jpg,orangutan,0.37331274,spider monkey,0.2824927,howler monkey,0.28152612,siamang,0.027910741,gibbon,0.010967699
+368303402,Pongo pygmaeus,data/raw/pongo_pygmaeus/368303402.jpg,orangutan,0.8587785,howler monkey,0.10858042,gorilla,0.026588535,chimpanzee,0.0025031136,spider monkey,0.0020895677
+403233095,Pongo pygmaeus,data/raw/pongo_pygmaeus/403233095.jpg,orangutan,0.9082717,howler monkey,0.08885706,titi,0.0012902477,spider monkey,0.00053539017,capuchin,0.00033959522
+2453771,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/2453771.jpg,hare,0.13147892,ruffed grouse,0.103077516,mink,0.09558082,partridge,0.07943669,prairie chicken,0.06462206
+2454723,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/2454723.jpg,mongoose,0.42895335,grey fox,0.09926886,mink,0.06533447,coyote,0.049291942,lynx,0.0467865
+79237503,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/79237503.jpg,cheetah,0.2608218,armadillo,0.23961665,hyena,0.13749376,grey fox,0.09948894,mongoose,0.07867063
+105487404,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/105487404.jpg,cocker spaniel,0.1416974,Sussex spaniel,0.08703012,Blenheim spaniel,0.08256947,English springer,0.05118474,Welsh springer spaniel,0.04806672
+194789619,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/194789619.jpg,jaguar,0.47741568,tiger,0.32814115,leopard,0.10606288,tiger cat,0.023157129,cheetah,0.019723574
+310002656,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/310002656.jpg,Welsh springer spaniel,0.17638625,dhole,0.1747216,Brittany spaniel,0.07981841,Ibizan hound,0.07379674,bustard,0.058690403
+346350731,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/346350731.jpg,tiger,0.31376317,tiger cat,0.1679298,lynx,0.16572803,leopard,0.07578203,jaguar,0.07260415
+356415795,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/356415795.jpg,leopard,0.5727376,jaguar,0.18174443,cheetah,0.07374966,snow leopard,0.03711752,hyena,0.037075773
+391066665,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/391066665.jpg,cassette,0.6991513,lighter,0.066736415,pencil sharpener,0.024581064,cellular telephone,0.020651208,tape player,0.020587517
+398984716,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/398984716.jpg,African hunting dog,0.11886705,skunk,0.097579695,badger,0.07826219,capuchin,0.075790316,polecat,0.055462442
+146966117,Rusa unicolor,data/raw/rusa_unicolor/146966117.jpg,bighorn,0.4867715,coyote,0.0581735,ram,0.05030101,grey fox,0.039756436,ibex,0.03648289
+192638356,Rusa unicolor,data/raw/rusa_unicolor/192638356.jpg,ibex,0.4574404,hartebeest,0.10414472,bighorn,0.09613138,warthog,0.055891417,impala,0.041901015
+195902839,Rusa unicolor,data/raw/rusa_unicolor/195902839.jpg,gazelle,0.3175118,impala,0.13458726,hartebeest,0.13440423,bighorn,0.12443655,ibex,0.08685987
+297865316,Rusa unicolor,data/raw/rusa_unicolor/297865316.jpg,crayfish,0.3443893,spiny lobster,0.22900636,tiger shark,0.11754481,grey fox,0.09820861,isopod,0.0312367
+325850081,Rusa unicolor,data/raw/rusa_unicolor/325850081.jpg,bighorn,0.28816256,impala,0.18747286,gazelle,0.15713139,hartebeest,0.117953174,hare,0.09306922
+334207098,Rusa unicolor,data/raw/rusa_unicolor/334207098.jpg,hippopotamus,0.363232,Italian greyhound,0.11543284,Mexican hairless,0.10215369,armadillo,0.069671795,Weimaraner,0.041325122
+337791993,Rusa unicolor,data/raw/rusa_unicolor/337791993.jpg,ibex,0.3131071,wallaby,0.25928518,wild boar,0.1419992,warthog,0.13407582,hog,0.02565964
+339036159,Rusa unicolor,data/raw/rusa_unicolor/339036159.jpg,African hunting dog,0.54952013,warthog,0.16669181,impala,0.04948842,dhole,0.045710422,bighorn,0.03200153
+373216368,Rusa unicolor,data/raw/rusa_unicolor/373216368.jpg,American black bear,0.44831282,sloth bear,0.116318375,lesser panda,0.058121845,howler monkey,0.050327204,giant panda,0.0367244
+382797926,Rusa unicolor,data/raw/rusa_unicolor/382797926.jpg,ibex,0.26636085,warthog,0.21157704,hartebeest,0.12059137,bighorn,0.058359295,water buffalo,0.04568262
+2411617,Sus scrofa,data/raw/sus_scrofa/2411617.jpg,hartebeest,0.34842327,hyena,0.17850554,bustard,0.1468481,impala,0.06501794,gazelle,0.04409448
+19286449,Sus scrofa,data/raw/sus_scrofa/19286449.jpg,wild boar,0.681205,hog,0.1700244,timber wolf,0.045717303,red wolf,0.04400457,grey fox,0.012335663
+41549858,Sus scrofa,data/raw/sus_scrofa/41549858.jpg,dung beetle,0.45873004,mud turtle,0.11288105,stinkhorn,0.056742407,box turtle,0.037417125,garter snake,0.032297257
+46362888,Sus scrofa,data/raw/sus_scrofa/46362888.jpg,park bench,0.13172042,rifle,0.06622154,ballplayer,0.057044927,pickelhaube,0.046901777,sax,0.043247722
+48808400,Sus scrofa,data/raw/sus_scrofa/48808400.jpg,barn,0.120308645,barrow,0.080577284,grey fox,0.07881547,armadillo,0.07876448,tusker,0.07534663
+144594543,Sus scrofa,data/raw/sus_scrofa/144594543.jpg,wild boar,0.8243622,mongoose,0.070829175,hog,0.06379215,echidna,0.021531092,badger,0.0055856532
+145650215,Sus scrofa,data/raw/sus_scrofa/145650215.jpg,wild boar,0.75040406,hog,0.24700336,warthog,0.0024113222,bison,6.4724656e-05,wombat,2.5588784e-05
+147692854,Sus scrofa,data/raw/sus_scrofa/147692854.jpg,wild boar,0.75544184,hog,0.16466811,bison,0.014847051,warthog,0.010799142,guinea pig,0.0093900915
+250322838,Sus scrofa,data/raw/sus_scrofa/250322838.jpg,wild boar,0.5649191,warthog,0.3379362,hog,0.083295695,wombat,0.002941873,hippopotamus,0.0020111178
+408008667,Sus scrofa,data/raw/sus_scrofa/408008667.jpg,wild boar,0.80639523,hog,0.10584637,warthog,0.08362093,dhole,0.0008475764,timber wolf,0.00066288654
+37397449,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/37397449.jpg,howler monkey,0.9484522,titi,0.011653229,indri,0.0115491515,capuchin,0.010495866,spider monkey,0.0053540547
+42483605,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/42483605.jpg,howler monkey,0.76066613,capuchin,0.19036269,spider monkey,0.013753419,colobus,0.012090032,toucan,0.0050446885
+107631847,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/107631847.jpg,siamang,0.96159315,gibbon,0.031097524,spider monkey,0.0023183809,sloth bear,0.0021853868,chimpanzee,0.00091205485
+174049334,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/174049334.jpg,howler monkey,0.84041667,spider monkey,0.12769045,capuchin,0.023912787,siamang,0.0031891835,toucan,0.0013473697
+185895975,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/185895975.jpg,siamang,0.83945084,howler monkey,0.12150475,gibbon,0.029387163,spider monkey,0.0056489403,indri,0.0011190351
+199515869,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/199515869.jpg,howler monkey,0.27645788,indri,0.20105794,three-toed sloth,0.080376595,spider monkey,0.08025848,langur,0.06878916
+222455629,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/222455629.jpg,siamang,0.9292825,gibbon,0.031955864,titi,0.022183426,howler monkey,0.0046085543,colobus,0.004594192
+244851012,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/244851012.jpg,siamang,0.8899872,gibbon,0.061014608,indri,0.02612968,howler monkey,0.013001815,three-toed sloth,0.0040413723
+385934681,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/385934681.jpg,titi,0.5735829,siamang,0.17417096,howler monkey,0.16987546,spider monkey,0.06606625,marmoset,0.005442856
+386593480,Symphalangus syndactylus,data/raw/symphalangus_syndactylus/386593480.jpg,indri,0.6470093,howler monkey,0.20037316,three-toed sloth,0.033877105,spider monkey,0.033003747,titi,0.023763776
+132586085,Varanus salvator,data/raw/varanus_salvator/132586085.jpg,common iguana,0.52826846,Komodo dragon,0.21996318,American alligator,0.14529085,frilled lizard,0.04520806,alligator lizard,0.016091675
+148591256,Varanus salvator,data/raw/varanus_salvator/148591256.jpg,common iguana,0.6087108,Komodo dragon,0.21778025,American alligator,0.06176486,whiptail,0.022831524,gar,0.015571527
+185255663,Varanus salvator,data/raw/varanus_salvator/185255663.jpg,Indian cobra,0.43558896,thunder snake,0.14746237,whiptail,0.09961307,garter snake,0.047879454,hognose snake,0.03569643
+198388514,Varanus salvator,data/raw/varanus_salvator/198388514.jpg,Komodo dragon,0.841074,common iguana,0.11553661,sea lion,0.0115624415,African crocodile,0.011396802,leatherback turtle,0.0037989034
+220871016,Varanus salvator,data/raw/varanus_salvator/220871016.jpg,mud turtle,0.3806938,terrapin,0.15649036,common iguana,0.13020794,Komodo dragon,0.078476965,frilled lizard,0.062974535
+329325632,Varanus salvator,data/raw/varanus_salvator/329325632.jpg,rock python,0.29642713,water snake,0.19268088,common newt,0.1657859,boa constrictor,0.10952314,American alligator,0.05459947
+364387245,Varanus salvator,data/raw/varanus_salvator/364387245.jpg,African crocodile,0.7603318,American alligator,0.19295833,agama,0.007608373,whiptail,0.0056946217,alligator lizard,0.005031841
+370300774,Varanus salvator,data/raw/varanus_salvator/370300774.jpg,ruffed grouse,0.106709026,mongoose,0.08840947,wood rabbit,0.0876998,quail,0.071116626,partridge,0.06472575
+401961491,Varanus salvator,data/raw/varanus_salvator/401961491.jpg,American alligator,0.870298,little blue heron,0.050289527,African crocodile,0.02662962,bittern,0.011193321,Komodo dragon,0.0072427173
+403160523,Varanus salvator,data/raw/varanus_salvator/403160523.jpg,common iguana,0.31434196,Indian cobra,0.16342565,frilled lizard,0.15553088,alligator lizard,0.039923716,common newt,0.030342426

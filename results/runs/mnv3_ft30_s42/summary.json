@@ -1,0 +1,8 @@
+{
+ "run_name": "mnv3_ft30_s42",
+ "best_epoch": 29,
+ "best_val_macro_f1": 0.8349803685287694,
+ "stopped": "reached the epoch limit",
+ "seed": 42,
+ "total_seconds": 1522.3
+}

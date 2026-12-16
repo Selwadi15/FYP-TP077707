@@ -1,0 +1,29 @@
+{
+ "a": "r50_head40_s43",
+ "b": "r50_ft40_s43",
+ "photos": 2813,
+ "observers": 1519,
+ "accuracy_a": 0.7582651972982581,
+ "accuracy_b": 0.8339850693210096,
+ "difference_a_minus_b": -0.07571987202275152,
+ "contingency": {
+  "both_correct": 2005,
+  "only_a_correct": 128,
+  "only_b_correct": 341,
+  "both_wrong": 339
+ },
+ "mcnemar_exact_p_two_sided": 2.1091070358406627e-23,
+ "bootstrap_95ci_by_observer": [
+  -0.09181852202503903,
+  -0.05997857907890039
+ ],
+ "bootstrap_95ci_by_photo": [
+  -0.09100604337006754,
+  -0.06114468538926413
+ ],
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 42,
+  "paired": true
+ }
+}

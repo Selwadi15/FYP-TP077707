@@ -1,0 +1,161 @@
+Seed 42. Manifest: D:\FYP\data\manifest.csv
+Manifest rows: 18748   species: 40
+Files on disk under data/raw/: 18748
+
+== 1. Photos per species (manifest rows)
+                            photos  on_disk
+species                                    
+Anthracoceros albirostris      500      500
+Anthracoceros malayanus        500      500
+Buceros bicornis               500      500
+Bos gaurus                     500      500
+Buceros rhinoceros             500      500
+Leptoptilos javanicus          500      500
+Lutra perspicillata            500      500
+Elephas maximus                500      500
+Trachypithecus cristatus       500      500
+Rusa unicolor                  500      500
+Spilornis cheela               500      500
+Hylobates lar                  500      500
+Macaca fascicularis            500      500
+Nasalis larvatus               500      500
+Muntiacus vaginalis            500      500
+Macaca nemestrina              500      500
+Paradoxurus hermaphroditus     500      500
+Nisaetus nanus                 500      500
+Ratufa affinis                 500      500
+Psittacula longicauda          500      500
+Prionailurus bengalensis       500      500
+Presbytis siamensis            500      500
+Presbytis rubicunda            500      500
+Pongo pygmaeus                 500      500
+Varanus salvator               500      500
+Trachypithecus obscurus        500      500
+Ratufa bicolor                 500      500
+Sus scrofa                     500      500
+Rhyticeros undulatus           500      500
+Ciconia stormi                 447      447
+Symphalangus syndactylus       431      431
+Cephalopachus bancanus         427      427
+Hylobates funereus             424      424
+Naja kaouthia                  420      420
+Anorrhinus galeritus           414      414
+Rhabdotorrhinus corrugatus     378      378
+Helarctos malayanus            376      376
+Ophiophagus hannah             328      328
+Berenicornis comatus           318      318
+Nycticebus menagensis          285      285
+Total: 18748   min 285   max 500
+
+== 2. Files that fail to open or have a side under 50 px
+0 file(s)
+
+== 3. Manifest rows against files on disk
+Manifest rows with no file on disk: 0
+Files on disk with no manifest row: 0
+
+== 4. Distinct licence values in the manifest
+  cc-by-nc        15905  allowed
+  cc-by            2012  allowed
+  cc0               567  allowed
+  cc-by-nc-sa       165  allowed
+  cc-by-sa           99  allowed
+
+== 5. Duplicate observation IDs in the manifest
+0 id(s) appear more than once (0 rows)
+
+== 6. Duplicate image files (same SHA-256)
+18 group(s) of identical files (37 files)
+  of which across different species: 0
+  data/raw/anthracoceros_malayanus/301945415.jpg  =  data/raw/anthracoceros_malayanus/302035728.jpg
+  data/raw/nycticebus_menagensis/121073032.jpg  =  data/raw/nycticebus_menagensis/185321693.jpg
+  data/raw/rhyticeros_undulatus/347424185.jpg  =  data/raw/rhyticeros_undulatus/348470964.jpg
+  data/raw/helarctos_malayanus/38286528.jpg  =  data/raw/helarctos_malayanus/38286746.jpg
+  data/raw/anorrhinus_galeritus/220352806.jpg  =  data/raw/anorrhinus_galeritus/260757217.jpg
+  data/raw/rhyticeros_undulatus/337457806.jpg  =  data/raw/rhyticeros_undulatus/337457809.jpg
+  data/raw/leptoptilos_javanicus/309325682.jpg  =  data/raw/leptoptilos_javanicus/309330299.jpg
+  data/raw/anthracoceros_albirostris/143605028.jpg  =  data/raw/anthracoceros_albirostris/145244710.jpg
+  data/raw/muntiacus_vaginalis/357763167.jpg  =  data/raw/muntiacus_vaginalis/357765587.jpg
+  data/raw/naja_kaouthia/51573924.jpg  =  data/raw/naja_kaouthia/51574025.jpg
+  data/raw/bos_gaurus/276991477.jpg  =  data/raw/bos_gaurus/277264729.jpg
+  data/raw/hylobates_funereus/220352844.jpg  =  data/raw/hylobates_funereus/260757229.jpg
+  data/raw/rhyticeros_undulatus/186655584.jpg  =  data/raw/rhyticeros_undulatus/409145975.jpg
+  data/raw/ciconia_stormi/312629160.jpg  =  data/raw/ciconia_stormi/399706162.jpg
+  data/raw/naja_kaouthia/161861777.jpg  =  data/raw/naja_kaouthia/162951622.jpg  =  data/raw/naja_kaouthia/163190706.jpg
+
+== 7. Image size statistics (readable files, pixels)
+      width  height  long_side  short_side     bytes
+min   113.0    77.0      119.0        77.0    3636.0
+25%   434.0   333.0      500.0       333.0   46448.0
+50%   500.0   375.0      500.0       354.0   65464.0
+75%   500.0   500.0      500.0       375.0   83104.0
+max   500.0   500.0      500.0       500.0  177182.0
+mean  462.0   393.0      499.0       356.0   64501.0
+Photos with long side under 300 px, per species (non-zero only):
+species_dir
+anorrhinus_galeritus          1
+anthracoceros_albirostris     1
+ciconia_stormi                2
+helarctos_malayanus           2
+hylobates_funereus            1
+leptoptilos_javanicus         3
+lutra_perspicillata           2
+macaca_nemestrina             1
+muntiacus_vaginalis           1
+nasalis_larvatus              1
+nisaetus_nanus                1
+paradoxurus_hermaphroditus    1
+presbytis_rubicunda           1
+prionailurus_bengalensis      2
+psittacula_longicauda         2
+rhabdotorrhinus_corrugatus    1
+sus_scrofa                    1
+symphalangus_syndactylus      1
+
+== 8. Photos per user_id per species
+                            users  max_per_user  total  top_user_share_%
+species                                                                 
+Anorrhinus galeritus          257            12    414               2.9
+Anthracoceros albirostris     420             8    500               1.6
+Anthracoceros malayanus       277            15    500               3.0
+Berenicornis comatus          222             9    318               2.8
+Bos gaurus                    362            11    500               2.2
+Buceros bicornis              377            11    500               2.2
+Buceros rhinoceros            367             7    500               1.4
+Cephalopachus bancanus        336             8    427               1.9
+Ciconia stormi                296            15    447               3.4
+Elephas maximus               416             5    500               1.0
+Helarctos malayanus           280             7    376               1.9
+Hylobates funereus            280            12    424               2.8
+Hylobates lar                 356            10    500               2.0
+Leptoptilos javanicus         373            11    500               2.2
+Lutra perspicillata           362            15    500               3.0
+Macaca fascicularis           439            15    500               3.0
+Macaca nemestrina             364            11    500               2.2
+Muntiacus vaginalis           420             5    500               1.0
+Naja kaouthia                 264            11    420               2.6
+Nasalis larvatus              370             8    500               1.6
+Nisaetus nanus                298            15    500               3.0
+Nycticebus menagensis         199            13    285               4.6
+Ophiophagus hannah            236             9    328               2.7
+Paradoxurus hermaphroditus    338            15    500               3.0
+Pongo pygmaeus                359            14    500               2.8
+Presbytis rubicunda           327            13    500               2.6
+Presbytis siamensis           278            14    500               2.8
+Prionailurus bengalensis      319            15    500               3.0
+Psittacula longicauda         298            15    500               3.0
+Ratufa affinis                334             9    500               1.8
+Ratufa bicolor                402            10    500               2.0
+Rhabdotorrhinus corrugatus    231            15    378               4.0
+Rhyticeros undulatus          339            10    500               2.0
+Rusa unicolor                 416             7    500               1.4
+Spilornis cheela              368            15    500               3.0
+Sus scrofa                    447            10    500               2.0
+Symphalangus syndactylus      268            15    431               3.5
+Trachypithecus cristatus      321            14    500               2.8
+Trachypithecus obscurus       399             7    500               1.4
+Varanus salvator              417            15    500               3.0
+(species, user) pairs above the cap of 15: 0
+
+== Contact sheets
+Saved 40 sheets in D:\FYP\results\contact_sheets

@@ -1,0 +1,20 @@
+Seed 42. Train photos 6678, 208 batches of 32 per epoch.
+CPU logical cores: 16   GPU: NVIDIA GeForce RTX 3070 Laptop GPU   torch 2.15.0+cu132
+
+(c) Read and decode in a plain loop, one process
+  first pass: per image read 0.5 ms, decode 1.2 ms, train transform 4.7 ms | total 6.4 ms (one core: 156 images/s) | mean file 70 KB
+  second pass (files now in the OS cache): per image read 0.4 ms, decode 1.4 ms, train transform 5.3 ms | total 7.1 ms (one core: 141 images/s) | mean file 70 KB
+
+(b) GPU only: random batch already on the GPU, mixed precision
+  finetune : 100 steps 53.8 s (538 ms/step, 59 images/s)
+  head_only: 100 steps 2.5 s (25 ms/step, 1267 images/s)
+
+(a) DataLoader only, no model
+  4 workers: first batch 23.2 s | next 99 batches 7.1 s (72 ms/batch, 445 images/s) | all 100 batches 30.3 s
+  8 workers: first batch 45.8 s | next 99 batches 7.3 s (73 ms/batch, 435 images/s) | all 100 batches 53.1 s
+
+Per-epoch estimate from these numbers (train batches only, validation not included)
+  loading with 4 workers: 15 s
+  loading with 8 workers: 15 s
+  GPU compute, finetune: 112 s   head_only: 5 s
+  An epoch takes about the larger of loading and GPU compute when the two overlap.

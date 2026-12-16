@@ -1,0 +1,15 @@
+unknown_observation_id,unknown_species,unknown_path,match,hamming,train_observation_id,train_species,train_path
+20939660,Tapirus indicus,data/unknown/tapirus_indicus/20939660.jpg,near,5,111493184,Prionailurus bengalensis,data/raw/prionailurus_bengalensis/111493184.jpg
+34610539,Viverra tangalunga,data/unknown/viverra_tangalunga/34610539.jpg,near,5,44698560,Elephas maximus,data/raw/elephas_maximus/44698560.jpg
+105432081,Haliastur indus,data/unknown/haliastur_indus/105432081.jpg,near,0,269459873,Leptoptilos javanicus,data/raw/leptoptilos_javanicus/269459873.jpg
+158129145,Haliastur indus,data/unknown/haliastur_indus/158129145.jpg,near,5,412929439,Buceros rhinoceros,data/raw/buceros_rhinoceros/412929439.jpg
+170224948,Haliastur indus,data/unknown/haliastur_indus/170224948.jpg,near,5,269459873,Leptoptilos javanicus,data/raw/leptoptilos_javanicus/269459873.jpg
+238570605,Haliastur indus,data/unknown/haliastur_indus/238570605.jpg,near,2,203988631,Spilornis cheela,data/raw/spilornis_cheela/203988631.jpg
+306924219,Haliastur indus,data/unknown/haliastur_indus/306924219.jpg,near,5,101691901,Spilornis cheela,data/raw/spilornis_cheela/101691901.jpg
+307719653,Haliastur indus,data/unknown/haliastur_indus/307719653.jpg,near,3,153975965,Anthracoceros malayanus,data/raw/anthracoceros_malayanus/153975965.jpg
+312806925,Haliastur indus,data/unknown/haliastur_indus/312806925.jpg,near,5,400871519,Rhabdotorrhinus corrugatus,data/raw/rhabdotorrhinus_corrugatus/400871519.jpg
+321701719,Viverra tangalunga,data/unknown/viverra_tangalunga/321701719.jpg,near,4,81418754,Rhyticeros undulatus,data/raw/rhyticeros_undulatus/81418754.jpg
+329545635,Haliastur indus,data/unknown/haliastur_indus/329545635.jpg,near,4,417381789,Spilornis cheela,data/raw/spilornis_cheela/417381789.jpg
+343271998,Haliastur indus,data/unknown/haliastur_indus/343271998.jpg,near,3,345317162,Spilornis cheela,data/raw/spilornis_cheela/345317162.jpg
+372304985,Haliastur indus,data/unknown/haliastur_indus/372304985.jpg,near,1,154440775,Spilornis cheela,data/raw/spilornis_cheela/154440775.jpg
+389672906,Viverra tangalunga,data/unknown/viverra_tangalunga/389672906.jpg,near,3,226783472,Paradoxurus hermaphroditus,data/raw/paradoxurus_hermaphroditus/226783472.jpg

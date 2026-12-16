@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Kenali live view</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='demo.css') }}">
+</head>
+<body>
+  <div class="warn">PRESENTER ONLY. This page shows EXACT locations. It works only on this laptop and is refused for
+    tunnel traffic. Do not share this window with the audience.</div>
+  <header class="top"><h1>Kenali live view</h1><p id="status" class="meta" role="status">Loading...</p><span class="top-links"><a href="/admin">Admin pages</a><a id="open-app" href="/">Open the app</a></span></header>
+  <main>
+    <section class="panel">
+      <h2>Newest scans ({{ rows }})</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Scan</th><th>Time</th><th>Species</th><th>Status</th><th>Confidence</th><th>Alerted</th>
+            <th>Duplicate of</th><th>GPS approved</th><th>Masked location</th><th>Exact location</th></tr></thead>
+          <tbody id="scans"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Newest alerts ({{ rows }})</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Alert</th><th>Scan</th><th>Time</th><th>User no.</th><th>Acknowledged</th></tr></thead>
+          <tbody id="alerts"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Newest accounts ({{ rows }}, no email or password)</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>User</th><th>Role</th><th>Name</th><th>Organisation type</th><th>Status</th><th>Created</th></tr></thead>
+          <tbody id="users"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Newest corrections ({{ rows }})</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>No.</th><th>Scan</th><th>Time</th><th>User no.</th><th>Suggested species</th></tr></thead>
+          <tbody id="corrections"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Audit log ({{ rows }}, no detail text)</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>No.</th><th>Time</th><th>User no.</th><th>Action</th><th>Target</th></tr></thead>
+          <tbody id="audit"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='demo_live.js') }}"></script>
+</body>
+</html>

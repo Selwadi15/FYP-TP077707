@@ -1,0 +1,21 @@
+,pred Anthracoceros albirostris,pred Bos gaurus,pred Buceros bicornis,pred Buceros rhinoceros,pred Elephas maximus,pred Helarctos malayanus,pred Hylobates lar,pred Lutra perspicillata,pred Macaca nemestrina,pred Muntiacus vaginalis,pred Naja kaouthia,pred Nasalis larvatus,pred Ophiophagus hannah,pred Paradoxurus hermaphroditus,pred Pongo pygmaeus,pred Prionailurus bengalensis,pred Rusa unicolor,pred Sus scrofa,pred Symphalangus syndactylus,pred Varanus salvator
+true Anthracoceros albirostris,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+true Bos gaurus,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0
+true Buceros bicornis,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+true Buceros rhinoceros,0,0,0,9,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+true Elephas maximus,0,1,0,0,8,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+true Helarctos malayanus,0,0,0,0,0,9,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+true Hylobates lar,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,0,1,0
+true Lutra perspicillata,0,0,0,0,0,1,0,9,0,0,0,0,0,0,0,0,0,0,0,0
+true Macaca nemestrina,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0
+true Muntiacus vaginalis,0,0,0,0,1,0,0,0,0,7,0,0,0,0,0,0,1,1,0,0
+true Naja kaouthia,0,0,0,0,0,0,0,0,0,0,4,0,5,0,0,1,0,0,0,0
+true Nasalis larvatus,0,0,0,0,0,0,1,0,0,0,0,9,0,0,0,0,0,0,0,0
+true Ophiophagus hannah,0,0,0,0,0,0,0,0,0,0,1,0,9,0,0,0,0,0,0,0
+true Paradoxurus hermaphroditus,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,1,0,1,0,0
+true Pongo pygmaeus,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0
+true Prionailurus bengalensis,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,6,0,1,0,0
+true Rusa unicolor,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,8,0,0,0
+true Sus scrofa,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0
+true Symphalangus syndactylus,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,8,0
+true Varanus salvator,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,8

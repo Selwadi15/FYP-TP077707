@@ -1,0 +1,106 @@
+/* Kenali design tokens: every visual choice (colours, spacing, radii, type, motion) lives in this file.
+   Light is the default. The dark block follows the system setting.
+   tests/test_ui_files.py reads this file and checks the contrast of the colour pairs (text 4.5:1, icons and rings 3:1). */
+
+:root {
+  color-scheme: light dark;
+
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* surfaces and text */
+  --bg: #F6F3EA;
+  --surface: #FFFFFF;
+  --surface-2: #EFEBDD;
+  --text: #1B2A22;
+  --muted: #4B5A52;
+  --line: #DAD5C4;
+
+  /* brand: deep forest green, one teal accent for actions */
+  --forest: #14452F;
+  --forest-2: #1F6B49;
+  --on-forest: #FFFFFF;
+  --accent: #0F766E;
+  --on-accent: #FFFFFF;
+  --accent-soft: #D5EEEA;
+  --accent-soft-fg: #0B5550;
+  --focus: #1D4ED8;
+  --map-sea: #CFE4EC;
+  --map-land: #EEF0E2;
+
+  /* caution (warm amber) and errors */
+  --caution-bg: #FFF1C2;
+  --caution-fg: #7A4A00;
+  --danger-bg: #FDE2E2;
+  --danger-fg: #8E1B1B;
+
+  /* confidence ring (needs 3:1 against the surface) */
+  --ring-high: #15803D;
+  --ring-mid: #0F766E;
+  --ring-low: #B45309;
+  --ring-track: #D9DED9;
+
+  /* conservation status: icon, full words and colour together. Text on its own background needs 4.5:1. */
+  --st-cr-fg: #8E1B1B;  --st-cr-bg: #FDE2E2;
+  --st-en-fg: #9A3412;  --st-en-bg: #FFE6D5;
+  --st-vu-fg: #7A4A00;  --st-vu-bg: #FFF1C2;
+  --st-nt-fg: #3B5B12;  --st-nt-bg: #E6F4C9;
+  --st-lc-fg: #14532D;  --st-lc-bg: #D8F3E1;
+  --st-na-fg: #374151;  --st-na-bg: #E5E7EB;
+
+  /* spacing (4 px steps), radii, shadows */
+  --s-1: 0.25rem;  --s-2: 0.5rem;  --s-3: 0.75rem;  --s-4: 1rem;  --s-5: 1.25rem;  --s-6: 1.5rem;  --s-8: 2rem;  --s-10: 2.5rem;
+  --r-sm: 10px;  --r-md: 16px;  --r-lg: 22px;  --r-xl: 28px;  --r-pill: 999px;
+  --shadow-1: 0 1px 2px rgba(20, 40, 30, 0.08), 0 2px 8px rgba(20, 40, 30, 0.06);
+  --shadow-2: 0 6px 24px rgba(20, 40, 30, 0.16);
+  --tap: 44px;
+
+  /* type scale */
+  --fs-xs: 0.75rem;  --fs-sm: 0.875rem;  --fs-md: 1rem;  --fs-lg: 1.125rem;  --fs-xl: 1.375rem;  --fs-2xl: 1.75rem;  --fs-3xl: 2.25rem;
+  --lh-tight: 1.2;  --lh-body: 1.5;
+
+  /* motion */
+  --dur-fast: 120ms;  --dur-med: 240ms;  --dur-slow: 420ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0F1A14;
+    --surface: #17261E;
+    --surface-2: #1F3328;
+    --text: #EAF1EC;
+    --muted: #A9B8AF;
+    --line: #2B4034;
+
+    --forest: #0B2A1D;
+    --forest-2: #14452F;
+    --on-forest: #EAF1EC;
+    --accent: #5EEAD4;
+    --on-accent: #06231F;
+    --accent-soft: #12403A;
+    --accent-soft-fg: #A7F3E8;
+    --focus: #93C5FD;
+    --map-sea: #10303C;
+    --map-land: #25382C;
+
+    --caution-bg: #3F2D00;
+    --caution-fg: #FFE08A;
+    --danger-bg: #4A1515;
+    --danger-fg: #FFB4B4;
+
+    --ring-high: #4ADE80;
+    --ring-mid: #5EEAD4;
+    --ring-low: #FBBF24;
+    --ring-track: #2B4034;
+
+    --st-cr-fg: #FFB4B4;  --st-cr-bg: #4A1515;
+    --st-en-fg: #FFC9A6;  --st-en-bg: #4A2310;
+    --st-vu-fg: #FFE08A;  --st-vu-bg: #3F2D00;
+    --st-nt-fg: #D3EE9B;  --st-nt-bg: #26370B;
+    --st-lc-fg: #A9EBC0;  --st-lc-bg: #0F3A20;
+    --st-na-fg: #D1D5DB;  --st-na-bg: #2B3038;
+
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.3);
+    --shadow-2: 0 6px 24px rgba(0, 0, 0, 0.55);
+  }
+}

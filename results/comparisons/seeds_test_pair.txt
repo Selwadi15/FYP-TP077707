@@ -1,0 +1,35 @@
+Comparison 'test_pair'. Splits file data/splits.csv. Test photos 1433, identical and in the same order in all runs.
+Bootstrap: 10000 resamples of observers, seed 42. Test split only; nothing here may guide a training decision.
+
+== 1 and 2. baseline: per seed, then mean and SD across 1 seed(s)
+  run              seed  accuracy  macro F1
+  r50_head_s42       42    0.8116    0.8104
+  mean                     0.8116    0.8104
+  SD (n-1)                    n/a       n/a
+
+== 1 and 2. treatment: per seed, then mean and SD across 1 seed(s)
+  run              seed  accuracy  macro F1
+  r50_ft_s42         42    0.8632    0.8608
+  mean                     0.8632    0.8608
+  SD (n-1)                    n/a       n/a
+
+== 3. Per seed pair, treatment minus baseline
+  seed baseline         treatment         acc diff  F1 diff only T only B  McNemar p  95% interval (observers)
+    42 r50_head_s42     r50_ft_s42         +0.0516  +0.0504    133     59  9.663e-08  [+0.0324, +0.0707]
+
+== 4. Across 1 seed(s)
+  mean accuracy difference +0.0516, SD n/a, mean macro F1 difference +0.0504
+  treatment wins in 1 of 1 seeds (baseline wins 0, ties 0); exact sign test p = 1
+  paired t-test: needs at least 2 seeds
+  Note: n = 1 seeds. With n seeds the smallest possible two-sided sign test p is 1; the t-test assumes roughly normal differences, which cannot be checked with so few seeds. The seeds share the same test photos and observers, so they are not independent samples of the population.
+
+== 5. Accuracy by whether the observer also has training photos
+  baseline
+    run               seen acc  photos  observers | unseen acc  photos  observers
+    r50_head_s42        0.8333     798        441 |     0.7843     635        502
+    mean                0.8333                    |     0.7843
+  treatment
+    run               seen acc  photos  observers | unseen acc  photos  observers
+    r50_ft_s42          0.8822     798        441 |     0.8394     635        502
+    mean                0.8822                    |     0.8394
+  Seen means the observer has at least one photo in the train split (any species), as in audit_leakage.py check 6.

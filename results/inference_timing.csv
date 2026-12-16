@@ -1,0 +1,11 @@
+model,parameters,weights_file_mib,measurement,device,median_ms,p95_ms,warmup_passes,timed_passes
+(both),,,decode,"CPU, PIL + torchvision, 8 threads",1.049,1.704,20,200
+(both),,,resize_and_centre_crop,"CPU, PIL + torchvision, 8 threads",1.215,1.55,20,200
+(both),,,to_tensor_and_normalise,"CPU, PIL + torchvision, 8 threads",0.299,0.663,20,200
+(both),,,preprocessing_total,"CPU, PIL + torchvision, 8 threads",2.574,3.808,20,200
+resnet50,23549012,90.12,"model, batch 1, float32",GPU NVIDIA GeForce RTX 3070 Laptop GPU,8.2,10.675,20,200
+resnet50,23549012,90.12,"model, batch 1, float16",GPU NVIDIA GeForce RTX 3070 Laptop GPU (autocast),10.322,14.227,20,200
+resnet50,23549012,90.12,"model, batch 1, float32","CPU, 8 threads",48.976,72.622,20,200
+mobilenet_v3_large,4227652,16.31,"model, batch 1, float32",GPU NVIDIA GeForce RTX 3070 Laptop GPU,8.352,9.605,20,200
+mobilenet_v3_large,4227652,16.31,"model, batch 1, float16",GPU NVIDIA GeForce RTX 3070 Laptop GPU (autocast),10.643,12.964,20,200
+mobilenet_v3_large,4227652,16.31,"model, batch 1, float32","CPU, 8 threads",12.659,20.918,20,200

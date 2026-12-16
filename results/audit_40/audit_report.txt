@@ -1,0 +1,44 @@
+Photos in manifest_clean.csv: 18722; with a split: 18722. train 13095, val 2814, test 2813
+Seed 42. Output folder: D:\FYP\results\audit_40
+
+Hashing all photos (SHA-256 and dHash)...
+Files that could not be read: 0
+
+== 1. Observation IDs and file hashes across splits
+  observation_id repeated in splits.csv: 0; in manifest_clean.csv: 0
+  observation_id in more than one split: 0
+  identical files (SHA-256) in more than one split: 0  (groups of identical files in all: 0)
+
+== 2. Observers across splits within a species
+  (species, user_id) pairs that appear in more than one split: 0 of 13429
+
+== 3. Observers in more than one split across different species
+  observers in total: 5866; in more than one split: 1474
+  photos of those observers: 12185 of 18722 (65.1%); train 7871, val 2160, test 2154
+
+== 4. Near duplicates: dHash Hamming distance, each test photo against all training photos
+  test photos: 2813; training photos compared: 13095
+  test photos with nearest training photo at Hamming distance <= 0: 1, 2: 3, 5: 19, 10: 151
+  listed in near_duplicates.csv (distance <= 5): 19; of those same species 8, same observer 0
+
+== 5. Test photos with a training photo of the same species within 1 km on the same day, by a different observer
+  test photos with latitude, longitude and date: 2798 of 2813
+  with a different observer's training photo of the same species on the same day (any distance): 448
+  of those within 1 km: 9  (listed in same_day_nearby.csv)
+  Note: iNaturalist hides the exact position of many threatened species (coordinates_obscured), so a distance
+  here can be off by many km; this count is a rough indicator, not an exact one.
+
+== 6. Test accuracy: observers who also have training photos vs observers who do not
+  r50_ft40_s42   seen 0.8445 (2071 photos, 925 observers) | unseen 0.7938 (742 photos, 594 observers) | difference +0.0507, 95% interval [+0.0128, +0.0889]
+  r50_ft40_s43   seen 0.8479 (2071 photos, 925 observers) | unseen 0.7951 (742 photos, 594 observers) | difference +0.0528, 95% interval [+0.0153, +0.0893]
+  r50_ft40_s44   seen 0.8489 (2071 photos, 925 observers) | unseen 0.7857 (742 photos, 594 observers) | difference +0.0632, 95% interval [+0.0257, +0.1005]
+  mean_of_runs   seen 0.8471 (2071 photos, 925 observers) | unseen 0.7916 (742 photos, 594 observers) | difference +0.0555, 95% interval [+0.0219, +0.0893]
+  An interval that includes 0 means the data cannot show a difference; it does not prove there is none.
+
+== 7. Test accuracy: photos with a same-species, same-day training photo by a different observer (any distance) against the other test photos
+  test photos with a date: 2813 of 2813; flagged: 450 (listed in same_day_test_photos.csv)
+  r50_ft40_s42   flagged 0.8156 (450 photos, 334 observers) | other 0.8341 (2363 photos, 1339 observers) | difference -0.0186, 95% interval [-0.0575, +0.0212]
+  r50_ft40_s43   flagged 0.8400 (450 photos, 334 observers) | other 0.8328 (2363 photos, 1339 observers) | difference +0.0072, 95% interval [-0.0299, +0.0434]
+  r50_ft40_s44   flagged 0.8333 (450 photos, 334 observers) | other 0.8320 (2363 photos, 1339 observers) | difference +0.0013, 95% interval [-0.0423, +0.0423]
+  mean_of_runs   flagged 0.8296 (450 photos, 334 observers) | other 0.8330 (2363 photos, 1339 observers) | difference -0.0034, 95% interval [-0.0388, +0.0312]
+  A same-day photo of the same species may show a different animal; this is a rough indicator of shared sightings, not proof. An interval that includes 0 means the data cannot show a difference.

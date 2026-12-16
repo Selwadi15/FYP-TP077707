@@ -1,0 +1,43 @@
+metric,B,C,D
+top-1 accuracy,0.01,0.765,0.8325
+macro F1,0.003306117434184808,0.7610369215557329,0.8294182241639
+recall: Anorrhinus galeritus,0.0,0.4,0.4
+recall: Anthracoceros albirostris,0.0,1.0,0.7
+recall: Anthracoceros malayanus,0.0,0.8,0.9
+recall: Berenicornis comatus,0.0,0.5,1.0
+recall: Bos gaurus,0.0,0.8,0.9
+recall: Buceros bicornis,0.0,1.0,1.0
+recall: Buceros rhinoceros,0.0,0.7,0.8
+recall: Cephalopachus bancanus,0.0,0.9,1.0
+recall: Ciconia stormi,0.0,0.7,0.8
+recall: Elephas maximus,0.0,0.7,0.7
+recall: Helarctos malayanus,0.0,0.9,0.9
+recall: Hylobates funereus,0.0,0.6,0.5
+recall: Hylobates lar,0.0,0.7,0.8
+recall: Leptoptilos javanicus,0.2,1.0,1.0
+recall: Lutra perspicillata,0.0,0.9,0.9
+recall: Macaca fascicularis,0.0,0.6,0.6
+recall: Macaca nemestrina,0.0,0.9,0.9
+recall: Muntiacus vaginalis,0.0,0.7,1.0
+recall: Naja kaouthia,0.0,0.3,0.6
+recall: Nasalis larvatus,0.0,1.0,0.9
+recall: Nisaetus nanus,0.0,0.9,0.9
+recall: Nycticebus menagensis,0.0,0.7,0.9
+recall: Ophiophagus hannah,0.1,0.9,1.0
+recall: Paradoxurus hermaphroditus,0.0,0.9,1.0
+recall: Pongo pygmaeus,0.0,1.0,0.9
+recall: Presbytis rubicunda,0.0,1.0,1.0
+recall: Presbytis siamensis,0.0,0.9,0.9
+recall: Prionailurus bengalensis,0.0,0.6,0.9
+recall: Psittacula longicauda,0.0,0.8,0.9
+recall: Ratufa affinis,0.0,0.8,0.7
+recall: Ratufa bicolor,0.0,0.7,0.7
+recall: Rhabdotorrhinus corrugatus,0.0,0.4,0.5
+recall: Rhyticeros undulatus,0.0,0.3,0.9
+recall: Rusa unicolor,0.0,0.8,0.7
+recall: Spilornis cheela,0.0,0.7,0.8
+recall: Sus scrofa,0.1,0.9,0.8
+recall: Symphalangus syndactylus,0.0,0.8,0.8
+recall: Trachypithecus cristatus,0.0,0.7,0.8
+recall: Trachypithecus obscurus,0.0,0.8,0.9
+recall: Varanus salvator,0.0,0.9,1.0

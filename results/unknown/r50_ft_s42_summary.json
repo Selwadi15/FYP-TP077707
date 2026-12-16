@@ -1,0 +1,99 @@
+{
+ "run": "r50_ft_s42",
+ "splits": "data/splits.csv",
+ "seed": 42,
+ "temperature": 2.4203227336628363,
+ "threshold": 0.6981678094342175,
+ "known_test_photos": 1433,
+ "unknown_photos_scored": 937,
+ "unknown_excluded_as_duplicates": 10,
+ "known_accept_rate": 0.95,
+ "overall": [
+  {
+   "score": "msp",
+   "n_known_test": 1433,
+   "n_unknown": 937,
+   "auroc": 0.8278570157165934,
+   "aupr_known_positive": 0.8891419379173244,
+   "aupr_unknown_positive": 0.7029615026612012,
+   "threshold_known_test_95": 0.3486599398200045,
+   "known_accepted_at_that": 0.9504535938590369,
+   "far_at_known_test_95": 0.7331910352187834,
+   "threshold_known_val_95": 0.34047868285651683,
+   "known_test_accepted_at_that": 0.9518492672714585,
+   "far_at_known_val_95": 0.7427961579509071
+  },
+  {
+   "score": "energy",
+   "n_known_test": 1433,
+   "n_unknown": 937,
+   "auroc": 0.8466464738393159,
+   "aupr_known_positive": 0.8928881397909925,
+   "aupr_unknown_positive": 0.7651327391402948,
+   "threshold_known_test_95": 4.415104675475704,
+   "known_accepted_at_that": 0.9504535938590369,
+   "far_at_known_test_95": 0.6296691568836713,
+   "threshold_known_val_95": 4.33472970798301,
+   "known_test_accepted_at_that": 0.9546406140963015,
+   "far_at_known_val_95": 0.6499466382070438
+  },
+  {
+   "score": "max_logit",
+   "n_known_test": 1433,
+   "n_unknown": 937,
+   "auroc": 0.844465082470595,
+   "aupr_known_positive": 0.8927922819856039,
+   "aupr_unknown_positive": 0.74969085910221,
+   "threshold_known_test_95": 1.7774661779403687,
+   "known_accepted_at_that": 0.9504535938590369,
+   "far_at_known_test_95": 0.7011739594450374,
+   "threshold_known_val_95": 2.0805177688598633,
+   "known_test_accepted_at_that": 0.944870900209351,
+   "far_at_known_val_95": 0.6531483457844184
+  }
+ ],
+ "current_threshold": [
+  {
+   "threshold": 0.6981678094342175,
+   "set": "known test photos",
+   "n": 1433,
+   "n_unconfirmed": 309,
+   "share_unconfirmed": 0.21563154221912073
+  },
+  {
+   "threshold": 0.6981678094342175,
+   "set": "known test photos, correct only",
+   "n": 1237,
+   "n_unconfirmed": 170,
+   "share_unconfirmed": 0.137429264349232
+  },
+  {
+   "threshold": 0.6981678094342175,
+   "set": "known test photos, wrong only",
+   "n": 196,
+   "n_unconfirmed": 139,
+   "share_unconfirmed": 0.7091836734693877
+  },
+  {
+   "threshold": 0.6981678094342175,
+   "set": "all unknown photos",
+   "n": 937,
+   "n_unconfirmed": 676,
+   "share_unconfirmed": 0.7214514407684098
+  },
+  {
+   "threshold": 0.6981678094342175,
+   "set": "unknown, group far",
+   "n": 346,
+   "n_unconfirmed": 258,
+   "share_unconfirmed": 0.7456647398843931
+  },
+  {
+   "threshold": 0.6981678094342175,
+   "set": "unknown, group near",
+   "n": 591,
+   "n_unconfirmed": 418,
+   "share_unconfirmed": 0.7072758037225042
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+true_species,predicted_species,mean_count,share_of_true_class_%,count_r50_ft_s42,count_r50_ft30_s43,count_r50_ft30_s44
+Naja kaouthia,Ophiophagus hannah,9.333333333333334,14.814814814814815,11,8,9
+Hylobates lar,Symphalangus syndactylus,8.0,10.666666666666666,6,9,9
+Ophiophagus hannah,Naja kaouthia,7.666666666666667,15.646258503401363,6,8,9
+Anthracoceros albirostris,Buceros bicornis,5.333333333333333,7.11111111111111,4,8,4
+Helarctos malayanus,Sus scrofa,5.0,8.928571428571429,3,6,6
+Paradoxurus hermaphroditus,Prionailurus bengalensis,5.0,6.666666666666667,4,5,6
+Prionailurus bengalensis,Sus scrofa,4.666666666666667,6.222222222222222,4,7,3
+Rusa unicolor,Sus scrofa,4.666666666666667,6.222222222222222,6,2,6
+Bos gaurus,Sus scrofa,4.0,5.333333333333333,3,5,4
+Elephas maximus,Sus scrofa,3.6666666666666665,4.888888888888888,3,4,4

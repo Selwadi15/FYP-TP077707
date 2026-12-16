@@ -1,0 +1,161 @@
+{
+ "unreadable_files": 0,
+ "check1": {
+  "observation_id_repeated_in_splits": 0,
+  "observation_id_in_multiple_splits": 0,
+  "sha256_groups_in_multiple_splits": 0,
+  "sha256_duplicate_groups_total": 0
+ },
+ "check2": {
+  "species_user_pairs_in_multiple_splits": 0,
+  "pairs_total": 7158
+ },
+ "check3": {
+  "observers_total": 4427,
+  "observers_in_multiple_splits": 800,
+  "photos_affected": 4258,
+  "photos_affected_by_split": {
+   "train": 2538,
+   "val": 869,
+   "test": 851
+  }
+ },
+ "check4": {
+  "test_photos": 1433,
+  "count_at_most": {
+   "0": 1,
+   "2": 1,
+   "5": 3,
+   "10": 45
+  },
+  "near_duplicates_listed": 3,
+  "near_duplicates_same_species": 1,
+  "near_duplicates_same_observer": 0,
+  "median_nearest_distance": 16.0
+ },
+ "check5": {
+  "test_photos_with_location_and_date": 1418,
+  "same_species_same_day_different_observer_any_distance": 209,
+  "within_radius": 7,
+  "radius_km": 1.0
+ },
+ "check6": {
+  "r50_ft_s42": {
+   "accuracy_seen": 0.8822055137844611,
+   "accuracy_unseen": 0.8393700787401575,
+   "difference_seen_minus_unseen": 0.04283543504430365,
+   "ci95": [
+    0.004206846958570074,
+    0.08041441789564757
+   ],
+   "photos_seen": 798,
+   "photos_unseen": 635,
+   "observers_seen": 441,
+   "observers_unseen": 502,
+   "resamples_used": 10000
+  },
+  "r50_ft30_s43": {
+   "accuracy_seen": 0.8721804511278195,
+   "accuracy_unseen": 0.8283464566929134,
+   "difference_seen_minus_unseen": 0.0438339944349061,
+   "ci95": [
+    0.0033157186110032823,
+    0.08314003331286127
+   ],
+   "photos_seen": 798,
+   "photos_unseen": 635,
+   "observers_seen": 441,
+   "observers_unseen": 502,
+   "resamples_used": 10000
+  },
+  "r50_ft30_s44": {
+   "accuracy_seen": 0.8784461152882206,
+   "accuracy_unseen": 0.8,
+   "difference_seen_minus_unseen": 0.07844611528822054,
+   "ci95": [
+    0.03627062473931441,
+    0.12063421305214908
+   ],
+   "photos_seen": 798,
+   "photos_unseen": 635,
+   "observers_seen": 441,
+   "observers_unseen": 502,
+   "resamples_used": 10000
+  },
+  "mean_of_runs": {
+   "accuracy_seen": 0.877610693400167,
+   "accuracy_unseen": 0.8225721784776902,
+   "difference_seen_minus_unseen": 0.0550385149224768,
+   "ci95": [
+    0.01934465310249948,
+    0.08984996666704291
+   ],
+   "photos_seen": 798,
+   "photos_unseen": 635,
+   "observers_seen": 441,
+   "observers_unseen": 502,
+   "resamples_used": 10000
+  }
+ },
+ "check7": {
+  "test_photos_flagged": 211,
+  "results": {
+   "r50_ft_s42": {
+    "accuracy_flagged": 0.8957345971563981,
+    "accuracy_other": 0.8576104746317512,
+    "difference_flagged_minus_other": 0.03812412252464692,
+    "ci95": [
+     -0.010022131061658987,
+     0.08465727086754504
+    ],
+    "photos_flagged": 211,
+    "photos_other": 1222,
+    "observers_with_flagged_photos": 172,
+    "observers_with_other_photos": 834,
+    "resamples_used": 10000
+   },
+   "r50_ft30_s43": {
+    "accuracy_flagged": 0.8767772511848341,
+    "accuracy_other": 0.8486088379705401,
+    "difference_flagged_minus_other": 0.028168413214293975,
+    "ci95": [
+     -0.02373408277433324,
+     0.07768233468861138
+    ],
+    "photos_flagged": 211,
+    "photos_other": 1222,
+    "observers_with_flagged_photos": 172,
+    "observers_with_other_photos": 834,
+    "resamples_used": 10000
+   },
+   "r50_ft30_s44": {
+    "accuracy_flagged": 0.8862559241706162,
+    "accuracy_other": 0.8363338788870703,
+    "difference_flagged_minus_other": 0.049922045283545824,
+    "ci95": [
+     -0.0014653347259931772,
+     0.09861892995315776
+    ],
+    "photos_flagged": 211,
+    "photos_other": 1222,
+    "observers_with_flagged_photos": 172,
+    "observers_with_other_photos": 834,
+    "resamples_used": 10000
+   },
+   "mean_of_runs": {
+    "accuracy_flagged": 0.8862559241706162,
+    "accuracy_other": 0.8475177304964537,
+    "difference_flagged_minus_other": 0.038738193674162424,
+    "ci95": [
+     -0.004817243359057679,
+     0.08032915247535526
+    ],
+    "photos_flagged": 211,
+    "photos_other": 1222,
+    "observers_with_flagged_photos": 172,
+    "observers_with_other_photos": 834,
+    "resamples_used": 10000
+   }
+  }
+ }
+}

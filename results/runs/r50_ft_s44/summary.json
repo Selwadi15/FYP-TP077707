@@ -1,0 +1,8 @@
+{
+ "run_name": "r50_ft_s44",
+ "best_epoch": 5,
+ "best_val_macro_f1": 0.8162016133541885,
+ "stopped": "early stop: no better val macro F1 for 5 epochs",
+ "seed": 44,
+ "total_seconds": 1293.3
+}

@@ -1,0 +1,23 @@
+metric,B,C,D
+top-1 accuracy,0.065,0.84,0.875
+macro F1,0.03498276942355889,0.8392011999307731,0.8758624988030022
+recall: Anthracoceros albirostris,0.2,1.0,1.0
+recall: Bos gaurus,0.1,0.8,0.8
+recall: Buceros bicornis,0.0,1.0,1.0
+recall: Buceros rhinoceros,0.0,0.9,0.9
+recall: Elephas maximus,0.0,0.8,0.8
+recall: Helarctos malayanus,0.0,0.9,0.8
+recall: Hylobates lar,0.0,0.9,0.9
+recall: Lutra perspicillata,0.0,0.9,0.9
+recall: Macaca nemestrina,0.0,1.0,1.0
+recall: Muntiacus vaginalis,0.0,0.7,1.0
+recall: Naja kaouthia,0.0,0.4,0.6
+recall: Nasalis larvatus,0.0,0.9,0.9
+recall: Ophiophagus hannah,0.0,0.9,0.8
+recall: Paradoxurus hermaphroditus,0.5,0.8,1.0
+recall: Pongo pygmaeus,0.0,1.0,1.0
+recall: Prionailurus bengalensis,0.0,0.6,0.8
+recall: Rusa unicolor,0.0,0.8,0.8
+recall: Sus scrofa,0.0,0.9,0.9
+recall: Symphalangus syndactylus,0.1,0.8,0.8
+recall: Varanus salvator,0.4,0.8,0.8

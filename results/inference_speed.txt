@@ -1,0 +1,35 @@
+Inference speed of the web app's CPU path, one photo
+Bundle r50_ft40_s42 (resnet50, 40 classes), temperature 2.388371, threshold 0.662406
+Photos: 50 test photos of splits_40.csv, seed 42; 5 warm-up photos not counted; each timed photo is run 2 times (n = 100 timings per setting).
+Photo size: median long side 500 px, mean file 57 KB (stored size in data/raw; uploads from the page are shrunk to at most 1280 px).
+
+Machine
+  CPU: AMD Ryzen 7 5800H with Radeon Graphics
+  Cores: 8 physical, 16 logical
+  RAM: 13.9 GB total, 4.4 GB free at the end
+  OS: Windows-11-10.0.26300-SP0
+  Python 3.13.3, torch 2.15.0+cu132 (CUDA not used)
+  CPU load before the run: 8%
+  Peak memory of this process (both settings, model loaded): 883 MB; in use at the end: 817 MB
+
+Time per photo in milliseconds. total = decode + Classifier.predict().
+
+1 torch thread
+  part                    mean    median  95th pct
+  decode                   1.0       1.0       1.3
+  preprocess               1.9       1.9       2.3
+  forward                126.7     121.1     162.4
+  softmax+decision         0.2       0.1       0.3
+  total                  129.7     124.2     166.1
+  mean total per pass: 126.3, 133.1 | confirmed 76 of 100
+
+all 16 logical CPU threads
+  part                    mean    median  95th pct
+  decode                   1.3       1.3       1.9
+  preprocess               2.5       2.4       2.9
+  forward                 57.4      55.3      76.8
+  softmax+decision         0.1       0.1       0.2
+  total                   61.4      58.9      81.1
+  mean total per pass: 60.5, 62.2 | confirmed 76 of 100
+
+NFR-02 asks for a result within 5 seconds; compare the total column with 5000 ms.

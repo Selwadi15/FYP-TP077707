@@ -1,0 +1,19 @@
+Comparison 'test_arm'. Splits file data/splits.csv. Test photos 1433, identical and in the same order in all runs.
+Bootstrap: 10000 resamples of observers, seed 42. Test split only; nothing here may guide a training decision.
+
+== 1 and 2. treatment: per seed, then mean and SD across 3 seed(s)
+  run              seed  accuracy  macro F1
+  r50_ft_s42         42    0.8632    0.8608
+  r50_ft30_s43       43    0.8528    0.8513
+  r50_ft30_s44       44    0.8437    0.8410
+  mean                     0.8532    0.8510
+  SD (n-1)                 0.0098    0.0099
+
+== 5. Accuracy by whether the observer also has training photos
+  treatment
+    run               seen acc  photos  observers | unseen acc  photos  observers
+    r50_ft_s42          0.8822     798        441 |     0.8394     635        502
+    r50_ft30_s43        0.8722     798        441 |     0.8283     635        502
+    r50_ft30_s44        0.8784     798        441 |     0.8000     635        502
+    mean                0.8776                    |     0.8226
+  Seen means the observer has at least one photo in the train split (any species), as in audit_leakage.py check 6.

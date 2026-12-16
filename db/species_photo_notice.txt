@@ -1,0 +1,12 @@
+Species photos (app/static/species) and their credits (db/species_photo_credits.csv)
+
+The animal photos in the Kenali species guide were taken by iNaturalist observers and shared under Creative Commons
+licences (CC0, CC BY, CC BY-SA or CC BY-NC). Each photo is credited to "iNaturalist user <id>" and links to its
+observation. A copy under CC BY-SA must stay under CC BY-SA.
+
+The licence shown is the observation licence from the iNaturalist export; photos are served from iNaturalist's open data set.
+The observation pages could not be read by a script (they answered 403), so the licence of each photo itself was not
+checked there and the observer is credited by user id, not by name.
+
+The photos are resized to at most 800 px (and a 240 px thumbnail) and saved without EXIF data. They are used only to show
+the species in the guide. They are not training data and the model does not use them.

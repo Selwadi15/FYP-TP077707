@@ -1,0 +1,15 @@
+test_observation_id,test_user_id,species,date,distance_km,train_observation_id,train_user_id,test_path,train_path
+34609364,2247770,Presbytis rubicunda,2019-10-19,0.363,252794381,4124065,data/raw/presbytis_rubicunda/34609364.jpg,data/raw/presbytis_rubicunda/252794381.jpg
+207876513,3976954,Ophiophagus hannah,2024-04-12,0.0,224635096,4938871,data/raw/ophiophagus_hannah/207876513.jpg,data/raw/ophiophagus_hannah/224635096.jpg
+277236040,9192418,Anthracoceros albirostris,2025-05-01,0.255,277500676,9181239,data/raw/anthracoceros_albirostris/277236040.jpg,data/raw/anthracoceros_albirostris/277500676.jpg
+277293118,9248413,Anthracoceros albirostris,2025-05-01,0.22,277500676,9181239,data/raw/anthracoceros_albirostris/277293118.jpg,data/raw/anthracoceros_albirostris/277500676.jpg
+278329977,7876425,Presbytis rubicunda,2023-05-15,0.114,252875375,2443533,data/raw/presbytis_rubicunda/278329977.jpg,data/raw/presbytis_rubicunda/252875375.jpg
+284526978,2243582,Presbytis rubicunda,2025-05-14,0.222,295052216,603063,data/raw/presbytis_rubicunda/284526978.jpg,data/raw/presbytis_rubicunda/295052216.jpg
+319340912,7818268,Presbytis rubicunda,2025-10-07,0.421,320105471,2798925,data/raw/presbytis_rubicunda/319340912.jpg,data/raw/presbytis_rubicunda/320105471.jpg
+319441759,8510470,Presbytis rubicunda,2025-10-07,0.582,320105471,2798925,data/raw/presbytis_rubicunda/319441759.jpg,data/raw/presbytis_rubicunda/320105471.jpg
+335288819,5421611,Anthracoceros albirostris,2026-01-19,0.131,339412821,386262,data/raw/anthracoceros_albirostris/335288819.jpg,data/raw/anthracoceros_albirostris/339412821.jpg
+363965769,7827800,Naja kaouthia,2026-05-22,0.058,364135110,9220019,data/raw/naja_kaouthia/363965769.jpg,data/raw/naja_kaouthia/364135110.jpg
+367426980,7827800,Naja kaouthia,2026-06-01,0.046,367654564,9220019,data/raw/naja_kaouthia/367426980.jpg,data/raw/naja_kaouthia/367654564.jpg
+373445103,4418633,Presbytis rubicunda,2026-06-20,0.206,373496029,9293311,data/raw/presbytis_rubicunda/373445103.jpg,data/raw/presbytis_rubicunda/373496029.jpg
+401792960,11020593,Naja kaouthia,2026-09-20,0.018,401871498,7826,data/raw/naja_kaouthia/401792960.jpg,data/raw/naja_kaouthia/401871498.jpg
+414675650,2503227,Naja kaouthia,2026-11-14,0.015,414853275,1109638,data/raw/naja_kaouthia/414675650.jpg,data/raw/naja_kaouthia/414853275.jpg
