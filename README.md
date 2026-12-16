@@ -10,8 +10,13 @@ detection and it does not run on the phone.
 
 ## Admin login (demo account)
 
+After step 9, create the admin with `tools/seed_admin.py --email admin@gmail.com` and type this password when asked:
+
 - Email: admin@gmail.com
 - Password: selwadi123
+
+Then sign in at /admin.
+
 ## What is in the repository
 
 | Folder | Content |
